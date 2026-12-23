@@ -25,7 +25,7 @@ def spatial_partitions(xy,ids,maximum,diameter=300.):
 
 def make_units(obs,source_contract,mode='ensemble',maximum=None):
  if maximum is None:
-  old=pd.read_csv(ROOT/'data/breast_state_inputs/reference_metacell_membership.csv',usecols=['metacell_index']);maximum=int(round(old.metacell_index.value_counts().median()))
+  old=pd.read_csv(ROOT/'data/breast/reference_metacell_membership.csv',usecols=['metacell_index']);maximum=int(round(old.metacell_index.value_counts().median()))
  if mode not in ['ensemble','pool_only','source_only']:raise ValueError('Unknown observation ablation.')
  source_contract=source_contract.loc[source_contract.count_view.eq('WholeCell')];rids=sorted(source_contract.root_id.unique());source=np.zeros((len(obs),len(rids)),bool)
  for j,rid in enumerate(rids):

@@ -20,21 +20,21 @@ from stage_aware_ordering import fit_cohort
 DEST=ROOT/'outputs/morph_reproduction_audit'
 
 def main():
- DEST.mkdir(parents=True,exist_ok=True);src=OUT/'ensemble'
- raw=ad.read_h5ad(BASE/'data/BREAST_ORIGINAL_COUNTS.h5ad');obs=pd.read_csv(CORE/'EXACT_CORE_CELL_INPUT.csv',dtype={'cell_name':str});source=pd.read_csv(CORE/'EXACT_OBSERVED_REGIONAL_SOURCE_CELL_CONTRACT.csv',dtype={'original_cell_name':str})
+ DEST.mkdir(parents=True,exist_ok=True);src=ROOT/'results/breast_morph/ensembles'
+ raw=ad.read_h5ad(BASE/'BREAST_ORIGINAL_COUNTS.h5ad');obs=pd.read_csv(CORE/'EXACT_CORE_CELL_INPUT.csv',dtype={'cell_name':str});source=pd.read_csv(CORE/'EXACT_OBSERVED_REGIONAL_SOURCE_CELL_CONTRACT.csv',dtype={'original_cell_name':str})
  units,members,aggregate,mean,_=make_units(obs,source,'ensemble')
- savedunits=pd.read_csv(src/'EXACT_STATE_UNITS.csv',dtype={'representative_cell_name':str});savedmembers=pd.read_csv(src/'EVERY_OBSERVED_CELL_STATE_MEMBERSHIP.csv',dtype={'cell_name':str})
+ savedunits=pd.read_csv(BASE/'EXACT_STATE_UNITS.csv',dtype={'representative_cell_name':str});savedmembers=pd.read_csv(BASE/'EVERY_OBSERVED_CELL_STATE_MEMBERSHIP.csv',dtype={'cell_name':str})
  pd.testing.assert_frame_equal(units,savedunits,check_dtype=False,check_exact=False,rtol=1e-12,atol=1e-10)
  pd.testing.assert_frame_equal(members,savedmembers,check_dtype=False)
- assert (aggregate!=sparse.load_npz(src/'EXACT_COUNT_AGGREGATION.npz')).nnz==0
- rows=obs.raw_row.to_numpy(int);nuc=sparse.load_npz(ROOT/'data/breast_nuclear/NUCLEAR_Q20_ORIGINAL_CELL_GENE_ORDER.npz')[rows];whole=sparse.csr_matrix(raw.X)[rows]
+ assert (aggregate!=sparse.load_npz(BASE/'EXACT_COUNT_AGGREGATION.npz')).nnz==0
+ rows=obs.raw_row.to_numpy(int);nuc=sparse.load_npz(BASE/'NUCLEAR_Q20_ORIGINAL_CELL_GENE_ORDER.npz')[rows];whole=sparse.csr_matrix(raw.X)[rows]
  prior=raw.var_names.get_indexer(sorted(set(sum(MARKERS.values(),[]))));genes=np.setdiff1d(np.arange(raw.n_vars),prior);records=[];diagnostics=[]
  for view,x in [('WholeCell',whole),('Nuclear',nuc)]:
   graph,features=geometry(x,obs,units,mean,genes);saved=sparse.load_npz(src/view/'FULL_CANDIDATE_COSTS.npz')
   assert np.array_equal(graph.indptr,saved.indptr) and np.array_equal(graph.indices,saved.indices)
   np.testing.assert_allclose(graph.data,saved.data,rtol=1e-11,atol=1e-12)
   np.testing.assert_allclose(features,np.load(src/view/'MEAN_NORMALIZED_RAW_CELL_PC_STATE_FEATURES.npy'),rtol=1e-10,atol=1e-10)
-  assert (aggregate@x!=sparse.load_npz(src/f'EXACT_SUMMED_{view}_COUNTS.npz')).nnz==0
+  assert (aggregate@x!=sparse.load_npz(BASE/f'EXACT_SUMMED_{view}_COUNTS.npz')).nnz==0
   items,_=supports(graph,units)
   for key,item in items.items():
    fitted=fit(graph,units,key,item);folder=src/view/f'{key[0]}_{key[1]}';n=pd.read_csv(folder/'FULL_STATE_NODES.csv');e=pd.read_csv(folder/'FULL_STATE_EDGES.csv');ids=fitted['nodes'];parents=fitted['parent_local'];free=np.flatnonzero(parents>=0);actual=np.column_stack([ids[parents[free]],ids[free]])

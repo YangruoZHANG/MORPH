@@ -1,3 +1,0 @@
-from make_figures import *
-t=pd.read_csv(O/'external_CAF_patient_metrics.csv');t=t[t.programme.eq('fixed_ECM_four')]
-fig,ax=plt.subplots(figsize=(9,4.5),layout='constrained');ax.axhline(.5,color='#aaa',ls='--');ax.scatter(np.arange(len(t)),t.AUROC,color='#327F98');ax.set_xticks(range(len(t)),t.patient,rotation=60,ha='right',fontsize=8);ax.set_ylim(0,1);ax.set_ylabel('Held-out patient AUROC');ax.set_title('Author CAF state recognition; fixed four-gene ECM score\n18/26 patients evaluable; missing points fail ≥20 cells/class');ax.set_xlabel('Unordered myCAF vs MSC/iCAF labels; not lineage accuracy');export(fig,'G_external_CAF_patient_recognition')

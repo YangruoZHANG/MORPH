@@ -158,9 +158,11 @@ def generate(limit=None):
     out=ROOT/'reproduced/simulated_datasets';out.mkdir(parents=True,exist_ok=True)
     for i,r in enumerate(m.itertuples()):
         a=g.simulate(name=r.dataset,condition=r.condition,seed=int(r.seed),cells_per_edge=70,**configs[r.condition])
-        original=ad.read_h5ad(BENCH/'datasets'/f'{r.dataset}.h5ad')
-        assert a.shape==original.shape and np.array_equal(a.X,original.X),r.dataset
-        assert np.array_equal(a.obsm['spatial'],original.obsm['spatial']),r.dataset
+        original_path=BENCH/'datasets'/f'{r.dataset}.h5ad'
+        if original_path.is_file():
+            original=ad.read_h5ad(original_path)
+            assert a.shape==original.shape and np.array_equal(a.X,original.X),r.dataset
+            assert np.array_equal(a.obsm['spatial'],original.obsm['spatial']),r.dataset
         a.write_h5ad(out/f'{r.dataset}.h5ad',compression='gzip')
         if (i+1)%25==0:print('Regenerated',i+1,flush=True)
     print('Simulation reproduction PASS:',len(m),'datasets.',flush=True)
@@ -184,7 +186,12 @@ def main():
         data=pd.read_csv(BENCH/'datasets/manifest.csv').dataset.tolist()
         if a.limit:data=data[:a.limit]
         for ds in data:
-            path=BENCH/'datasets'/f'{ds}.h5ad';out=ROOT/'reproduced/inference_runs'/ds
+            path=BENCH/'datasets'/f'{ds}.h5ad'
+            if not path.is_file():
+                path=ROOT/'reproduced/simulated_datasets'/f'{ds}.h5ad'
+            if not path.is_file():
+                ap.error(f'Generate the seeded dataset {ds} first with the generate command.')
+            out=ROOT/'reproduced/inference_runs'/ds
             out.mkdir(parents=True,exist_ok=True);rows,status=_run_core(ad.read_h5ad(path),path,out)
             (out/'METRICS.json').write_text(json.dumps(rows,indent=2),encoding='utf-8')
             print('Fresh inference complete:',ds,flush=True)

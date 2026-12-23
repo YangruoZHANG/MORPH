@@ -26,8 +26,9 @@ def main():
         if output.is_relative_to(HERE/directory):parser.error('Output must not be inside preserved input/reference/evidence folders.')
     (output/'source_data').mkdir(parents=True,exist_ok=True)
     inputs=HERE/'inputs'
-    raw=ad.read_h5ad(inputs/'raw_counts.h5ad')
-    cells=pd.read_csv(inputs/'cells.csv',dtype={'cell_name':str})
+    breast_data=HERE.parents[1]/'data/breast'
+    raw=ad.read_h5ad(breast_data/'BREAST_ORIGINAL_COUNTS.h5ad')
+    cells=pd.read_csv(breast_data/'PUBLISHED_CELL_METADATA.csv',dtype={'cell_name':str})
     members=pd.read_csv(inputs/'cell_to_state.csv')
     assert np.array_equal(raw.obs_names.astype(str),cells.cell_name.to_numpy()),'Raw-cell order does not match the fixed metadata'
     assert len(cells)==raw.n_obs
