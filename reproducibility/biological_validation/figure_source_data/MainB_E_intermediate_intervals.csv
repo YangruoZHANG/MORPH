@@ -1,0 +1,5 @@
+cohort,view,feature,feature_type,scale_um,n_blocks,n_valid_bootstrap,intermediate_low,intermediate_high,endpoint_low,endpoint_high,bootstrap_class_agreement,lodo_class_agreement,interval_scope,point
+R0-b0,Nuclear,MMP1,gene,500,169,500,-0.0023259822600287,0.015603869180212,-0.0108453194861295,0.0034275043616112,0.876,1.0,physical-block resampling descriptive within one section; not patient CI,0.0071098033736627
+R0-b0,Nuclear,MMP2,gene,500,169,500,-0.0053046836820284,0.1231921710632543,0.1889762327559552,0.2957104296358702,0.792,1.0,physical-block resampling descriptive within one section; not patient CI,0.059719992658806
+R2-b0,Nuclear,SQLE,gene,500,136,500,-0.008055788502997,0.0232012164963244,0.0130462537729908,0.0507855375377582,0.702,1.0,physical-block resampling descriptive within one section; not patient CI,0.0079530928009557
+R2-b0,Nuclear,SCD,gene,500,136,500,-0.2373562268480211,0.0151765296699282,0.2179986600073129,0.4818946629795367,0.592,0.9705882352941176,physical-block resampling descriptive within one section; not patient CI,-0.1215034170342357

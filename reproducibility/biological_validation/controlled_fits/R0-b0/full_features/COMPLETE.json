@@ -1,0 +1,10 @@
+{
+  "cohort": "R0-b0",
+  "condition": "full_features",
+  "n_offered": 2599,
+  "n_raw_members": 18489,
+  "n_features": 286,
+  "protocol_sha256": "b907945fe394e583ae6292a1b634e07f96835ad4300960007d0586268cf488ad",
+  "root_state_id": 193,
+  "shared_pc_sha256": "16773616224f2446b221740ffc9d21332eab111ddf9c32021f622813cb3317cc"
+}

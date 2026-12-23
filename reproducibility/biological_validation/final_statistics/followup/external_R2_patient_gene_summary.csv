@@ -1,0 +1,5 @@
+gene,n_patients,equal_patient_mean,sd_across_patients,source
+FASN,20,0.5866614973239879,0.3957077755496876,"author Cancer Epithelial, unordered all subtypes"
+SCD,20,0.33566603469271733,0.30632022540573106,"author Cancer Epithelial, unordered all subtypes"
+SQLE,20,0.4589820514231514,0.4170926990796535,"author Cancer Epithelial, unordered all subtypes"
+SEC24A,20,0.08241095761700082,0.03938737147360255,"author Cancer Epithelial, unordered all subtypes"

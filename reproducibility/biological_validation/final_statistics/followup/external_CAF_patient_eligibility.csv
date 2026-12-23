@@ -1,0 +1,27 @@
+patient,clinical_subtype,n_myCAF,n_MSC_iCAF,n_transition,evaluable,reason
+CID3586,HER2+,33,146,6,True,>=20 cells in both classes
+CID3838,HER2+,124,49,30,True,>=20 cells in both classes
+CID3921,HER2+,58,44,4,True,>=20 cells in both classes
+CID3941,ER+,3,5,0,False,insufficient cells in one/both fixed classes
+CID3946,TNBC,133,24,10,True,>=20 cells in both classes
+CID3948,ER+,9,4,2,False,insufficient cells in one/both fixed classes
+CID3963,TNBC,15,8,0,False,insufficient cells in one/both fixed classes
+CID4040,ER+,68,47,14,True,>=20 cells in both classes
+CID4066,HER2+,497,323,103,True,>=20 cells in both classes
+CID4067,ER+,82,37,16,True,>=20 cells in both classes
+CID4290A,ER+,158,87,35,True,>=20 cells in both classes
+CID4398,ER+,55,105,18,True,>=20 cells in both classes
+CID44041,TNBC,247,376,58,True,>=20 cells in both classes
+CID4461,ER+,19,17,5,False,insufficient cells in one/both fixed classes
+CID4463,ER+,14,6,5,False,insufficient cells in one/both fixed classes
+CID4465,TNBC,216,130,33,True,>=20 cells in both classes
+CID4471,ER+,429,761,102,True,>=20 cells in both classes
+CID4495,TNBC,99,120,13,True,>=20 cells in both classes
+CID44971,TNBC,131,421,30,True,>=20 cells in both classes
+CID44991,TNBC,165,66,14,True,>=20 cells in both classes
+CID4513,TNBC,6,6,1,False,insufficient cells in one/both fixed classes
+CID4515,TNBC,85,91,11,True,>=20 cells in both classes
+CID45171,HER2+,14,17,1,False,insufficient cells in one/both fixed classes
+CID4523,TNBC,15,26,1,False,insufficient cells in one/both fixed classes
+CID4530N,ER+,152,179,37,True,>=20 cells in both classes
+CID4535,ER+,40,58,4,True,>=20 cells in both classes

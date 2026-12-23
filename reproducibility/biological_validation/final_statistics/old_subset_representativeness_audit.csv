@@ -1,0 +1,13 @@
+cohort,quartile,full_states,old_evaluation_states,full_n,old_n,new_sampling
+R0-b0,S0,650,650,2599,2599,none; all frozen states offered
+R0-b0,S1,649,649,2599,2599,none; all frozen states offered
+R0-b0,S2,650,650,2599,2599,none; all frozen states offered
+R0-b0,S3,650,650,2599,2599,none; all frozen states offered
+R1-b0,S0,110,110,439,439,none; all frozen states offered
+R1-b0,S1,109,109,439,439,none; all frozen states offered
+R1-b0,S2,110,110,439,439,none; all frozen states offered
+R1-b0,S3,110,110,439,439,none; all frozen states offered
+R2-b0,S0,2075,2075,8298,8298,none; all frozen states offered
+R2-b0,S1,2074,2074,8298,8298,none; all frozen states offered
+R2-b0,S2,2074,2074,8298,8298,none; all frozen states offered
+R2-b0,S3,2075,2075,8298,8298,none; all frozen states offered

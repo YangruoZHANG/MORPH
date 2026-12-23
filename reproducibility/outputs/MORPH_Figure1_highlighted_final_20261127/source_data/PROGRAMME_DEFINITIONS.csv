@@ -1,0 +1,30 @@
+programme,gene,colour
+ECM remodelling,PCOLCE,#BE873E
+ECM remodelling,FBLN1,#BE873E
+ECM remodelling,MMP2,#BE873E
+ECM remodelling,MMP1,#BE873E
+B-cell secretory,MZB1,#7663AC
+B-cell secretory,PRDM1,#7663AC
+B-cell secretory,TNFRSF17,#7663AC
+B-cell secretory,DERL3,#7663AC
+B-cell secretory,SLAMF7,#7663AC
+B-cell secretory,TENT5C,#7663AC
+Luminal-associated,FOXA1,#CD6589
+Luminal-associated,GATA3,#CD6589
+Luminal-associated,MLPH,#CD6589
+Luminal-associated,AGR3,#CD6589
+Basal-associated,KRT5,#259BA2
+Basal-associated,KRT14,#259BA2
+Basal-associated,KRT15,#259BA2
+Basal-associated,KRT6B,#259BA2
+Cycling,MKI67,#DF6938
+Cycling,TOP2A,#DF6938
+Cycling,CENPF,#DF6938
+Cycling,PCLAF,#DF6938
+Junction-associated,CLDN4,#4B82B2
+Junction-associated,CEACAM6,#4B82B2
+Junction-associated,KLF5,#4B82B2
+Lipid-related,FASN,#57934B
+Lipid-related,SCD,#57934B
+Lipid-related,SQLE,#57934B
+Lipid-related,SEC24A,#57934B

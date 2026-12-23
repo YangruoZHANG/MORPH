@@ -1,0 +1,12 @@
+{
+  "view": "Nuclear",
+  "trial": 202615805,
+  "view_stream": 1,
+  "raw_training_cells": 1637,
+  "training_genes": 280,
+  "original_total": 55595,
+  "retained_total": 44415,
+  "matrix_sha256": "86240234429b6004ef2ff26a2749ffd03d18b342d2d6676db4403ceea72bd318",
+  "fixed_algorithm_seed": 202610440,
+  "protocol_sha256": "03b8f3d6b42c5b5031b3ae6c83061e1ca7b54bcb4da2b1d64bee2e64078fbf3a"
+}

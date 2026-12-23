@@ -1,0 +1,9 @@
+replicate,GSM,stage,stage_index,n_cells,programme_score,adjacent_difference,PC_minus_MBC,spearman,kendall,exact_two_sided_p,independent_donor,score_definition
+1,GSM7758185,MBC,0,159,2.883544055008631,,3.6805086770838003,1.0,1.0,0.08333333333333333,UNVERIFIED,mean of six ln(1+CPM) after stage pseudobulk; total whole assay denominator
+1,GSM7758185,prePB,1,1606,4.3736864266278825,1.4901423716192514,3.6805086770838003,1.0,1.0,0.08333333333333333,UNVERIFIED,mean of six ln(1+CPM) after stage pseudobulk; total whole assay denominator
+1,GSM7758185,PB,2,1087,6.16833209191842,1.7946456652905374,3.6805086770838003,1.0,1.0,0.08333333333333333,UNVERIFIED,mean of six ln(1+CPM) after stage pseudobulk; total whole assay denominator
+1,GSM7758185,PC,3,1105,6.564052732092431,0.39572064017401143,3.6805086770838003,1.0,1.0,0.08333333333333333,UNVERIFIED,mean of six ln(1+CPM) after stage pseudobulk; total whole assay denominator
+2,GSM7758186,MBC,0,1126,3.585220071260476,,3.0659783580378828,1.0,1.0,0.08333333333333333,UNVERIFIED,mean of six ln(1+CPM) after stage pseudobulk; total whole assay denominator
+2,GSM7758186,prePB,1,1962,4.974920897436801,1.3897008261763255,3.0659783580378828,1.0,1.0,0.08333333333333333,UNVERIFIED,mean of six ln(1+CPM) after stage pseudobulk; total whole assay denominator
+2,GSM7758186,PB,2,1402,6.060605674753024,1.0856847773162226,3.0659783580378828,1.0,1.0,0.08333333333333333,UNVERIFIED,mean of six ln(1+CPM) after stage pseudobulk; total whole assay denominator
+2,GSM7758186,PC,3,1381,6.651198429298359,0.5905927545453347,3.0659783580378828,1.0,1.0,0.08333333333333333,UNVERIFIED,mean of six ln(1+CPM) after stage pseudobulk; total whole assay denominator

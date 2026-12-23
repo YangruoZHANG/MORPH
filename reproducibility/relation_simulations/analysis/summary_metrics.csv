@@ -1,0 +1,1177 @@
+experiment,scenario,effect,arm,metric,mean,ci_low,ci_high,n_valid,n_cases,n_planned,interval
+A,clean,0.15,full,promotion_recall,0.15,0.0,0.3,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,recall,0.075,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,precision,1.0,1.0,1.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,f1,0.1,0.0,0.2,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,wrong_sign_rate,0.0,0.0,0.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,direction_accuracy,1.0,1.0,1.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,abstention_rate,0.975,0.95,1.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,branch_accuracy,1.0,1.0,1.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,end_to_end_branch_recall,0.075,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,promotion_recall,0.15,0.0,0.3,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,recall,0.075,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,precision,1.0,1.0,1.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,f1,0.1,0.0,0.2,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,wrong_sign_rate,0.0,0.0,0.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,direction_accuracy,1.0,1.0,1.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,abstention_rate,0.975,0.95,1.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,branch_accuracy,1.0,1.0,1.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,end_to_end_branch_recall,0.075,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.15,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,promotion_recall,0.45,0.25,0.65,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,inhibition_recall,0.55,0.35,0.75,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,recall,0.5,0.325,0.7,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,precision,1.0,1.0,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,f1,0.5499999999999999,0.35,0.7333333333333333,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,wrong_sign_rate,0.0,0.0,0.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,direction_accuracy,1.0,1.0,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,abstention_rate,0.8333333333333334,0.7666666666666667,0.8916666666666668,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,branch_accuracy,1.0,1.0,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,end_to_end_branch_recall,0.5,0.325,0.7,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,promotion_recall,0.45,0.25,0.65,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,inhibition_recall,0.55,0.35,0.75,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,recall,0.5,0.325,0.7,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,precision,1.0,1.0,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,f1,0.5499999999999999,0.35,0.7333333333333333,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,wrong_sign_rate,0.0,0.0,0.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,direction_accuracy,1.0,1.0,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,abstention_rate,0.8333333333333334,0.7666666666666667,0.8916666666666668,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,branch_accuracy,1.0,1.0,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,end_to_end_branch_recall,0.5,0.325,0.7,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.35,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,promotion_recall,0.7,0.5,0.9,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,inhibition_recall,0.45,0.25,0.65,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,recall,0.575,0.45,0.7,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,precision,1.0,1.0,1.0,18,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,f1,0.6833333333333332,0.5666666666666665,0.7833333333333333,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,wrong_sign_rate,0.0,0.0,0.0,18,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,direction_accuracy,1.0,1.0,1.0,18,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,abstention_rate,0.8083333333333333,0.7666666666666667,0.85,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,collision_precision,0.0,0.0,0.0,1,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,collision_fpr,0.008333333333333333,0.0,0.025,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,branch_accuracy,1.0,1.0,1.0,18,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,end_to_end_branch_recall,0.575,0.45,0.7,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,promotion_recall,0.7,0.5,0.9,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,inhibition_recall,0.45,0.25,0.65,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,recall,0.575,0.45,0.7,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,precision,1.0,1.0,1.0,18,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,f1,0.6833333333333332,0.5666666666666665,0.7833333333333333,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,wrong_sign_rate,0.0,0.0,0.0,18,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,direction_accuracy,1.0,1.0,1.0,18,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,abstention_rate,0.8083333333333333,0.7666666666666667,0.85,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,collision_precision,0.0,0.0,0.0,1,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,collision_fpr,0.008333333333333333,0.0,0.025,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,branch_accuracy,1.0,1.0,1.0,18,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,end_to_end_branch_recall,0.575,0.45,0.7,20,20,20,5000 independent-case bootstrap descriptive interval
+A,clean,0.65,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,promotion_recall,0.15,0.0,0.3,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,recall,0.075,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,precision,0.8333333333333334,0.5,1.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,f1,0.09166666666666666,0.0,0.19166666666666665,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,wrong_sign_rate,0.16666666666666666,0.0,0.5,3,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,direction_accuracy,0.8333333333333334,0.5,1.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,abstention_rate,0.9666666666666666,0.925,1.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,branch_accuracy,1.0,1.0,1.0,3,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,end_to_end_branch_recall,0.075,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,promotion_recall,0.25,0.05,0.45,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,recall,0.125,0.025,0.225,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,precision,0.9,0.7,1.0,5,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,f1,0.15833333333333333,0.03333333333333333,0.29166666666666663,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,wrong_sign_rate,0.1,0.0,0.3,5,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,direction_accuracy,0.9,0.7,1.0,5,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,abstention_rate,0.95,0.9083333333333332,0.9833333333333334,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,branch_accuracy,1.0,1.0,1.0,5,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,end_to_end_branch_recall,0.125,0.025,0.225,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.15,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,promotion_recall,0.4,0.2,0.6,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,inhibition_recall,0.05,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,recall,0.225,0.1,0.35,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,precision,1.0,1.0,1.0,8,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,f1,0.2833333333333333,0.13333333333333333,0.4499999999999999,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,wrong_sign_rate,0.0,0.0,0.0,8,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,direction_accuracy,1.0,1.0,1.0,8,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,abstention_rate,0.925,0.8833333333333332,0.9666666666666666,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,branch_accuracy,1.0,1.0,1.0,8,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,end_to_end_branch_recall,0.225,0.1,0.35,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,promotion_recall,0.35,0.15,0.55,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,inhibition_recall,0.05,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,recall,0.2,0.075,0.325,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,precision,1.0,1.0,1.0,7,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,f1,0.25,0.1,0.4,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,wrong_sign_rate,0.0,0.0,0.0,7,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,direction_accuracy,1.0,1.0,1.0,7,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,abstention_rate,0.9333333333333332,0.8916666666666666,0.975,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,branch_accuracy,1.0,1.0,1.0,7,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,end_to_end_branch_recall,0.2,0.075,0.325,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.35,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,promotion_recall,0.45,0.25,0.65,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,inhibition_recall,0.3,0.1,0.5,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,recall,0.375,0.225,0.525,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,precision,0.9230769230769231,0.7692307692307693,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,f1,0.45,0.2833333333333333,0.6166666666666666,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,wrong_sign_rate,0.07692307692307693,0.0,0.23076923076923078,13,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,direction_accuracy,0.9230769230769231,0.7692307692307693,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,abstention_rate,0.8666666666666666,0.8166666666666667,0.9166666666666666,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,branch_accuracy,1.0,1.0,1.0,12,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,end_to_end_branch_recall,0.375,0.225,0.525,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,promotion_recall,0.6,0.4,0.8,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,inhibition_recall,0.25,0.1,0.45,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,recall,0.425,0.275,0.575,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,precision,0.9,0.7333333333333333,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,f1,0.5083333333333332,0.35,0.6583333333333333,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,wrong_sign_rate,0.1,0.0,0.26666666666666666,15,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,direction_accuracy,0.9,0.7333333333333333,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,abstention_rate,0.8416666666666666,0.7916666666666667,0.8916666666666666,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,branch_accuracy,1.0,1.0,1.0,14,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,end_to_end_branch_recall,0.425,0.275,0.575,20,20,20,5000 independent-case bootstrap descriptive interval
+A,measured,0.65,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,promotion_recall,0.3,0.1,0.5,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,recall,0.15,0.05,0.25,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,precision,0.75,0.375,1.0,8,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,f1,0.19999999999999998,0.06666666666666667,0.33333333333333337,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,wrong_sign_rate,0.25,0.0,0.625,8,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,direction_accuracy,0.75,0.375,1.0,8,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,abstention_rate,0.9333333333333332,0.9,0.9666666666666668,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,branch_accuracy,0.8333333333333334,0.5,1.0,6,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,end_to_end_branch_recall,0.125,0.025,0.225,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,promotion_recall,0.3,0.1,0.5,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,recall,0.15,0.05,0.25,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,precision,0.7857142857142857,0.5,1.0,7,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,f1,0.19166666666666665,0.06666666666666667,0.325,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,wrong_sign_rate,0.21428571428571427,0.0,0.5,7,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,direction_accuracy,0.7857142857142857,0.5,1.0,7,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,abstention_rate,0.9333333333333333,0.8916666666666666,0.975,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,collision_precision,0.0,0.0,0.0,1,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,collision_fpr,0.008333333333333333,0.0,0.025,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,branch_accuracy,0.8333333333333334,0.5,1.0,6,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,end_to_end_branch_recall,0.125,0.025,0.225,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.15,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,promotion_recall,0.6,0.4,0.8,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,inhibition_recall,0.05,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,recall,0.325,0.2,0.45,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,precision,1.0,1.0,1.0,12,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,f1,0.41666666666666663,0.26666666666666666,0.5666666666666665,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,wrong_sign_rate,0.0,0.0,0.0,12,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,direction_accuracy,1.0,1.0,1.0,12,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,abstention_rate,0.8916666666666666,0.85,0.9333333333333333,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,branch_accuracy,1.0,1.0,1.0,12,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,end_to_end_branch_recall,0.325,0.2,0.45,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,promotion_recall,0.6,0.4,0.8,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,inhibition_recall,0.05,0.0,0.15,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,recall,0.325,0.2,0.45,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,precision,1.0,1.0,1.0,12,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,f1,0.41666666666666663,0.26666666666666666,0.5666666666666665,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,wrong_sign_rate,0.0,0.0,0.0,12,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,direction_accuracy,1.0,1.0,1.0,12,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,abstention_rate,0.8916666666666666,0.85,0.9333333333333333,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,branch_accuracy,1.0,1.0,1.0,12,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,end_to_end_branch_recall,0.325,0.2,0.45,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.35,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,promotion_recall,0.65,0.45,0.85,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,inhibition_recall,0.35,0.15,0.55,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,recall,0.5,0.375,0.65,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,precision,1.0,1.0,1.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,f1,0.5999999999999999,0.4499999999999999,0.7333333333333333,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,wrong_sign_rate,0.0,0.0,0.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,direction_accuracy,1.0,1.0,1.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,abstention_rate,0.8333333333333334,0.7833333333333334,0.8750000000000002,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,branch_accuracy,1.0,1.0,1.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,end_to_end_branch_recall,0.5,0.375,0.65,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,promotion_recall,0.65,0.45,0.85,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,inhibition_recall,0.35,0.15,0.55,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,recall,0.5,0.375,0.65,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,precision,1.0,1.0,1.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,f1,0.5999999999999999,0.4499999999999999,0.7333333333333333,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,wrong_sign_rate,0.0,0.0,0.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,direction_accuracy,1.0,1.0,1.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,abstention_rate,0.8333333333333334,0.7833333333333334,0.8750000000000002,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,branch_accuracy,1.0,1.0,1.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,end_to_end_branch_recall,0.5,0.375,0.65,20,20,20,5000 independent-case bootstrap descriptive interval
+A,noisy,0.65,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,promotion_recall,0.55,0.35,0.75,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,recall,0.275,0.175,0.375,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,precision,0.8076923076923077,0.5769230769230769,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,f1,0.35833333333333334,0.225,0.4916666666666666,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,wrong_sign_rate,0.19230769230769232,0.0,0.4230769230769231,13,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,direction_accuracy,0.8076923076923077,0.5769230769230769,1.0,13,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,abstention_rate,0.8833333333333334,0.8416666666666666,0.925,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,branch_accuracy,0.8181818181818182,0.5454545454545454,1.0,11,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,end_to_end_branch_recall,0.225,0.125,0.325,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,promotion_recall,0.65,0.45,0.85,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,recall,0.325,0.225,0.425,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,precision,0.8333333333333334,0.6333333333333333,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,f1,0.42499999999999993,0.29166666666666663,0.5583333333333332,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,wrong_sign_rate,0.16666666666666666,0.0,0.36666666666666664,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,direction_accuracy,0.8333333333333334,0.6333333333333333,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,abstention_rate,0.8666666666666668,0.8333333333333334,0.9,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,branch_accuracy,0.6923076923076923,0.46153846153846156,0.9230769230769231,13,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,end_to_end_branch_recall,0.225,0.125,0.35,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.15,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,promotion_recall,0.7,0.5,0.9,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,recall,0.35,0.25,0.45,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,precision,0.8666666666666667,0.7,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,f1,0.4499999999999999,0.31666666666666665,0.575,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,wrong_sign_rate,0.13333333333333333,0.0,0.3,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,direction_accuracy,0.8666666666666667,0.7,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,abstention_rate,0.8583333333333334,0.8166666666666668,0.9,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,branch_accuracy,0.8571428571428571,0.6428571428571429,1.0,14,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,end_to_end_branch_recall,0.3,0.2,0.4,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,promotion_recall,0.7,0.5,0.9,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,inhibition_recall,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,recall,0.35,0.25,0.45,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,precision,0.8666666666666667,0.7,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,f1,0.4499999999999999,0.3166666666666667,0.5666666666666665,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,wrong_sign_rate,0.13333333333333333,0.0,0.3,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,direction_accuracy,0.8666666666666667,0.7,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,abstention_rate,0.8583333333333334,0.8166666666666668,0.9,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,branch_accuracy,0.7857142857142857,0.5714285714285714,1.0,14,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,end_to_end_branch_recall,0.275,0.175,0.375,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.35,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,promotion_recall,0.7,0.5,0.9,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,inhibition_recall,0.2,0.05,0.4,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,recall,0.45,0.3,0.575,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,precision,0.9333333333333333,0.8333333333333334,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,f1,0.5333333333333332,0.375,0.6749999999999998,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,wrong_sign_rate,0.06666666666666667,0.0,0.16666666666666666,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,direction_accuracy,0.9333333333333333,0.8333333333333334,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,abstention_rate,0.8333333333333333,0.7833333333333333,0.8833333333333334,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,branch_accuracy,0.9,0.7333333333333333,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,end_to_end_branch_recall,0.4,0.275,0.525,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,full,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,promotion_recall,0.7,0.5,0.9,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,inhibition_recall,0.2,0.05,0.4,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,recall,0.45,0.3,0.575,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,precision,0.875,0.71875,1.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,f1,0.5333333333333332,0.375,0.6749999999999998,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,wrong_sign_rate,0.125,0.0,0.28125,16,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,direction_accuracy,0.875,0.71875,1.0,16,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,abstention_rate,0.825,0.775,0.875,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,collision_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,conditional_signature_recall,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,collision_precision,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,collision_fpr,0.0,0.0,0.0,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,branch_accuracy,0.9,0.7333333333333333,1.0,15,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,end_to_end_branch_recall,0.4,0.275,0.525,20,20,20,5000 independent-case bootstrap descriptive interval
+A,omitted,0.65,no_env,signature_branch_accuracy,,,,0,20,20,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,f1,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,wrong_sign_rate,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,direction_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,abstention_rate,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,end_to_end_branch_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,full,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,f1,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,wrong_sign_rate,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,direction_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,abstention_rate,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,end_to_end_branch_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,no_env,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,f1,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,wrong_sign_rate,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,direction_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,abstention_rate,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,end_to_end_branch_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,primary_only,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,precision,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,f1,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,wrong_sign_rate,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,direction_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,abstention_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,collision_precision,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,collision_fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,end_to_end_branch_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,contact_only,0.35,spatial_proximity,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,precision,0.0,0.0,0.0,2,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,f1,0.0,0.0,0.0,2,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,fpr,0.01111111111111111,0.0,0.027777777777777776,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,wrong_sign_rate,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,direction_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,abstention_rate,0.9888888888888889,0.9722222222222222,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,end_to_end_branch_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,full,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,precision,0.0,0.0,0.0,8,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,f1,0.0,0.0,0.0,8,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,fpr,0.044444444444444446,0.02222222222222222,0.07222222222222222,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,wrong_sign_rate,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,direction_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,abstention_rate,0.9555555555555555,0.9277777777777777,0.9777777777777779,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,collision_precision,0.0,0.0,0.0,3,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,collision_fpr,0.016666666666666666,0.0,0.03888888888888888,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,end_to_end_branch_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,no_env,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,precision,0.0,0.0,0.0,2,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,f1,0.0,0.0,0.0,2,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,fpr,0.01111111111111111,0.0,0.027777777777777776,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,wrong_sign_rate,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,direction_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,abstention_rate,0.9888888888888889,0.9722222222222222,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,end_to_end_branch_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,primary_only,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,precision,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,f1,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,wrong_sign_rate,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,direction_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,abstention_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,collision_precision,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,collision_fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,end_to_end_branch_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,environment_signature_null,0.35,spatial_proximity,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,inhibition_recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,precision,0.9090909090909091,0.7727272727272727,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,f1,0.3444444444444444,0.18888888888888886,0.5111111111111111,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,fpr,0.013333333333333334,0.0,0.03333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,wrong_sign_rate,0.0,0.0,0.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,direction_accuracy,1.0,1.0,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,abstention_rate,0.9277777777777777,0.8888888888888888,0.961111111111111,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,branch_accuracy,1.0,1.0,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,end_to_end_branch_recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,full,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,inhibition_recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,precision,0.9090909090909091,0.7727272727272727,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,f1,0.3444444444444444,0.18888888888888886,0.5111111111111111,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,fpr,0.013333333333333334,0.0,0.03333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,wrong_sign_rate,0.0,0.0,0.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,direction_accuracy,1.0,1.0,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,abstention_rate,0.9277777777777777,0.8888888888888888,0.961111111111111,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,branch_accuracy,1.0,1.0,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,end_to_end_branch_recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,no_env,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,inhibition_recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,precision,0.9090909090909091,0.7727272727272727,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,f1,0.3444444444444444,0.18888888888888886,0.5111111111111111,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,fpr,0.013333333333333334,0.0,0.03333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,wrong_sign_rate,0.0,0.0,0.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,direction_accuracy,1.0,1.0,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,abstention_rate,0.9277777777777777,0.8888888888888888,0.961111111111111,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,branch_accuracy,1.0,1.0,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,end_to_end_branch_recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,primary_only,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,inhibition_recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,precision,0.1666666666666667,0.1666666666666667,0.1666666666666667,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,f1,0.2857142857142857,0.2857142857142857,0.2857142857142857,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,wrong_sign_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,direction_accuracy,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,abstention_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,collision_precision,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,collision_fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,branch_accuracy,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,end_to_end_branch_recall,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition,0.35,spatial_proximity,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,inhibition_recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,precision,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,f1,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,wrong_sign_rate,0.0,0.0,0.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,direction_accuracy,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,abstention_rate,0.911111111111111,0.8833333333333332,0.9388888888888889,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,collision_recall,0.4,0.23333333333333334,0.5666666666666667,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,conditional_signature_recall,0.75,0.5625,0.9375,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,collision_precision,1.0,1.0,1.0,12,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,branch_accuracy,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,end_to_end_branch_recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,full,signature_branch_accuracy,1.0,1.0,1.0,12,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,inhibition_recall,0.5666666666666667,0.4,0.7333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,recall,0.5666666666666667,0.4,0.7333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,precision,1.0,1.0,1.0,17,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,f1,0.5666666666666667,0.4,0.7333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,wrong_sign_rate,0.0,0.0,0.0,17,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,direction_accuracy,1.0,1.0,1.0,17,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,abstention_rate,0.9055555555555554,0.8777777777777777,0.9333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,collision_recall,0.4,0.23333333333333334,0.5666666666666667,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,conditional_signature_recall,0.7058823529411765,0.47058823529411764,0.8823529411764706,17,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,collision_precision,1.0,1.0,1.0,12,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,branch_accuracy,1.0,1.0,1.0,17,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,end_to_end_branch_recall,0.5666666666666667,0.4,0.7333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,no_env,signature_branch_accuracy,1.0,1.0,1.0,12,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,inhibition_recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,precision,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,f1,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,wrong_sign_rate,0.0,0.0,0.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,direction_accuracy,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,abstention_rate,0.911111111111111,0.8833333333333332,0.9388888888888889,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,collision_recall,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,conditional_signature_recall,0.0,0.0,0.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,branch_accuracy,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,end_to_end_branch_recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,primary_only,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,inhibition_recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,precision,0.1666666666666667,0.1666666666666667,0.1666666666666667,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,f1,0.2857142857142857,0.2857142857142857,0.2857142857142857,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,wrong_sign_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,direction_accuracy,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,abstention_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,collision_recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,conditional_signature_recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,collision_precision,0.1666666666666667,0.1666666666666667,0.1666666666666667,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,collision_fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,branch_accuracy,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,end_to_end_branch_recall,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,inhibition_signature,0.35,spatial_proximity,signature_branch_accuracy,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,promotion_recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,precision,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,f1,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,wrong_sign_rate,0.0,0.0,0.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,direction_accuracy,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,abstention_rate,0.9222222222222222,0.8944444444444443,0.95,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,branch_accuracy,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,end_to_end_branch_recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,full,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,promotion_recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,precision,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,f1,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,wrong_sign_rate,0.0,0.0,0.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,direction_accuracy,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,abstention_rate,0.9222222222222222,0.8944444444444443,0.95,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,branch_accuracy,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,end_to_end_branch_recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,no_env,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,promotion_recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,precision,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,f1,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,wrong_sign_rate,0.0,0.0,0.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,direction_accuracy,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,abstention_rate,0.9222222222222222,0.8944444444444443,0.95,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,branch_accuracy,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,end_to_end_branch_recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,primary_only,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,promotion_recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,precision,0.1666666666666667,0.1666666666666667,0.1666666666666667,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,f1,0.2857142857142857,0.2857142857142857,0.2857142857142857,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,wrong_sign_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,direction_accuracy,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,abstention_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,collision_precision,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,collision_fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,branch_accuracy,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,end_to_end_branch_recall,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion,0.35,spatial_proximity,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,promotion_recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,precision,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,f1,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,wrong_sign_rate,0.0,0.0,0.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,direction_accuracy,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,abstention_rate,0.9111111111111111,0.8833333333333332,0.9388888888888889,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,collision_recall,0.4,0.23333333333333334,0.5666666666666667,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,conditional_signature_recall,0.75,0.5625,0.9375,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,collision_precision,1.0,1.0,1.0,12,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,branch_accuracy,0.9375,0.8125,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,end_to_end_branch_recall,0.5,0.3333333333333333,0.6666666666666666,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,full,signature_branch_accuracy,0.9166666666666666,0.75,1.0,12,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,promotion_recall,0.5,0.3333333333333333,0.6666666666666666,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,recall,0.5,0.3333333333333333,0.6666666666666666,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,precision,1.0,1.0,1.0,15,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,f1,0.5,0.3333333333333333,0.6666666666666666,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,wrong_sign_rate,0.0,0.0,0.0,15,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,direction_accuracy,1.0,1.0,1.0,15,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,abstention_rate,0.9166666666666666,0.8888888888888887,0.9444444444444444,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,collision_recall,0.36666666666666664,0.2,0.5333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,conditional_signature_recall,0.7333333333333333,0.5333333333333333,0.9333333333333333,15,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,collision_precision,1.0,1.0,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,branch_accuracy,0.9333333333333333,0.8,1.0,15,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,end_to_end_branch_recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,no_env,signature_branch_accuracy,0.9090909090909091,0.7272727272727273,1.0,11,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,promotion_recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,precision,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,f1,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,wrong_sign_rate,0.0,0.0,0.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,direction_accuracy,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,abstention_rate,0.9111111111111111,0.8833333333333332,0.9388888888888889,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,collision_recall,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,conditional_signature_recall,0.0,0.0,0.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,branch_accuracy,0.9375,0.8125,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,end_to_end_branch_recall,0.5,0.3333333333333333,0.6666666666666666,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,primary_only,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,promotion_recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,precision,0.1666666666666667,0.1666666666666667,0.1666666666666667,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,f1,0.2857142857142857,0.2857142857142857,0.2857142857142857,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,wrong_sign_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,direction_accuracy,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,abstention_rate,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,collision_recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,conditional_signature_recall,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,collision_precision,0.1666666666666667,0.1666666666666667,0.1666666666666667,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,collision_fpr,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,branch_accuracy,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,end_to_end_branch_recall,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+B,promotion_signature,0.35,spatial_proximity,signature_branch_accuracy,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,promotion_recall,0.03333333333333333,0.0,0.1,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,recall,0.03333333333333333,0.0,0.1,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,precision,1.0,1.0,1.0,1,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,f1,0.03333333333333333,0.0,0.1,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,wrong_sign_rate,0.0,0.0,0.0,1,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,direction_accuracy,1.0,1.0,1.0,1,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,abstention_rate,0.9944444444444444,0.9833333333333333,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,branch_accuracy,1.0,1.0,1.0,1,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,end_to_end_branch_recall,0.03333333333333333,0.0,0.1,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,0.15,full,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,promotion_recall,0.5666666666666667,0.4,0.7333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,recall,0.5666666666666667,0.4,0.7333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,precision,1.0,1.0,1.0,17,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,f1,0.5666666666666667,0.4,0.7333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,wrong_sign_rate,0.0,0.0,0.0,17,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,direction_accuracy,1.0,1.0,1.0,17,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,abstention_rate,0.9055555555555554,0.8777777777777777,0.9333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,branch_accuracy,1.0,1.0,1.0,17,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,end_to_end_branch_recall,0.5666666666666667,0.4,0.7333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+C,correct,0.65,full,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,promotion_recall,0.8,0.6,1.0,15,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,inhibition_recall,0.4666666666666667,0.2,0.7333333333333333,15,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,recall,0.6333333333333333,0.4666666666666667,0.8,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,precision,1.0,1.0,1.0,19,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,f1,0.6333333333333333,0.4666666666666667,0.8,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,wrong_sign_rate,0.0,0.0,0.0,19,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,direction_accuracy,1.0,1.0,1.0,19,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,abstention_rate,0.8944444444444443,0.8666666666666666,0.9222222222222222,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,collision_recall,0.8,0.6,1.0,15,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,conditional_signature_recall,1.0,1.0,1.0,12,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,collision_precision,1.0,1.0,1.0,12,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,branch_accuracy,1.0,1.0,1.0,19,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,end_to_end_branch_recall,0.6333333333333333,0.4666666666666667,0.8,30,30,30,5000 independent-case bootstrap descriptive interval
+C,ineligible,0.65,full,signature_branch_accuracy,1.0,1.0,1.0,12,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,promotion_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,f1,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,wrong_sign_rate,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,direction_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,abstention_rate,1.0,1.0,1.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,end_to_end_branch_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,null_error,0.65,full,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,promotion_recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,precision,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,f1,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,wrong_sign_rate,0.0,0.0,0.0,14,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,direction_accuracy,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,abstention_rate,0.9222222222222223,0.8944444444444443,0.95,30,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,collision_precision,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,collision_fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,branch_accuracy,1.0,1.0,1.0,14,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,end_to_end_branch_recall,0.4666666666666667,0.3,0.6333333333333333,30,30,30,5000 independent-case bootstrap descriptive interval
+C,recoverable,0.65,full,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,promotion_recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,inhibition_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,precision,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,f1,0.5333333333333333,0.36666666666666664,0.7,30,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,fpr,0.0,0.0,0.0,30,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,wrong_sign_rate,0.0,0.0,0.0,16,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,direction_accuracy,1.0,1.0,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,abstention_rate,0.9111111111111111,0.8833333333333332,0.9388888888888889,30,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,collision_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,conditional_signature_recall,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,collision_precision,0.0,0.0,0.0,1,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,collision_fpr,0.005555555555555555,0.0,0.016666666666666666,30,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,branch_accuracy,0.9375,0.8125,1.0,16,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,end_to_end_branch_recall,0.5,0.3333333333333333,0.6666666666666666,30,30,30,5000 independent-case bootstrap descriptive interval
+C,unavailable_parent,0.65,full,signature_branch_accuracy,,,,0,30,30,5000 independent-case bootstrap descriptive interval
+C,ambiguous,,Baseline Tree,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,ambiguous,,Baseline Tree,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,ambiguous,,Baseline Tree,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,ambiguous,,Baseline Tree,coverage,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Baseline Tree,swap_precision,,,,0,30,30,
+C,ambiguous,,Baseline Tree,correction_recall,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Baseline Tree,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Baseline Tree,added_edges,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Baseline Tree,false_modification,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Baseline Tree,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Baseline Tree,connected,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Baseline Tree,acyclic,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Baseline Tree,root_protected,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Full Refinement,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,ambiguous,,Full Refinement,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,ambiguous,,Full Refinement,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,ambiguous,,Full Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Full Refinement,swap_precision,,,,0,30,30,
+C,ambiguous,,Full Refinement,correction_recall,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Full Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Full Refinement,added_edges,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Full Refinement,false_modification,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Full Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Full Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Full Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Full Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Local-cost-only,edge_f1,0.9992096699209669,0.9989772198977218,0.999442119944212,30,30,30,
+C,ambiguous,,Local-cost-only,branch_ari,0.8184745102889099,0.7650846603738835,0.8718643602039364,30,30,30,
+C,ambiguous,,Local-cost-only,pseudotime_spearman_graph_depth,0.9940500348100514,0.9923000450483018,0.9958000245718012,30,30,30,
+C,ambiguous,,Local-cost-only,coverage,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Local-cost-only,swap_precision,1.0,1.0,1.0,13,30,30,
+C,ambiguous,,Local-cost-only,correction_recall,0.43333333333333335,0.26666666666666666,0.6,30,30,30,
+C,ambiguous,,Local-cost-only,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Local-cost-only,added_edges,0.43333333333333335,0.26666666666666666,0.6,30,30,30,
+C,ambiguous,,Local-cost-only,false_modification,0.43333333333333335,0.26666666666666666,0.6,30,30,30,
+C,ambiguous,,Local-cost-only,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Local-cost-only,connected,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Local-cost-only,acyclic,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Local-cost-only,root_protected,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,edge_f1,0.9988377498837748,0.9986517898651788,0.9990237099023709,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,branch_ari,0.7330507504248676,0.6903388704928464,0.7757626303568887,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,pseudotime_spearman_graph_depth,0.9912500511912522,0.9898500593818526,0.9926500430006517,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,swap_precision,1.0,1.0,1.0,5,30,30,
+C,ambiguous,,Oracle-relation Refinement,correction_recall,0.16666666666666666,0.03333333333333333,0.3,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,added_edges,0.16666666666666666,0.03333333333333333,0.3,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,false_modification,0.16666666666666666,0.03333333333333333,0.3,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,ambiguous,,Oracle-relation Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,correct,,Baseline Tree,edge_f1,1.0,1.0,1.0,30,30,30,
+C,correct,,Baseline Tree,branch_ari,1.0,1.0,1.0,30,30,30,
+C,correct,,Baseline Tree,pseudotime_spearman_graph_depth,1.0,1.0,1.0,30,30,30,
+C,correct,,Baseline Tree,coverage,1.0,1.0,1.0,30,30,30,
+C,correct,,Baseline Tree,swap_precision,,,,0,30,30,
+C,correct,,Baseline Tree,correction_recall,,,,0,30,30,
+C,correct,,Baseline Tree,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,correct,,Baseline Tree,added_edges,0.0,0.0,0.0,30,30,30,
+C,correct,,Baseline Tree,false_modification,0.0,0.0,0.0,30,30,30,
+C,correct,,Baseline Tree,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,correct,,Baseline Tree,connected,1.0,1.0,1.0,30,30,30,
+C,correct,,Baseline Tree,acyclic,1.0,1.0,1.0,30,30,30,
+C,correct,,Baseline Tree,root_protected,1.0,1.0,1.0,30,30,30,
+C,correct,,Full Refinement,edge_f1,1.0,1.0,1.0,30,30,30,
+C,correct,,Full Refinement,branch_ari,1.0,1.0,1.0,30,30,30,
+C,correct,,Full Refinement,pseudotime_spearman_graph_depth,1.0,1.0,1.0,30,30,30,
+C,correct,,Full Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,correct,,Full Refinement,swap_precision,,,,0,30,30,
+C,correct,,Full Refinement,correction_recall,,,,0,30,30,
+C,correct,,Full Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,correct,,Full Refinement,added_edges,0.0,0.0,0.0,30,30,30,
+C,correct,,Full Refinement,false_modification,0.0,0.0,0.0,30,30,30,
+C,correct,,Full Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,correct,,Full Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,correct,,Full Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,correct,,Full Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,correct,,Local-cost-only,edge_f1,1.0,1.0,1.0,30,30,30,
+C,correct,,Local-cost-only,branch_ari,1.0,1.0,1.0,30,30,30,
+C,correct,,Local-cost-only,pseudotime_spearman_graph_depth,1.0,1.0,1.0,30,30,30,
+C,correct,,Local-cost-only,coverage,1.0,1.0,1.0,30,30,30,
+C,correct,,Local-cost-only,swap_precision,,,,0,30,30,
+C,correct,,Local-cost-only,correction_recall,,,,0,30,30,
+C,correct,,Local-cost-only,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,correct,,Local-cost-only,added_edges,0.0,0.0,0.0,30,30,30,
+C,correct,,Local-cost-only,false_modification,0.0,0.0,0.0,30,30,30,
+C,correct,,Local-cost-only,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,correct,,Local-cost-only,connected,1.0,1.0,1.0,30,30,30,
+C,correct,,Local-cost-only,acyclic,1.0,1.0,1.0,30,30,30,
+C,correct,,Local-cost-only,root_protected,1.0,1.0,1.0,30,30,30,
+C,correct,,Oracle-relation Refinement,edge_f1,1.0,1.0,1.0,30,30,30,
+C,correct,,Oracle-relation Refinement,branch_ari,1.0,1.0,1.0,30,30,30,
+C,correct,,Oracle-relation Refinement,pseudotime_spearman_graph_depth,1.0,1.0,1.0,30,30,30,
+C,correct,,Oracle-relation Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,correct,,Oracle-relation Refinement,swap_precision,,,,0,30,30,
+C,correct,,Oracle-relation Refinement,correction_recall,,,,0,30,30,
+C,correct,,Oracle-relation Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,correct,,Oracle-relation Refinement,added_edges,0.0,0.0,0.0,30,30,30,
+C,correct,,Oracle-relation Refinement,false_modification,0.0,0.0,0.0,30,30,30,
+C,correct,,Oracle-relation Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,correct,,Oracle-relation Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,correct,,Oracle-relation Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,correct,,Oracle-relation Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Baseline Tree,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,ineligible,,Baseline Tree,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,ineligible,,Baseline Tree,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,ineligible,,Baseline Tree,coverage,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Baseline Tree,swap_precision,,,,0,30,30,
+C,ineligible,,Baseline Tree,correction_recall,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Baseline Tree,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Baseline Tree,added_edges,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Baseline Tree,false_modification,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Baseline Tree,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Baseline Tree,connected,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Baseline Tree,acyclic,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Baseline Tree,root_protected,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Full Refinement,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,ineligible,,Full Refinement,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,ineligible,,Full Refinement,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,ineligible,,Full Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Full Refinement,swap_precision,,,,0,30,30,
+C,ineligible,,Full Refinement,correction_recall,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Full Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Full Refinement,added_edges,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Full Refinement,false_modification,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Full Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Full Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Full Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Full Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Local-cost-only,edge_f1,0.9993491399349139,0.99907019990702,0.999581589958159,30,30,30,
+C,ineligible,,Local-cost-only,branch_ari,0.8505084202379258,0.786440600339894,0.9038982701529523,30,30,30,
+C,ineligible,,Local-cost-only,pseudotime_spearman_graph_depth,0.9951000286671011,0.9930000409530017,0.9968500184288509,30,30,30,
+C,ineligible,,Local-cost-only,coverage,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Local-cost-only,swap_precision,1.0,1.0,1.0,16,30,30,
+C,ineligible,,Local-cost-only,correction_recall,0.5333333333333333,0.3333333333333333,0.7,30,30,30,
+C,ineligible,,Local-cost-only,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Local-cost-only,added_edges,0.5333333333333333,0.3333333333333333,0.7,30,30,30,
+C,ineligible,,Local-cost-only,false_modification,0.5333333333333333,0.3333333333333333,0.7,30,30,30,
+C,ineligible,,Local-cost-only,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Local-cost-only,connected,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Local-cost-only,acyclic,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Local-cost-only,root_protected,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Oracle-relation Refinement,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,ineligible,,Oracle-relation Refinement,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,ineligible,,Oracle-relation Refinement,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,ineligible,,Oracle-relation Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Oracle-relation Refinement,swap_precision,,,,0,30,30,
+C,ineligible,,Oracle-relation Refinement,correction_recall,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Oracle-relation Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Oracle-relation Refinement,added_edges,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Oracle-relation Refinement,false_modification,0.0,0.0,0.0,30,30,30,
+C,ineligible,,Oracle-relation Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Oracle-relation Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Oracle-relation Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,ineligible,,Oracle-relation Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,null_error,,Baseline Tree,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,null_error,,Baseline Tree,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,null_error,,Baseline Tree,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,null_error,,Baseline Tree,coverage,1.0,1.0,1.0,30,30,30,
+C,null_error,,Baseline Tree,swap_precision,,,,0,30,30,
+C,null_error,,Baseline Tree,correction_recall,0.0,0.0,0.0,30,30,30,
+C,null_error,,Baseline Tree,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,null_error,,Baseline Tree,added_edges,0.0,0.0,0.0,30,30,30,
+C,null_error,,Baseline Tree,false_modification,0.0,0.0,0.0,30,30,30,
+C,null_error,,Baseline Tree,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,null_error,,Baseline Tree,connected,1.0,1.0,1.0,30,30,30,
+C,null_error,,Baseline Tree,acyclic,1.0,1.0,1.0,30,30,30,
+C,null_error,,Baseline Tree,root_protected,1.0,1.0,1.0,30,30,30,
+C,null_error,,Full Refinement,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,null_error,,Full Refinement,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,null_error,,Full Refinement,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,null_error,,Full Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,null_error,,Full Refinement,swap_precision,,,,0,30,30,
+C,null_error,,Full Refinement,correction_recall,0.0,0.0,0.0,30,30,30,
+C,null_error,,Full Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,null_error,,Full Refinement,added_edges,0.0,0.0,0.0,30,30,30,
+C,null_error,,Full Refinement,false_modification,0.0,0.0,0.0,30,30,30,
+C,null_error,,Full Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,null_error,,Full Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,null_error,,Full Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,null_error,,Full Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,null_error,,Local-cost-only,edge_f1,0.999395629939563,0.9991631799163179,0.999628079962808,30,30,30,
+C,null_error,,Local-cost-only,branch_ari,0.8611863902209311,0.8077965403059046,0.9145762401359576,30,30,30,
+C,null_error,,Local-cost-only,pseudotime_spearman_graph_depth,0.995450026619451,0.9937000368577015,0.9972000163812008,30,30,30,
+C,null_error,,Local-cost-only,coverage,1.0,1.0,1.0,30,30,30,
+C,null_error,,Local-cost-only,swap_precision,1.0,1.0,1.0,17,30,30,
+C,null_error,,Local-cost-only,correction_recall,0.5666666666666667,0.4,0.7333333333333333,30,30,30,
+C,null_error,,Local-cost-only,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,null_error,,Local-cost-only,added_edges,0.5666666666666667,0.4,0.7333333333333333,30,30,30,
+C,null_error,,Local-cost-only,false_modification,0.5666666666666667,0.4,0.7333333333333333,30,30,30,
+C,null_error,,Local-cost-only,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,null_error,,Local-cost-only,connected,1.0,1.0,1.0,30,30,30,
+C,null_error,,Local-cost-only,acyclic,1.0,1.0,1.0,30,30,30,
+C,null_error,,Local-cost-only,root_protected,1.0,1.0,1.0,30,30,30,
+C,null_error,,Oracle-relation Refinement,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,null_error,,Oracle-relation Refinement,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,null_error,,Oracle-relation Refinement,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,null_error,,Oracle-relation Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,null_error,,Oracle-relation Refinement,swap_precision,,,,0,30,30,
+C,null_error,,Oracle-relation Refinement,correction_recall,0.0,0.0,0.0,30,30,30,
+C,null_error,,Oracle-relation Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,null_error,,Oracle-relation Refinement,added_edges,0.0,0.0,0.0,30,30,30,
+C,null_error,,Oracle-relation Refinement,false_modification,0.0,0.0,0.0,30,30,30,
+C,null_error,,Oracle-relation Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,null_error,,Oracle-relation Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,null_error,,Oracle-relation Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,null_error,,Oracle-relation Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Baseline Tree,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,recoverable,,Baseline Tree,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,recoverable,,Baseline Tree,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,recoverable,,Baseline Tree,coverage,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Baseline Tree,swap_precision,,,,0,30,30,
+C,recoverable,,Baseline Tree,correction_recall,0.0,0.0,0.0,30,30,30,
+C,recoverable,,Baseline Tree,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,recoverable,,Baseline Tree,added_edges,0.0,0.0,0.0,30,30,30,
+C,recoverable,,Baseline Tree,false_modification,0.0,0.0,0.0,30,30,30,
+C,recoverable,,Baseline Tree,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Baseline Tree,connected,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Baseline Tree,acyclic,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Baseline Tree,root_protected,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Full Refinement,edge_f1,0.9986517898651788,0.9986052998605298,0.9987447698744769,30,30,30,
+C,recoverable,,Full Refinement,branch_ari,0.6903388704928464,0.6796609005098411,0.711694810458857,30,30,30,
+C,recoverable,,Full Refinement,pseudotime_spearman_graph_depth,0.9898500593818526,0.9895000614295025,0.9905500552865524,30,30,30,
+C,recoverable,,Full Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Full Refinement,swap_precision,1.0,1.0,1.0,1,30,30,
+C,recoverable,,Full Refinement,correction_recall,0.03333333333333333,0.0,0.1,30,30,30,
+C,recoverable,,Full Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,recoverable,,Full Refinement,added_edges,0.03333333333333333,0.0,0.1,30,30,30,
+C,recoverable,,Full Refinement,false_modification,0.03333333333333333,0.0,0.1,30,30,30,
+C,recoverable,,Full Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Full Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Full Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Full Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Local-cost-only,edge_f1,0.9993491399349139,0.9991166899116688,0.999581589958159,30,30,30,
+C,recoverable,,Local-cost-only,branch_ari,0.8505084202379258,0.7971185703228993,0.9038982701529523,30,30,30,
+C,recoverable,,Local-cost-only,pseudotime_spearman_graph_depth,0.9951000286671011,0.9933500389053516,0.9968500184288509,30,30,30,
+C,recoverable,,Local-cost-only,coverage,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Local-cost-only,swap_precision,1.0,1.0,1.0,16,30,30,
+C,recoverable,,Local-cost-only,correction_recall,0.5333333333333333,0.36666666666666664,0.7,30,30,30,
+C,recoverable,,Local-cost-only,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,recoverable,,Local-cost-only,added_edges,0.5333333333333333,0.36666666666666664,0.7,30,30,30,
+C,recoverable,,Local-cost-only,false_modification,0.5333333333333333,0.36666666666666664,0.7,30,30,30,
+C,recoverable,,Local-cost-only,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Local-cost-only,connected,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Local-cost-only,acyclic,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Local-cost-only,root_protected,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Oracle-relation Refinement,edge_f1,0.9988377498837748,0.9986517898651788,0.9990237099023709,30,30,30,
+C,recoverable,,Oracle-relation Refinement,branch_ari,0.7330507504248676,0.6903388704928464,0.7757626303568887,30,30,30,
+C,recoverable,,Oracle-relation Refinement,pseudotime_spearman_graph_depth,0.9912500511912522,0.9898500593818526,0.9926500430006517,30,30,30,
+C,recoverable,,Oracle-relation Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Oracle-relation Refinement,swap_precision,1.0,1.0,1.0,5,30,30,
+C,recoverable,,Oracle-relation Refinement,correction_recall,0.16666666666666666,0.03333333333333333,0.3,30,30,30,
+C,recoverable,,Oracle-relation Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,recoverable,,Oracle-relation Refinement,added_edges,0.16666666666666666,0.03333333333333333,0.3,30,30,30,
+C,recoverable,,Oracle-relation Refinement,false_modification,0.16666666666666666,0.03333333333333333,0.3,30,30,30,
+C,recoverable,,Oracle-relation Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Oracle-relation Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Oracle-relation Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,recoverable,,Oracle-relation Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Baseline Tree,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,unavailable_parent,,Baseline Tree,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,unavailable_parent,,Baseline Tree,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,unavailable_parent,,Baseline Tree,coverage,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Baseline Tree,swap_precision,,,,0,30,30,
+C,unavailable_parent,,Baseline Tree,correction_recall,,,,0,30,30,
+C,unavailable_parent,,Baseline Tree,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Baseline Tree,added_edges,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Baseline Tree,false_modification,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Baseline Tree,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Baseline Tree,connected,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Baseline Tree,acyclic,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Baseline Tree,root_protected,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Full Refinement,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,unavailable_parent,,Full Refinement,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,unavailable_parent,,Full Refinement,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,unavailable_parent,,Full Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Full Refinement,swap_precision,,,,0,30,30,
+C,unavailable_parent,,Full Refinement,correction_recall,,,,0,30,30,
+C,unavailable_parent,,Full Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Full Refinement,added_edges,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Full Refinement,false_modification,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Full Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Full Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Full Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Full Refinement,root_protected,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Local-cost-only,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,unavailable_parent,,Local-cost-only,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,unavailable_parent,,Local-cost-only,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,unavailable_parent,,Local-cost-only,coverage,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Local-cost-only,swap_precision,,,,0,30,30,
+C,unavailable_parent,,Local-cost-only,correction_recall,,,,0,30,30,
+C,unavailable_parent,,Local-cost-only,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Local-cost-only,added_edges,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Local-cost-only,false_modification,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Local-cost-only,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Local-cost-only,connected,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Local-cost-only,acyclic,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Local-cost-only,root_protected,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,edge_f1,0.9986052998605298,0.9986052998605298,0.9986052998605298,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,branch_ari,0.6796609005098411,0.6796609005098411,0.6796609005098411,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,pseudotime_spearman_graph_depth,0.9895000614295025,0.9895000614295025,0.9895000614295025,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,coverage,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,swap_precision,,,,0,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,correction_recall,,,,0,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,wrong_added_edges,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,added_edges,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,false_modification,0.0,0.0,0.0,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,candidate_legal,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,connected,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,acyclic,1.0,1.0,1.0,30,30,30,
+C,unavailable_parent,,Oracle-relation Refinement,root_protected,1.0,1.0,1.0,30,30,30,

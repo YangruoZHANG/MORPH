@@ -1,0 +1,4 @@
+cohort,n_states,rho_unadjusted,rho_partial_frozen_order,covariates,gene_disjoint_refit,status
+R0-b0,2599,0.4343302435427518,0.4421748263650915,non-target nuclear depth;nucleus area;state mass;x;y,False,EXPLORATORY_WITHIN_SECTION_NO_INDEPENDENT_P_VALUE
+R1-b0,439,0.4525346767578269,0.4698367611328485,non-target nuclear depth;nucleus area;state mass;x;y,False,EXPLORATORY_WITHIN_SECTION_NO_INDEPENDENT_P_VALUE
+R2-b0,8298,0.3759225092623083,0.3452282389133234,non-target nuclear depth;nucleus area;state mass;x;y,False,EXPLORATORY_WITHIN_SECTION_NO_INDEPENDENT_P_VALUE

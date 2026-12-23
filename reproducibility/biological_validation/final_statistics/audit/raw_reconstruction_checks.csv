@@ -1,0 +1,9 @@
+item,max_abs_error,pass_check
+Nuclear raw-to-state all 16985x313,0.0,True
+R0-b0 Nuclear raw endpoint effects,9.958396954279358e-17,True
+R1-b0 Nuclear raw endpoint effects,1.1102230246251565e-16,True
+R2-b0 Nuclear raw endpoint effects,9.969238976004213e-17,True
+WholeCell raw-to-state all 16985x313,0.0,True
+R0-b0 WholeCell raw endpoint effects,9.93129189996722e-17,True
+R1-b0 WholeCell raw endpoint effects,2.220446049250313e-16,True
+R2-b0 WholeCell raw endpoint effects,9.996344030316351e-17,True

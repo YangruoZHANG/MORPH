@@ -1,0 +1,8 @@
+{
+  "reason": "Missing receiver_tau_start attribute used only in native accepted-swap audit, not in decisions",
+  "native_source_unchanged": "b494cb1d08bdc011bdeac6bfbb160155af041e405ddfb5f381f97754bda42f22",
+  "base_driver_unchanged": "8cac010c430e937c9facca1656ceb00253f59818bc59f77b7fecd6c6959d3397",
+  "compatibility_sha256": "7801858a28e4f72aa2ffcde3be104009f57a3aa1bd84d222eb03b7a0ef641f4c",
+  "repair_sha256": "579131d9710d7f2b747e02eb814c3c6cbd725c003f0bf393d0c82e2c9df38752",
+  "input_policy": "Saved native CMI-E evidence and unchanged inputs; no detector rerun; missing true-scale metadata recorded as null rather than fabricated onset"
+}

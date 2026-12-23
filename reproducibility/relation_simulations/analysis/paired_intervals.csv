@@ -1,0 +1,397 @@
+experiment,scenario,effect,metric,comparison,mean_difference,ci_low,ci_high,n_paired_valid
+A,clean,0.15,promotion_recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.15,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.15,recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.15,precision,full minus no_env,0.0,0.0,0.0,3
+A,clean,0.15,f1,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.15,fpr,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.15,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,3
+A,clean,0.15,direction_accuracy,full minus no_env,0.0,0.0,0.0,3
+A,clean,0.15,abstention_rate,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.15,collision_recall,full minus no_env,,,,0
+A,clean,0.15,conditional_signature_recall,full minus no_env,,,,0
+A,clean,0.15,collision_precision,full minus no_env,,,,0
+A,clean,0.15,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.15,branch_accuracy,full minus no_env,0.0,0.0,0.0,3
+A,clean,0.15,end_to_end_branch_recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.15,signature_branch_accuracy,full minus no_env,,,,0
+A,clean,0.35,promotion_recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.35,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.35,recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.35,precision,full minus no_env,0.0,0.0,0.0,13
+A,clean,0.35,f1,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.35,fpr,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.35,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,13
+A,clean,0.35,direction_accuracy,full minus no_env,0.0,0.0,0.0,13
+A,clean,0.35,abstention_rate,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.35,collision_recall,full minus no_env,,,,0
+A,clean,0.35,conditional_signature_recall,full minus no_env,,,,0
+A,clean,0.35,collision_precision,full minus no_env,,,,0
+A,clean,0.35,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.35,branch_accuracy,full minus no_env,0.0,0.0,0.0,13
+A,clean,0.35,end_to_end_branch_recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.35,signature_branch_accuracy,full minus no_env,,,,0
+A,clean,0.65,promotion_recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.65,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.65,recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.65,precision,full minus no_env,0.0,0.0,0.0,18
+A,clean,0.65,f1,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.65,fpr,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.65,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,18
+A,clean,0.65,direction_accuracy,full minus no_env,0.0,0.0,0.0,18
+A,clean,0.65,abstention_rate,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.65,collision_recall,full minus no_env,,,,0
+A,clean,0.65,conditional_signature_recall,full minus no_env,,,,0
+A,clean,0.65,collision_precision,full minus no_env,0.0,0.0,0.0,1
+A,clean,0.65,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.65,branch_accuracy,full minus no_env,0.0,0.0,0.0,18
+A,clean,0.65,end_to_end_branch_recall,full minus no_env,0.0,0.0,0.0,20
+A,clean,0.65,signature_branch_accuracy,full minus no_env,,,,0
+A,measured,0.15,promotion_recall,full minus no_env,-0.1,-0.25,0.0,20
+A,measured,0.15,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,measured,0.15,recall,full minus no_env,-0.05,-0.125,0.0,20
+A,measured,0.15,precision,full minus no_env,0.0,0.0,0.0,3
+A,measured,0.15,f1,full minus no_env,-0.06666666666666667,-0.16666666666666666,0.0,20
+A,measured,0.15,fpr,full minus no_env,0.0,0.0,0.0,20
+A,measured,0.15,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,3
+A,measured,0.15,direction_accuracy,full minus no_env,0.0,0.0,0.0,3
+A,measured,0.15,abstention_rate,full minus no_env,0.016666666666666663,0.0,0.04166666666666666,20
+A,measured,0.15,collision_recall,full minus no_env,,,,0
+A,measured,0.15,conditional_signature_recall,full minus no_env,,,,0
+A,measured,0.15,collision_precision,full minus no_env,,,,0
+A,measured,0.15,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,measured,0.15,branch_accuracy,full minus no_env,0.0,0.0,0.0,3
+A,measured,0.15,end_to_end_branch_recall,full minus no_env,-0.05,-0.125,0.0,20
+A,measured,0.15,signature_branch_accuracy,full minus no_env,,,,0
+A,measured,0.35,promotion_recall,full minus no_env,0.05,0.0,0.15,20
+A,measured,0.35,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,measured,0.35,recall,full minus no_env,0.025,0.0,0.075,20
+A,measured,0.35,precision,full minus no_env,0.0,0.0,0.0,7
+A,measured,0.35,f1,full minus no_env,0.03333333333333333,0.0,0.1,20
+A,measured,0.35,fpr,full minus no_env,0.0,0.0,0.0,20
+A,measured,0.35,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,7
+A,measured,0.35,direction_accuracy,full minus no_env,0.0,0.0,0.0,7
+A,measured,0.35,abstention_rate,full minus no_env,-0.008333333333333331,-0.024999999999999994,0.0,20
+A,measured,0.35,collision_recall,full minus no_env,,,,0
+A,measured,0.35,conditional_signature_recall,full minus no_env,,,,0
+A,measured,0.35,collision_precision,full minus no_env,,,,0
+A,measured,0.35,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,measured,0.35,branch_accuracy,full minus no_env,0.0,0.0,0.0,7
+A,measured,0.35,end_to_end_branch_recall,full minus no_env,0.025,0.0,0.075,20
+A,measured,0.35,signature_branch_accuracy,full minus no_env,,,,0
+A,measured,0.65,promotion_recall,full minus no_env,-0.15,-0.3,0.0,20
+A,measured,0.65,inhibition_recall,full minus no_env,0.05,0.0,0.15,20
+A,measured,0.65,recall,full minus no_env,-0.05,-0.125,0.0,20
+A,measured,0.65,precision,full minus no_env,0.041666666666666664,0.0,0.125,12
+A,measured,0.65,f1,full minus no_env,-0.05833333333333333,-0.15833333333333333,0.016666666666666663,20
+A,measured,0.65,fpr,full minus no_env,0.0,0.0,0.0,20
+A,measured,0.65,wrong_sign_rate,full minus no_env,-0.041666666666666664,-0.125,0.0,12
+A,measured,0.65,direction_accuracy,full minus no_env,0.041666666666666664,0.0,0.125,12
+A,measured,0.65,abstention_rate,full minus no_env,0.025,-0.008333333333333331,0.058333333333333334,20
+A,measured,0.65,collision_recall,full minus no_env,,,,0
+A,measured,0.65,conditional_signature_recall,full minus no_env,,,,0
+A,measured,0.65,collision_precision,full minus no_env,,,,0
+A,measured,0.65,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,measured,0.65,branch_accuracy,full minus no_env,0.0,0.0,0.0,12
+A,measured,0.65,end_to_end_branch_recall,full minus no_env,-0.05,-0.125,0.0,20
+A,measured,0.65,signature_branch_accuracy,full minus no_env,,,,0
+A,noisy,0.15,promotion_recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.15,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.15,recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.15,precision,full minus no_env,0.07142857142857142,0.0,0.21428571428571427,7
+A,noisy,0.15,f1,full minus no_env,0.008333333333333331,0.0,0.024999999999999994,20
+A,noisy,0.15,fpr,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.15,wrong_sign_rate,full minus no_env,-0.07142857142857142,-0.21428571428571427,0.0,7
+A,noisy,0.15,direction_accuracy,full minus no_env,0.07142857142857142,0.0,0.21428571428571427,7
+A,noisy,0.15,abstention_rate,full minus no_env,5.551115123125783e-18,-0.024999999999999994,0.025000000000000012,20
+A,noisy,0.15,collision_recall,full minus no_env,,,,0
+A,noisy,0.15,conditional_signature_recall,full minus no_env,,,,0
+A,noisy,0.15,collision_precision,full minus no_env,,,,0
+A,noisy,0.15,collision_fpr,full minus no_env,-0.008333333333333333,-0.025,0.0,20
+A,noisy,0.15,branch_accuracy,full minus no_env,0.0,0.0,0.0,6
+A,noisy,0.15,end_to_end_branch_recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.15,signature_branch_accuracy,full minus no_env,,,,0
+A,noisy,0.35,promotion_recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.35,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.35,recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.35,precision,full minus no_env,0.0,0.0,0.0,12
+A,noisy,0.35,f1,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.35,fpr,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.35,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,12
+A,noisy,0.35,direction_accuracy,full minus no_env,0.0,0.0,0.0,12
+A,noisy,0.35,abstention_rate,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.35,collision_recall,full minus no_env,,,,0
+A,noisy,0.35,conditional_signature_recall,full minus no_env,,,,0
+A,noisy,0.35,collision_precision,full minus no_env,,,,0
+A,noisy,0.35,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.35,branch_accuracy,full minus no_env,0.0,0.0,0.0,12
+A,noisy,0.35,end_to_end_branch_recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.35,signature_branch_accuracy,full minus no_env,,,,0
+A,noisy,0.65,promotion_recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.65,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.65,recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.65,precision,full minus no_env,0.0,0.0,0.0,16
+A,noisy,0.65,f1,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.65,fpr,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.65,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,16
+A,noisy,0.65,direction_accuracy,full minus no_env,0.0,0.0,0.0,16
+A,noisy,0.65,abstention_rate,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.65,collision_recall,full minus no_env,,,,0
+A,noisy,0.65,conditional_signature_recall,full minus no_env,,,,0
+A,noisy,0.65,collision_precision,full minus no_env,,,,0
+A,noisy,0.65,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.65,branch_accuracy,full minus no_env,0.0,0.0,0.0,16
+A,noisy,0.65,end_to_end_branch_recall,full minus no_env,0.0,0.0,0.0,20
+A,noisy,0.65,signature_branch_accuracy,full minus no_env,,,,0
+A,omitted,0.15,promotion_recall,full minus no_env,-0.1,-0.25,0.0,20
+A,omitted,0.15,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.15,recall,full minus no_env,-0.05,-0.125,0.0,20
+A,omitted,0.15,precision,full minus no_env,0.0,0.0,0.0,13
+A,omitted,0.15,f1,full minus no_env,-0.06666666666666667,-0.16666666666666666,0.0,20
+A,omitted,0.15,fpr,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.15,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,13
+A,omitted,0.15,direction_accuracy,full minus no_env,0.0,0.0,0.0,13
+A,omitted,0.15,abstention_rate,full minus no_env,0.016666666666666663,0.0,0.04166666666666666,20
+A,omitted,0.15,collision_recall,full minus no_env,,,,0
+A,omitted,0.15,conditional_signature_recall,full minus no_env,,,,0
+A,omitted,0.15,collision_precision,full minus no_env,,,,0
+A,omitted,0.15,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.15,branch_accuracy,full minus no_env,0.09090909090909091,0.0,0.2727272727272727,11
+A,omitted,0.15,end_to_end_branch_recall,full minus no_env,0.0,-0.075,0.075,20
+A,omitted,0.15,signature_branch_accuracy,full minus no_env,,,,0
+A,omitted,0.35,promotion_recall,full minus no_env,0.0,-0.15,0.15,20
+A,omitted,0.35,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.35,recall,full minus no_env,0.0,-0.075,0.075,20
+A,omitted,0.35,precision,full minus no_env,0.0,-0.1,0.1,15
+A,omitted,0.35,f1,full minus no_env,0.0,-0.075,0.075,20
+A,omitted,0.35,fpr,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.35,wrong_sign_rate,full minus no_env,0.0,-0.1,0.1,15
+A,omitted,0.35,direction_accuracy,full minus no_env,0.0,-0.1,0.1,15
+A,omitted,0.35,abstention_rate,full minus no_env,0.0,-0.025000000000000012,0.025000000000000012,20
+A,omitted,0.35,collision_recall,full minus no_env,,,,0
+A,omitted,0.35,conditional_signature_recall,full minus no_env,,,,0
+A,omitted,0.35,collision_precision,full minus no_env,,,,0
+A,omitted,0.35,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.35,branch_accuracy,full minus no_env,0.0,0.0,0.0,13
+A,omitted,0.35,end_to_end_branch_recall,full minus no_env,0.025,0.0,0.075,20
+A,omitted,0.35,signature_branch_accuracy,full minus no_env,,,,0
+A,omitted,0.65,promotion_recall,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.65,inhibition_recall,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.65,recall,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.65,precision,full minus no_env,0.0,0.0,0.0,15
+A,omitted,0.65,f1,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.65,fpr,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.65,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,15
+A,omitted,0.65,direction_accuracy,full minus no_env,0.0,0.0,0.0,15
+A,omitted,0.65,abstention_rate,full minus no_env,0.008333333333333331,0.0,0.024999999999999994,20
+A,omitted,0.65,collision_recall,full minus no_env,,,,0
+A,omitted,0.65,conditional_signature_recall,full minus no_env,,,,0
+A,omitted,0.65,collision_precision,full minus no_env,,,,0
+A,omitted,0.65,collision_fpr,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.65,branch_accuracy,full minus no_env,0.0,0.0,0.0,15
+A,omitted,0.65,end_to_end_branch_recall,full minus no_env,0.0,0.0,0.0,20
+A,omitted,0.65,signature_branch_accuracy,full minus no_env,,,,0
+B,contact_only,0.35,promotion_recall,full minus no_env,,,,0
+B,contact_only,0.35,inhibition_recall,full minus no_env,,,,0
+B,contact_only,0.35,recall,full minus no_env,,,,0
+B,contact_only,0.35,precision,full minus no_env,,,,0
+B,contact_only,0.35,f1,full minus no_env,,,,0
+B,contact_only,0.35,fpr,full minus no_env,0.0,0.0,0.0,30
+B,contact_only,0.35,wrong_sign_rate,full minus no_env,,,,0
+B,contact_only,0.35,direction_accuracy,full minus no_env,,,,0
+B,contact_only,0.35,abstention_rate,full minus no_env,0.0,0.0,0.0,30
+B,contact_only,0.35,collision_recall,full minus no_env,,,,0
+B,contact_only,0.35,conditional_signature_recall,full minus no_env,,,,0
+B,contact_only,0.35,collision_precision,full minus no_env,,,,0
+B,contact_only,0.35,collision_fpr,full minus no_env,0.0,0.0,0.0,30
+B,contact_only,0.35,branch_accuracy,full minus no_env,,,,0
+B,contact_only,0.35,end_to_end_branch_recall,full minus no_env,,,,0
+B,contact_only,0.35,signature_branch_accuracy,full minus no_env,,,,0
+B,environment_signature_null,0.35,promotion_recall,full minus no_env,,,,0
+B,environment_signature_null,0.35,inhibition_recall,full minus no_env,,,,0
+B,environment_signature_null,0.35,recall,full minus no_env,,,,0
+B,environment_signature_null,0.35,precision,full minus no_env,0.0,0.0,0.0,2
+B,environment_signature_null,0.35,f1,full minus no_env,0.0,0.0,0.0,2
+B,environment_signature_null,0.35,fpr,full minus no_env,-0.03333333333333333,-0.0611111111111111,-0.01111111111111111,30
+B,environment_signature_null,0.35,wrong_sign_rate,full minus no_env,,,,0
+B,environment_signature_null,0.35,direction_accuracy,full minus no_env,,,,0
+B,environment_signature_null,0.35,abstention_rate,full minus no_env,0.033333333333333326,0.011111111111111108,0.06111111111111109,30
+B,environment_signature_null,0.35,collision_recall,full minus no_env,,,,0
+B,environment_signature_null,0.35,conditional_signature_recall,full minus no_env,,,,0
+B,environment_signature_null,0.35,collision_precision,full minus no_env,,,,0
+B,environment_signature_null,0.35,collision_fpr,full minus no_env,-0.016666666666666666,-0.03888888888888888,0.0,30
+B,environment_signature_null,0.35,branch_accuracy,full minus no_env,,,,0
+B,environment_signature_null,0.35,end_to_end_branch_recall,full minus no_env,,,,0
+B,environment_signature_null,0.35,signature_branch_accuracy,full minus no_env,,,,0
+B,inhibition,0.35,promotion_recall,full minus no_env,,,,0
+B,inhibition,0.35,inhibition_recall,full minus no_env,0.0,0.0,0.0,30
+B,inhibition,0.35,recall,full minus no_env,0.0,0.0,0.0,30
+B,inhibition,0.35,precision,full minus no_env,0.0,0.0,0.0,11
+B,inhibition,0.35,f1,full minus no_env,0.0,0.0,0.0,30
+B,inhibition,0.35,fpr,full minus no_env,0.0,0.0,0.0,30
+B,inhibition,0.35,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,11
+B,inhibition,0.35,direction_accuracy,full minus no_env,0.0,0.0,0.0,11
+B,inhibition,0.35,abstention_rate,full minus no_env,0.0,0.0,0.0,30
+B,inhibition,0.35,collision_recall,full minus no_env,,,,0
+B,inhibition,0.35,conditional_signature_recall,full minus no_env,,,,0
+B,inhibition,0.35,collision_precision,full minus no_env,,,,0
+B,inhibition,0.35,collision_fpr,full minus no_env,0.0,0.0,0.0,30
+B,inhibition,0.35,branch_accuracy,full minus no_env,0.0,0.0,0.0,11
+B,inhibition,0.35,end_to_end_branch_recall,full minus no_env,0.0,0.0,0.0,30
+B,inhibition,0.35,signature_branch_accuracy,full minus no_env,,,,0
+B,inhibition_signature,0.35,promotion_recall,full minus no_env,,,,0
+B,inhibition_signature,0.35,inhibition_recall,full minus no_env,-0.03333333333333333,-0.1,0.0,30
+B,inhibition_signature,0.35,recall,full minus no_env,-0.03333333333333333,-0.1,0.0,30
+B,inhibition_signature,0.35,precision,full minus no_env,0.0,0.0,0.0,16
+B,inhibition_signature,0.35,f1,full minus no_env,-0.03333333333333333,-0.1,0.0,30
+B,inhibition_signature,0.35,fpr,full minus no_env,0.0,0.0,0.0,30
+B,inhibition_signature,0.35,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,16
+B,inhibition_signature,0.35,direction_accuracy,full minus no_env,0.0,0.0,0.0,16
+B,inhibition_signature,0.35,abstention_rate,full minus no_env,0.005555555555555554,0.0,0.016666666666666663,30
+B,inhibition_signature,0.35,collision_recall,full minus no_env,0.0,-0.1,0.1,30
+B,inhibition_signature,0.35,conditional_signature_recall,full minus no_env,0.0625,0.0,0.1875,16
+B,inhibition_signature,0.35,collision_precision,full minus no_env,0.0,0.0,0.0,11
+B,inhibition_signature,0.35,collision_fpr,full minus no_env,0.0,0.0,0.0,30
+B,inhibition_signature,0.35,branch_accuracy,full minus no_env,0.0,0.0,0.0,16
+B,inhibition_signature,0.35,end_to_end_branch_recall,full minus no_env,-0.03333333333333333,-0.1,0.0,30
+B,inhibition_signature,0.35,signature_branch_accuracy,full minus no_env,0.0,0.0,0.0,11
+B,promotion,0.35,promotion_recall,full minus no_env,0.0,0.0,0.0,30
+B,promotion,0.35,inhibition_recall,full minus no_env,,,,0
+B,promotion,0.35,recall,full minus no_env,0.0,0.0,0.0,30
+B,promotion,0.35,precision,full minus no_env,0.0,0.0,0.0,14
+B,promotion,0.35,f1,full minus no_env,0.0,0.0,0.0,30
+B,promotion,0.35,fpr,full minus no_env,0.0,0.0,0.0,30
+B,promotion,0.35,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,14
+B,promotion,0.35,direction_accuracy,full minus no_env,0.0,0.0,0.0,14
+B,promotion,0.35,abstention_rate,full minus no_env,0.0,0.0,0.0,30
+B,promotion,0.35,collision_recall,full minus no_env,,,,0
+B,promotion,0.35,conditional_signature_recall,full minus no_env,,,,0
+B,promotion,0.35,collision_precision,full minus no_env,,,,0
+B,promotion,0.35,collision_fpr,full minus no_env,0.0,0.0,0.0,30
+B,promotion,0.35,branch_accuracy,full minus no_env,0.0,0.0,0.0,14
+B,promotion,0.35,end_to_end_branch_recall,full minus no_env,0.0,0.0,0.0,30
+B,promotion,0.35,signature_branch_accuracy,full minus no_env,,,,0
+B,promotion_signature,0.35,promotion_recall,full minus no_env,0.03333333333333333,0.0,0.1,30
+B,promotion_signature,0.35,inhibition_recall,full minus no_env,,,,0
+B,promotion_signature,0.35,recall,full minus no_env,0.03333333333333333,0.0,0.1,30
+B,promotion_signature,0.35,precision,full minus no_env,0.0,0.0,0.0,15
+B,promotion_signature,0.35,f1,full minus no_env,0.03333333333333333,0.0,0.1,30
+B,promotion_signature,0.35,fpr,full minus no_env,0.0,0.0,0.0,30
+B,promotion_signature,0.35,wrong_sign_rate,full minus no_env,0.0,0.0,0.0,15
+B,promotion_signature,0.35,direction_accuracy,full minus no_env,0.0,0.0,0.0,15
+B,promotion_signature,0.35,abstention_rate,full minus no_env,-0.005555555555555554,-0.016666666666666663,0.0,30
+B,promotion_signature,0.35,collision_recall,full minus no_env,0.03333333333333333,0.0,0.1,30
+B,promotion_signature,0.35,conditional_signature_recall,full minus no_env,0.0,0.0,0.0,15
+B,promotion_signature,0.35,collision_precision,full minus no_env,0.0,0.0,0.0,11
+B,promotion_signature,0.35,collision_fpr,full minus no_env,0.0,0.0,0.0,30
+B,promotion_signature,0.35,branch_accuracy,full minus no_env,0.0,0.0,0.0,15
+B,promotion_signature,0.35,end_to_end_branch_recall,full minus no_env,0.03333333333333333,0.0,0.1,30
+B,promotion_signature,0.35,signature_branch_accuracy,full minus no_env,0.0,0.0,0.0,11
+C,ambiguous,,edge_f1,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ambiguous,,edge_f1,Full Refinement minus Local-cost-only,-0.0006043700604369836,-0.0008368200836819772,-0.00037192003719198986,30
+C,ambiguous,,edge_f1,Oracle-relation Refinement minus Full Refinement,0.00023245002324499367,4.649000464899873e-05,0.0004184100418409886,30
+C,ambiguous,,branch_ari,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ambiguous,,branch_ari,Full Refinement minus Local-cost-only,-0.13881360977906887,-0.19220345969409536,-0.08542375986404238,30
+C,ambiguous,,branch_ari,Oracle-relation Refinement minus Full Refinement,0.05338984991502649,0.010677969983005298,0.09610172984704768,30
+C,ambiguous,,pseudotime_spearman_graph_depth,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ambiguous,,pseudotime_spearman_graph_depth,Full Refinement minus Local-cost-only,-0.004549973380548951,-0.006299963142298548,-0.002799983618799355,30
+C,ambiguous,,pseudotime_spearman_graph_depth,Oracle-relation Refinement minus Full Refinement,0.0017499897617495967,0.00034999795234991936,0.003149981571149274,30
+C,ambiguous,,coverage,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ambiguous,,coverage,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,ambiguous,,coverage,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,ambiguous,,swap_precision,Full Refinement minus Baseline Tree,,,,0
+C,ambiguous,,swap_precision,Full Refinement minus Local-cost-only,,,,0
+C,ambiguous,,swap_precision,Oracle-relation Refinement minus Full Refinement,,,,0
+C,ambiguous,,correction_recall,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ambiguous,,correction_recall,Full Refinement minus Local-cost-only,-0.43333333333333335,-0.6,-0.26666666666666666,30
+C,ambiguous,,correction_recall,Oracle-relation Refinement minus Full Refinement,0.16666666666666666,0.03333333333333333,0.3,30
+C,correct,,edge_f1,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,correct,,edge_f1,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,correct,,edge_f1,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,correct,,branch_ari,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,correct,,branch_ari,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,correct,,branch_ari,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,correct,,pseudotime_spearman_graph_depth,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,correct,,pseudotime_spearman_graph_depth,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,correct,,pseudotime_spearman_graph_depth,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,correct,,coverage,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,correct,,coverage,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,correct,,coverage,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,correct,,swap_precision,Full Refinement minus Baseline Tree,,,,0
+C,correct,,swap_precision,Full Refinement minus Local-cost-only,,,,0
+C,correct,,swap_precision,Oracle-relation Refinement minus Full Refinement,,,,0
+C,correct,,correction_recall,Full Refinement minus Baseline Tree,,,,0
+C,correct,,correction_recall,Full Refinement minus Local-cost-only,,,,0
+C,correct,,correction_recall,Oracle-relation Refinement minus Full Refinement,,,,0
+C,ineligible,,edge_f1,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ineligible,,edge_f1,Full Refinement minus Local-cost-only,-0.0007438400743839797,-0.0009762900976289735,-0.0005113900511389861,30
+C,ineligible,,edge_f1,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,ineligible,,branch_ari,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ineligible,,branch_ari,Full Refinement minus Local-cost-only,-0.17084751972808476,-0.22423736964311125,-0.11745766981305827,30
+C,ineligible,,branch_ari,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,ineligible,,pseudotime_spearman_graph_depth,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ineligible,,pseudotime_spearman_graph_depth,Full Refinement minus Local-cost-only,-0.00559996723759871,-0.007349956999348306,-0.003849977475849113,30
+C,ineligible,,pseudotime_spearman_graph_depth,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,ineligible,,coverage,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ineligible,,coverage,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,ineligible,,coverage,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,ineligible,,swap_precision,Full Refinement minus Baseline Tree,,,,0
+C,ineligible,,swap_precision,Full Refinement minus Local-cost-only,,,,0
+C,ineligible,,swap_precision,Oracle-relation Refinement minus Full Refinement,,,,0
+C,ineligible,,correction_recall,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,ineligible,,correction_recall,Full Refinement minus Local-cost-only,-0.5333333333333333,-0.7,-0.36666666666666664,30
+C,ineligible,,correction_recall,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,null_error,,edge_f1,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,null_error,,edge_f1,Full Refinement minus Local-cost-only,-0.0007903300790329785,-0.0010227801022779722,-0.0005578800557879849,30
+C,null_error,,edge_f1,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,null_error,,branch_ari,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,null_error,,branch_ari,Full Refinement minus Local-cost-only,-0.18152548971109006,-0.23491533962611655,-0.12813563979606357,30
+C,null_error,,branch_ari,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,null_error,,pseudotime_spearman_graph_depth,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,null_error,,pseudotime_spearman_graph_depth,Full Refinement minus Local-cost-only,-0.005949965189948629,-0.007699954951698226,-0.004199975428199032,30
+C,null_error,,pseudotime_spearman_graph_depth,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,null_error,,coverage,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,null_error,,coverage,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,null_error,,coverage,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,null_error,,swap_precision,Full Refinement minus Baseline Tree,,,,0
+C,null_error,,swap_precision,Full Refinement minus Local-cost-only,,,,0
+C,null_error,,swap_precision,Oracle-relation Refinement minus Full Refinement,,,,0
+C,null_error,,correction_recall,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,null_error,,correction_recall,Full Refinement minus Local-cost-only,-0.5666666666666667,-0.7333333333333333,-0.4,30
+C,null_error,,correction_recall,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,recoverable,,edge_f1,Full Refinement minus Baseline Tree,4.649000464899873e-05,0.0,0.00013947001394699622,30
+C,recoverable,,edge_f1,Full Refinement minus Local-cost-only,-0.000697350069734981,-0.0009762900976289735,-0.0004184100418409886,30
+C,recoverable,,edge_f1,Oracle-relation Refinement minus Full Refinement,0.00018596001859599493,4.649000464899873e-05,0.00037192003719198986,30
+C,recoverable,,branch_ari,Full Refinement minus Baseline Tree,0.010677969983005298,0.0,0.03203390994901589,30
+C,recoverable,,branch_ari,Full Refinement minus Local-cost-only,-0.16016954974507946,-0.22423736964311125,-0.09610172984704768,30
+C,recoverable,,branch_ari,Oracle-relation Refinement minus Full Refinement,0.04271187993202119,0.010677969983005298,0.08542375986404238,30
+C,recoverable,,pseudotime_spearman_graph_depth,Full Refinement minus Baseline Tree,0.00034999795234991936,0.0,0.001049993857049758,30
+C,recoverable,,pseudotime_spearman_graph_depth,Full Refinement minus Local-cost-only,-0.00524996928524879,-0.007349956999348306,-0.003149981571149274,30
+C,recoverable,,pseudotime_spearman_graph_depth,Oracle-relation Refinement minus Full Refinement,0.0013999918093996774,0.00034999795234991936,0.002799983618799355,30
+C,recoverable,,coverage,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,recoverable,,coverage,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,recoverable,,coverage,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,recoverable,,swap_precision,Full Refinement minus Baseline Tree,,,,0
+C,recoverable,,swap_precision,Full Refinement minus Local-cost-only,,,,0
+C,recoverable,,swap_precision,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,1
+C,recoverable,,correction_recall,Full Refinement minus Baseline Tree,0.03333333333333333,0.0,0.1,30
+C,recoverable,,correction_recall,Full Refinement minus Local-cost-only,-0.5,-0.7,-0.3,30
+C,recoverable,,correction_recall,Oracle-relation Refinement minus Full Refinement,0.13333333333333333,0.03333333333333333,0.26666666666666666,30
+C,unavailable_parent,,edge_f1,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,unavailable_parent,,edge_f1,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,unavailable_parent,,edge_f1,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,unavailable_parent,,branch_ari,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,unavailable_parent,,branch_ari,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,unavailable_parent,,branch_ari,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,unavailable_parent,,pseudotime_spearman_graph_depth,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,unavailable_parent,,pseudotime_spearman_graph_depth,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,unavailable_parent,,pseudotime_spearman_graph_depth,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,unavailable_parent,,coverage,Full Refinement minus Baseline Tree,0.0,0.0,0.0,30
+C,unavailable_parent,,coverage,Full Refinement minus Local-cost-only,0.0,0.0,0.0,30
+C,unavailable_parent,,coverage,Oracle-relation Refinement minus Full Refinement,0.0,0.0,0.0,30
+C,unavailable_parent,,swap_precision,Full Refinement minus Baseline Tree,,,,0
+C,unavailable_parent,,swap_precision,Full Refinement minus Local-cost-only,,,,0
+C,unavailable_parent,,swap_precision,Oracle-relation Refinement minus Full Refinement,,,,0
+C,unavailable_parent,,correction_recall,Full Refinement minus Baseline Tree,,,,0
+C,unavailable_parent,,correction_recall,Full Refinement minus Local-cost-only,,,,0
+C,unavailable_parent,,correction_recall,Oracle-relation Refinement minus Full Refinement,,,,0

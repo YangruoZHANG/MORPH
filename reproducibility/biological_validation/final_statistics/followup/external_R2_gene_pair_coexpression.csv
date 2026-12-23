@@ -1,0 +1,7 @@
+gene1,gene2,n_external_patients,external_patient_spearman,patient_boot_low,patient_boot_high,morph_state_spearman,morph_n_states,scope
+FASN,SCD,20,0.29473684210526313,-0.23578872369816375,0.7239326284158482,0.44236010550906235,8298,exploratory coexpression; no metabolic state truth; normalization dependence retained; not across-time effect agreement
+FASN,SQLE,20,0.20902255639097742,-0.29765159860729956,0.6684520739449926,0.19606889374656394,8298,exploratory coexpression; no metabolic state truth; normalization dependence retained; not across-time effect agreement
+FASN,SEC24A,20,0.5097744360902255,0.12494841031294775,0.7473648582804321,0.07189981021430845,8298,exploratory coexpression; no metabolic state truth; normalization dependence retained; not across-time effect agreement
+SCD,SQLE,20,0.35639097744360904,-0.15023801346062612,0.7182293153442809,0.18950592832832264,8298,exploratory coexpression; no metabolic state truth; normalization dependence retained; not across-time effect agreement
+SCD,SEC24A,20,0.3669172932330827,-0.08469977638757167,0.7080284066041995,0.12030691990635575,8298,exploratory coexpression; no metabolic state truth; normalization dependence retained; not across-time effect agreement
+SQLE,SEC24A,20,0.10827067669172932,-0.3651085073700035,0.48009471930699366,-0.02745386321688529,8298,exploratory coexpression; no metabolic state truth; normalization dependence retained; not across-time effect agreement

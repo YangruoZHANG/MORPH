@@ -1,0 +1,329 @@
+patient,clinical_subtype,author_cancer_state,gene,n_cells,mean_log_normalized,detection_fraction,label_source,temporal_order
+CID3921,HER2+,Cancer Cycling,FASN,64,0.7880143695510924,0.6875,author Cancer Epithelial; normal epithelial excluded,False
+CID3921,HER2+,Cancer Cycling,SCD,64,0.6594025958329439,0.59375,author Cancer Epithelial; normal epithelial excluded,False
+CID3921,HER2+,Cancer Cycling,SQLE,64,0.7959849920589477,0.734375,author Cancer Epithelial; normal epithelial excluded,False
+CID3921,HER2+,Cancer Cycling,SEC24A,64,0.04668710823170841,0.171875,author Cancer Epithelial; normal epithelial excluded,False
+CID3921,HER2+,Cancer Her2 SC,FASN,377,0.8855231205490603,0.8249336870026526,author Cancer Epithelial; normal epithelial excluded,False
+CID3921,HER2+,Cancer Her2 SC,SCD,377,0.7055669178697095,0.7294429708222812,author Cancer Epithelial; normal epithelial excluded,False
+CID3921,HER2+,Cancer Her2 SC,SQLE,377,0.6626172057039226,0.6923076923076923,author Cancer Epithelial; normal epithelial excluded,False
+CID3921,HER2+,Cancer Her2 SC,SEC24A,377,0.10247921334969902,0.3050397877984085,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer Cycling,FASN,7,1.814079829624721,1.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer Cycling,SCD,7,0.2129117889063699,0.2857142857142857,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer Cycling,SQLE,7,0.24142940555300033,0.2857142857142857,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer Cycling,SEC24A,7,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer LumA SC,FASN,187,1.0982640130634613,0.6096256684491979,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer LumA SC,SCD,187,0.13461306483987817,0.12834224598930483,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer LumA SC,SQLE,187,0.15074196027561942,0.17647058823529413,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer LumA SC,SEC24A,187,0.0868706419506175,0.08021390374331551,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer LumB SC,FASN,2,1.5442105531692505,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer LumB SC,SCD,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer LumB SC,SQLE,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3941,ER+,Cancer LumB SC,SEC24A,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer Cycling,FASN,13,1.2459905514350305,0.8461538461538461,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer Cycling,SCD,13,0.06212394512616671,0.07692307692307693,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer Cycling,SQLE,13,0.4646955957779518,0.46153846153846156,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer Cycling,SEC24A,13,0.2305521873327402,0.3076923076923077,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer LumA SC,FASN,194,1.2645240198705614,0.7938144329896907,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer LumA SC,SCD,194,0.052052208750518324,0.05670103092783505,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer LumA SC,SQLE,194,0.2708339131984514,0.29381443298969073,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer LumA SC,SEC24A,194,0.15880304467432277,0.18556701030927836,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer LumB SC,FASN,54,1.3222374342106007,0.7777777777777778,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer LumB SC,SCD,54,0.06667426118144283,0.09259259259259259,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer LumB SC,SQLE,54,0.3063721204245532,0.3333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID3948,ER+,Cancer LumB SC,SEC24A,54,0.08868546066460786,0.12962962962962962,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Basal SC,FASN,182,0.13471447979355908,0.21428571428571427,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Basal SC,SCD,182,0.22061081320702375,0.2967032967032967,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Basal SC,SQLE,182,0.09589782439090394,0.15934065934065933,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Basal SC,SEC24A,182,0.07046828672781096,0.15384615384615385,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Cycling,FASN,29,0.20751896603354092,0.27586206896551724,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Cycling,SCD,29,0.13748555707520452,0.2413793103448276,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Cycling,SQLE,29,0.18111092160487996,0.27586206896551724,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Cycling,SEC24A,29,0.04064461280559671,0.10344827586206896,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Her2 SC,FASN,2,0.4881860315799713,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Her2 SC,SCD,2,0.7304242253303528,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Her2 SC,SQLE,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer Her2 SC,SEC24A,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer LumA SC,FASN,8,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer LumA SC,SCD,8,0.37437204271554947,0.25,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer LumA SC,SQLE,8,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer LumA SC,SEC24A,8,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer LumB SC,FASN,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer LumB SC,SCD,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer LumB SC,SQLE,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID3963,TNBC,Cancer LumB SC,SEC24A,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Basal SC,FASN,2,1.0989680290222168,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Basal SC,SCD,2,0.8492991328239441,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Basal SC,SQLE,2,1.1479090452194214,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Basal SC,SEC24A,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Cycling,FASN,112,0.8234350238261479,0.7678571428571429,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Cycling,SCD,112,0.6667747625282833,0.6517857142857143,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Cycling,SQLE,112,2.3990749333586012,0.9196428571428571,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Cycling,SEC24A,112,0.08575920241751842,0.19642857142857142,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Her2 SC,FASN,393,0.6788346842500089,0.6590330788804071,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Her2 SC,SCD,393,0.7036276157499877,0.628498727735369,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Her2 SC,SQLE,393,1.9677693031671393,0.8931297709923665,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer Her2 SC,SEC24A,393,0.16885869550037627,0.3231552162849873,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer LumA SC,FASN,8,0.4779263362288475,0.625,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer LumA SC,SCD,8,0.22184709459543228,0.375,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer LumA SC,SQLE,8,1.3190283179283142,0.625,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer LumA SC,SEC24A,8,0.18166988343000412,0.375,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer LumB SC,FASN,6,0.3924596707026164,0.3333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer LumB SC,SCD,6,0.28698381781578064,0.3333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer LumB SC,SQLE,6,0.8261541128158569,0.3333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4066,HER2+,Cancer LumB SC,SEC24A,6,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Basal SC,FASN,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Basal SC,SCD,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Basal SC,SQLE,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Basal SC,SEC24A,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Cycling,FASN,117,1.1864825706196647,0.7008547008547008,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Cycling,SCD,117,0.9354613622029623,0.6239316239316239,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Cycling,SQLE,117,0.27809193653938097,0.28205128205128205,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Cycling,SEC24A,117,0.2073199616538154,0.2222222222222222,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Her2 SC,FASN,6,1.6438364187876384,0.6666666666666666,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Her2 SC,SCD,6,0.5697881182034811,0.3333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Her2 SC,SQLE,6,0.2611645261446635,0.16666666666666666,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer Her2 SC,SEC24A,6,0.35194774468739826,0.16666666666666666,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer LumA SC,FASN,1827,1.154327029338872,0.6770662287903667,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer LumA SC,SCD,1827,0.8725699015373601,0.5413245758073344,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer LumA SC,SQLE,1827,0.1680122009214966,0.14723590585659552,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer LumA SC,SEC24A,1827,0.10938537946214556,0.09688013136288999,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer LumB SC,FASN,401,1.3115015923233697,0.6683291770573566,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer LumB SC,SCD,401,0.937311813272443,0.5211970074812967,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer LumB SC,SQLE,401,0.13541831087293174,0.09476309226932668,author Cancer Epithelial; normal epithelial excluded,False
+CID4067,ER+,Cancer LumB SC,SEC24A,401,0.08174572754976459,0.057356608478802994,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Basal SC,FASN,46,0.7442888734133347,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Basal SC,SCD,46,0.3568810237490613,0.2391304347826087,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Basal SC,SQLE,46,0.2588334200174912,0.1956521739130435,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Basal SC,SEC24A,46,0.03737592956294184,0.043478260869565216,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Cycling,FASN,120,0.8621029831469059,0.6416666666666667,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Cycling,SCD,120,0.5863077245652676,0.49166666666666664,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Cycling,SQLE,120,0.44430216078956924,0.43333333333333335,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Cycling,SEC24A,120,0.1794641613960266,0.24166666666666667,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Her2 SC,FASN,280,1.0185234738247735,0.6321428571428571,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Her2 SC,SCD,280,0.5594664816345487,0.3821428571428571,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Her2 SC,SQLE,280,0.43941434238638194,0.3535714285714286,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer Her2 SC,SEC24A,280,0.09998057910374232,0.11071428571428571,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer LumA SC,FASN,3553,0.6633196396455945,0.5499577821559246,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer LumA SC,SCD,3553,0.4004371350008838,0.3377427526034337,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer LumA SC,SQLE,3553,0.352019219902781,0.3484379397692091,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer LumA SC,SEC24A,3553,0.16779736939229464,0.1933577258654658,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer LumB SC,FASN,54,0.8941404444200022,0.5185185185185185,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer LumB SC,SCD,54,0.3686394349292473,0.2037037037037037,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer LumB SC,SQLE,54,0.17107516196038988,0.1111111111111111,author Cancer Epithelial; normal epithelial excluded,False
+CID4290A,ER+,Cancer LumB SC,SEC24A,54,0.09287577425992047,0.07407407407407407,author Cancer Epithelial; normal epithelial excluded,False
+CID4461,ER+,Cancer Cycling,FASN,33,0.590015917113333,0.3333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4461,ER+,Cancer Cycling,SCD,33,0.21338891621791956,0.12121212121212122,author Cancer Epithelial; normal epithelial excluded,False
+CID4461,ER+,Cancer Cycling,SQLE,33,0.5911189227393179,0.36363636363636365,author Cancer Epithelial; normal epithelial excluded,False
+CID4461,ER+,Cancer Cycling,SEC24A,33,0.0700890024503072,0.06060606060606061,author Cancer Epithelial; normal epithelial excluded,False
+CID4461,ER+,Cancer LumB SC,FASN,174,0.34514243849392595,0.1896551724137931,author Cancer Epithelial; normal epithelial excluded,False
+CID4461,ER+,Cancer LumB SC,SCD,174,0.11731518650877065,0.07471264367816093,author Cancer Epithelial; normal epithelial excluded,False
+CID4461,ER+,Cancer LumB SC,SQLE,174,0.40216524847622576,0.22988505747126436,author Cancer Epithelial; normal epithelial excluded,False
+CID4461,ER+,Cancer LumB SC,SEC24A,174,0.016082456742209948,0.011494252873563218,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Basal SC,FASN,3,0.16357760628064474,0.3333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Basal SC,SCD,3,0.748276948928833,0.3333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Basal SC,SQLE,3,0.27282289663950604,0.3333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Basal SC,SEC24A,3,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Cycling,FASN,47,0.8323651970701015,0.6808510638297872,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Cycling,SCD,47,0.4423732969989168,0.48936170212765956,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Cycling,SQLE,47,0.5506808136371856,0.6170212765957447,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Cycling,SEC24A,47,0.09011420544157638,0.19148936170212766,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Her2 SC,FASN,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Her2 SC,SCD,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Her2 SC,SQLE,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer Her2 SC,SEC24A,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer LumA SC,FASN,582,0.48420095428363563,0.42955326460481097,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer LumA SC,SCD,582,0.23296719162222446,0.24398625429553264,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer LumA SC,SQLE,582,0.3708996870058918,0.4020618556701031,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer LumA SC,SEC24A,582,0.11593394611299652,0.15979381443298968,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer LumB SC,FASN,25,0.9120611655712128,0.52,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer LumB SC,SCD,25,0.5800232428312302,0.44,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer LumB SC,SQLE,25,0.4593380749225616,0.44,author Cancer Epithelial; normal epithelial excluded,False
+CID4463,ER+,Cancer LumB SC,SEC24A,25,0.1292739200592041,0.24,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer Basal SC,FASN,22,0.22984396463090723,0.13636363636363635,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer Basal SC,SCD,22,0.012677009810100903,0.045454545454545456,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer Basal SC,SQLE,22,0.5227801583030007,0.2727272727272727,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer Basal SC,SEC24A,22,0.0994880199432373,0.045454545454545456,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer Cycling,FASN,97,0.4660047919479842,0.26804123711340205,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer Cycling,SCD,97,0.03725018390675181,0.020618556701030927,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer Cycling,SQLE,97,0.31470647423537734,0.18556701030927836,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer Cycling,SEC24A,97,0.04568267851760707,0.020618556701030927,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer LumB SC,FASN,5,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer LumB SC,SCD,5,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer LumB SC,SQLE,5,1.0251063346862792,0.4,author Cancer Epithelial; normal epithelial excluded,False
+CID4465,TNBC,Cancer LumB SC,SEC24A,5,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Basal SC,FASN,10,0.4361284375190735,0.4,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Basal SC,SCD,10,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Basal SC,SQLE,10,0.3964682251214981,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Basal SC,SEC24A,10,0.16917480826377868,0.2,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Cycling,FASN,28,0.29732089596135275,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Cycling,SCD,28,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Cycling,SQLE,28,0.6205718708889825,0.7857142857142857,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Cycling,SEC24A,28,0.07893931652818408,0.10714285714285714,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Her2 SC,FASN,5,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Her2 SC,SCD,5,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Her2 SC,SQLE,5,0.08357436656951904,0.2,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer Her2 SC,SEC24A,5,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer LumA SC,FASN,169,0.24953167819412503,0.3254437869822485,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer LumA SC,SCD,169,0.00608050399983423,0.005917159763313609,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer LumA SC,SQLE,169,0.3963353604783673,0.5029585798816568,author Cancer Epithelial; normal epithelial excluded,False
+CID4471,ER+,Cancer LumA SC,SEC24A,169,0.10138966125496746,0.14792899408284024,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer Basal SC,FASN,711,0.03788035037061501,0.06751054852320675,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer Basal SC,SCD,711,0.040010008306023775,0.053445850914205346,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer Basal SC,SQLE,711,0.11224858045745667,0.15471167369901548,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer Basal SC,SEC24A,711,0.03854594003466782,0.06188466947960619,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer Cycling,FASN,459,0.064885935719756,0.11328976034858387,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer Cycling,SCD,459,0.06170949135340896,0.08496732026143791,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer Cycling,SQLE,459,0.16736905432604496,0.23093681917211328,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer Cycling,SEC24A,459,0.01851702629221291,0.054466230936819175,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer LumA SC,FASN,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer LumA SC,SCD,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer LumA SC,SQLE,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer LumA SC,SEC24A,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer LumB SC,FASN,12,0.199597696463267,0.08333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer LumB SC,SCD,12,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer LumB SC,SQLE,12,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4495,TNBC,Cancer LumB SC,SEC24A,12,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Basal SC,FASN,646,0.18463459274163557,0.33126934984520123,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Basal SC,SCD,646,0.058380954152105764,0.0913312693498452,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Basal SC,SQLE,646,0.24643796131060958,0.39164086687306504,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Basal SC,SEC24A,646,0.024330020850472405,0.07275541795665634,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Cycling,FASN,246,0.2291046846809426,0.4146341463414634,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Cycling,SCD,246,0.0877318527640366,0.18699186991869918,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Cycling,SQLE,246,0.3379004627345054,0.5,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Cycling,SEC24A,246,0.023097919921080273,0.06910569105691057,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Her2 SC,FASN,1,1.7552145719528198,1.0,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Her2 SC,SCD,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Her2 SC,SQLE,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer Her2 SC,SEC24A,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer LumB SC,FASN,1,1.7040938138961792,1.0,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer LumB SC,SCD,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer LumB SC,SQLE,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID44971,TNBC,Cancer LumB SC,SEC24A,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Basal SC,FASN,369,0.5952018584177746,0.46612466124661245,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Basal SC,SCD,369,1.0179900785448752,0.6504065040650406,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Basal SC,SQLE,369,0.7216612050526834,0.5230352303523035,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Basal SC,SEC24A,369,0.0731656643837125,0.06775067750677506,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Cycling,FASN,1583,0.8025090023734038,0.6765634870499052,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Cycling,SCD,1583,1.0165205079772694,0.7346809854706254,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Cycling,SQLE,1583,0.7885889884646904,0.6632975363234365,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Cycling,SEC24A,1583,0.06788741033324243,0.09602021478205938,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Her2 SC,FASN,1912,0.857138649392951,0.6569037656903766,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Her2 SC,SCD,1912,1.13735773910819,0.7243723849372385,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Her2 SC,SQLE,1912,0.7510031143585258,0.5925732217573222,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer Her2 SC,SEC24A,1912,0.06758729386373294,0.09152719665271966,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer LumA SC,FASN,51,0.7946828603744507,0.5098039215686274,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer LumA SC,SCD,51,0.9579354980412651,0.5490196078431373,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer LumA SC,SQLE,51,0.7374408502204746,0.45098039215686275,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer LumA SC,SEC24A,51,0.14585638280008353,0.11764705882352941,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer LumB SC,FASN,103,0.8010571098443374,0.5145631067961165,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer LumB SC,SCD,103,1.1798101672269765,0.6116504854368932,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer LumB SC,SQLE,103,0.6295524086188344,0.4368932038834951,author Cancer Epithelial; normal epithelial excluded,False
+CID44991,TNBC,Cancer LumB SC,SEC24A,103,0.045141395434592536,0.038834951456310676,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Basal SC,FASN,502,0.12250590989314228,0.2549800796812749,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Basal SC,SCD,502,0.32557591968086136,0.40039840637450197,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Basal SC,SQLE,502,0.32081769623485695,0.43824701195219123,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Basal SC,SEC24A,502,0.09734519161432388,0.23107569721115537,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Cycling,FASN,500,0.14754593431949614,0.326,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Cycling,SCD,500,0.3292661254405975,0.44,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Cycling,SQLE,500,0.35770279297232627,0.502,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Cycling,SEC24A,500,0.11273145949840546,0.284,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Her2 SC,FASN,31,0.0275553003434212,0.03225806451612903,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Her2 SC,SCD,31,0.14524946674223868,0.06451612903225806,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Her2 SC,SQLE,31,0.19022520126834994,0.12903225806451613,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer Her2 SC,SEC24A,31,0.15388703346252441,0.06451612903225806,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer LumA SC,FASN,14,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer LumA SC,SCD,14,0.24137424571173532,0.14285714285714285,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer LumA SC,SQLE,14,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer LumA SC,SEC24A,14,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer LumB SC,FASN,11,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer LumB SC,SCD,11,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer LumB SC,SQLE,11,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4513,TNBC,Cancer LumB SC,SEC24A,11,0.23608381097966974,0.09090909090909091,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Basal SC,FASN,1200,0.4761832354590297,0.6191666666666666,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Basal SC,SCD,1200,0.1786050908640027,0.2758333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Basal SC,SQLE,1200,0.43358771270761887,0.5125,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Basal SC,SEC24A,1200,0.048703020165363944,0.1075,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Cycling,FASN,927,0.5491411987181749,0.7044228694714132,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Cycling,SCD,927,0.16853554484945799,0.32362459546925565,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Cycling,SQLE,927,0.4304278539302794,0.5598705501618123,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Cycling,SEC24A,927,0.04327001257075204,0.1262135922330097,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Her2 SC,FASN,30,0.2283970316251119,0.16666666666666666,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Her2 SC,SCD,30,0.2285471479098002,0.13333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Her2 SC,SQLE,30,0.15172287225723266,0.1,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer Her2 SC,SEC24A,30,0.0541877547899882,0.03333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer LumB SC,FASN,12,0.15129010876019797,0.08333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer LumB SC,SCD,12,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer LumB SC,SQLE,12,0.38494908809661865,0.16666666666666666,author Cancer Epithelial; normal epithelial excluded,False
+CID4515,TNBC,Cancer LumB SC,SEC24A,12,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Basal SC,FASN,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Basal SC,SCD,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Basal SC,SQLE,1,1.464800477027893,1.0,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Basal SC,SEC24A,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Cycling,FASN,236,0.7240525292137922,0.5847457627118644,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Cycling,SCD,236,0.684464287454799,0.597457627118644,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Cycling,SQLE,236,0.9832128562917144,0.7076271186440678,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Cycling,SEC24A,236,0.09793577033836963,0.17796610169491525,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Her2 SC,FASN,567,0.8218737253804266,0.6419753086419753,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Her2 SC,SCD,567,0.7240640234326979,0.6190476190476191,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Her2 SC,SQLE,567,0.930028609786925,0.6825396825396826,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer Her2 SC,SEC24A,567,0.06972748169928421,0.1728395061728395,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer LumB SC,FASN,9,0.41297365559471977,0.2222222222222222,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer LumB SC,SCD,9,0.5262600051032172,0.2222222222222222,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer LumB SC,SQLE,9,0.3544350332683987,0.2222222222222222,author Cancer Epithelial; normal epithelial excluded,False
+CID45171,HER2+,Cancer LumB SC,SEC24A,9,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Basal SC,FASN,545,0.12441921206789279,0.23302752293577983,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Basal SC,SCD,545,0.46662846318352114,0.47339449541284406,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Basal SC,SQLE,545,0.20684915540415214,0.30275229357798167,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Basal SC,SEC24A,545,0.07494090481088796,0.1963302752293578,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Cycling,FASN,531,0.11763668123443248,0.2598870056497175,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Cycling,SCD,531,0.4330148730153418,0.4613935969868173,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Cycling,SQLE,531,0.25623684094450566,0.3785310734463277,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Cycling,SEC24A,531,0.04984876082722525,0.160075329566855,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Her2 SC,FASN,67,0.04696674667187591,0.04477611940298507,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Her2 SC,SCD,67,0.26575358590083337,0.208955223880597,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Her2 SC,SQLE,67,0.08883665301906529,0.1044776119402985,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer Her2 SC,SEC24A,67,0.07813517593625766,0.07462686567164178,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer LumA SC,FASN,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer LumA SC,SCD,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer LumA SC,SQLE,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer LumA SC,SEC24A,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer LumB SC,FASN,22,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer LumB SC,SCD,22,0.25322596593336627,0.13636363636363635,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer LumB SC,SQLE,22,0.08117953755638817,0.045454545454545456,author Cancer Epithelial; normal epithelial excluded,False
+CID4523,TNBC,Cancer LumB SC,SEC24A,22,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Basal SC,FASN,71,1.4000438174731296,0.8169014084507042,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Basal SC,SCD,71,0.1564702656067593,0.2112676056338028,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Basal SC,SQLE,71,0.24798275488363186,0.3380281690140845,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Basal SC,SEC24A,71,0.10688460523813544,0.1267605633802817,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Cycling,FASN,15,1.1036356409390768,0.8,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Cycling,SCD,15,0.15823460817337037,0.26666666666666666,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Cycling,SQLE,15,0.32491316000620524,0.4,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Cycling,SEC24A,15,0.07765312592188517,0.13333333333333333,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Her2 SC,FASN,33,1.4856565630797185,0.8181818181818182,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Her2 SC,SCD,33,0.054335061347845826,0.06060606060606061,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Her2 SC,SQLE,33,0.09742876616391269,0.12121212121212122,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer Her2 SC,SEC24A,33,0.0944133974385984,0.15151515151515152,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer LumA SC,FASN,1145,1.206524639358687,0.8375545851528384,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer LumA SC,SCD,1145,0.13295961523420424,0.26812227074235806,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer LumA SC,SQLE,1145,0.23679432768748837,0.422707423580786,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer LumA SC,SEC24A,1145,0.08741453201489678,0.1965065502183406,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer LumB SC,FASN,451,1.3966719643636183,0.8159645232815964,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer LumB SC,SCD,451,0.15711204288011116,0.22394678492239467,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer LumB SC,SQLE,451,0.2414406195382057,0.3348115299334812,author Cancer Epithelial; normal epithelial excluded,False
+CID4530N,ER+,Cancer LumB SC,SEC24A,451,0.05852686063677667,0.10199556541019955,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Basal SC,FASN,1,0.6335721611976624,1.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Basal SC,SCD,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Basal SC,SQLE,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Basal SC,SEC24A,1,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Cycling,FASN,195,0.2833266829833006,0.5641025641025641,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Cycling,SCD,195,0.2338561142102266,0.4512820512820513,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Cycling,SQLE,195,0.5154636001739746,0.6871794871794872,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Cycling,SEC24A,195,0.0450334886327768,0.15384615384615385,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Her2 SC,FASN,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Her2 SC,SCD,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Her2 SC,SQLE,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer Her2 SC,SEC24A,2,0.0,0.0,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer LumB SC,FASN,2025,0.2988451026104115,0.47555555555555556,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer LumB SC,SCD,2025,0.21880072837258563,0.4088888888888889,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer LumB SC,SQLE,2025,0.4603728134985323,0.6424691358024691,author Cancer Epithelial; normal epithelial excluded,False
+CID4535,ER+,Cancer LumB SC,SEC24A,2025,0.05480177147520913,0.12839506172839507,author Cancer Epithelial; normal epithelial excluded,False

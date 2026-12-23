@@ -1,0 +1,10 @@
+cohort,label,k,n,tau_fraction,design
+R0-b0,R0 WI38 D1,2.0,4.0,,stimulus
+R0-b0,R0 WI38 D20,2.0,4.0,,stimulus
+R0-b0,R0 breast CAF,2.0,4.0,,unordered functional state
+R1-b0,R1 219011,6.0,6.0,,paired in-vitro endpoints
+R1-b0,R1 194123,6.0,6.0,,paired in-vitro endpoints
+R2-b0,R2 66301,2.0,4.0,0.25,clinical-label vs separate τ-endpoint
+R2-b0,R2 41227,1.0,4.0,0.0,clinical-label vs separate τ-endpoint
+R2-b0,R2 59246,2.0,4.0,0.25,clinical-label vs separate τ-endpoint
+R2-b0,R2 3893,1.0,4.0,0.0,clinical-label vs separate τ-endpoint

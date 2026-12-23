@@ -1,0 +1,7 @@
+cohort,min_states,n_branches,assigned_states,ARI_vs_min50,scope
+R0-b0,40,32,1493,0.4239483051555974,topology extraction resolution only; no refit robustness
+R0-b0,50,24,1450,1.0,topology extraction resolution only; no refit robustness
+R0-b0,75,14,1305,0.4360141955855999,topology extraction resolution only; no refit robustness
+R2-b0,40,84,4089,0.6450792403869918,topology extraction resolution only; no refit robustness
+R2-b0,50,72,4508,1.0,topology extraction resolution only; no refit robustness
+R2-b0,75,45,4207,0.34075315573839476,topology extraction resolution only; no refit robustness

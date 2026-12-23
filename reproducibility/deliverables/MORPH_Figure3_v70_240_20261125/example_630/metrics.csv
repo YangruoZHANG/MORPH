@@ -1,0 +1,5 @@
+root,method,n_valid,n_truth_support,n_truth_evaluable,n_common,rho_own,rho,n_input,source_native_rank,branch_ari,topology_branch_ari,topology_status,edge_precision,edge_recall,edge_f1,shortcut_rate,connectivity,acyclic,invalid_edge_rate,cross_origin_edges,n_edges,n_true_edges
+0,MORPH,1,53,1,1,,,1,1,,,PROJECTED_MILESTONE,0.0,0.0,0.0,,1.0,1.0,,0,0,4
+0,Root-MSF,1,53,1,1,,,1,1,,,PROJECTED_MILESTONE,0.0,0.0,0.0,,1.0,1.0,,0,0,4
+1,MORPH,65,66,65,65,0.9697658410308041,0.9697658410308041,65,1,0.1484242871775327,0.38076845666529296,PROJECTED_MILESTONE,0.7142857142857143,1.0,0.8333333333333333,0.0,1.0,1.0,0.0,0,64,5
+1,Root-MSF,65,66,65,65,0.9092319628161086,0.9092319628161086,65,1,0.1484242871775327,0.046956348861193604,PROJECTED_MILESTONE,0.7142857142857143,1.0,0.8333333333333333,0.0,1.0,1.0,0.0,0,64,5

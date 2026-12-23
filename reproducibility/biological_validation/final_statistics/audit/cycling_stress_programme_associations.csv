@@ -1,0 +1,16 @@
+cohort,confound_programme,rho_to_fixed_panel_score,n_states,independent_genes
+R0-b0,external_curated::STRESS_RESPONSE,-0.11879228708552057,2599,not guaranteed; catalogue overlap retained
+R0-b0,Hallmark_2020::Hypoxia,0.036961134354815114,2599,not guaranteed; catalogue overlap retained
+R0-b0,Hallmark_2020::G2-M Checkpoint,-0.06782711722460567,2599,not guaranteed; catalogue overlap retained
+R0-b0,Hallmark_2020::E2F Targets,-0.01598864073882208,2599,not guaranteed; catalogue overlap retained
+R0-b0,Hallmark_2020::p53 Pathway,-0.014903428583685067,2599,not guaranteed; catalogue overlap retained
+R1-b0,external_curated::STRESS_RESPONSE,0.6048482847122487,439,not guaranteed; catalogue overlap retained
+R1-b0,Hallmark_2020::Hypoxia,0.1843322978392436,439,not guaranteed; catalogue overlap retained
+R1-b0,Hallmark_2020::G2-M Checkpoint,0.06005643897819157,439,not guaranteed; catalogue overlap retained
+R1-b0,Hallmark_2020::E2F Targets,0.11441914571115111,439,not guaranteed; catalogue overlap retained
+R1-b0,Hallmark_2020::p53 Pathway,-0.0032561741345438606,439,not guaranteed; catalogue overlap retained
+R2-b0,external_curated::STRESS_RESPONSE,0.04864169290078784,8298,not guaranteed; catalogue overlap retained
+R2-b0,Hallmark_2020::Hypoxia,0.026044260235077655,8298,not guaranteed; catalogue overlap retained
+R2-b0,Hallmark_2020::G2-M Checkpoint,0.32312907415369957,8298,not guaranteed; catalogue overlap retained
+R2-b0,Hallmark_2020::E2F Targets,0.2009826384288985,8298,not guaranteed; catalogue overlap retained
+R2-b0,Hallmark_2020::p53 Pathway,0.06273106209329023,8298,not guaranteed; catalogue overlap retained

@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "approved_main_and_supplement_assets_unchanged": [
+    "manuscript/figures/AMCP_result.png",
+    "manuscript/figures/Figure1_Spatially resolved reconstruction of root-conditioned trajectories.png",
+    "manuscript/figures/Figure2_Soft root sharing and evidence-guided organization of trajectory forests.png",
+    "manuscript/figures/Figure3_State-constrained forests improve branch recovery across diverse trajectory regimes.png",
+    "manuscript/figures/Figure4_Root-conditioned trajectories resolve distinct and shared biological programs.png",
+    "manuscript/supplementary_fig/Supplement_B_all_datasets_merged_trajectories.png",
+    "manuscript/supplementary_fig/Supplement_C_all_datasets_spatial_biology_preview.png",
+    "manuscript/workflow/workflow.jpg"
+  ],
+  "immutable_v70_reference_hashes_checked": 2251,
+  "principal_edges_identical": 283,
+  "contact_candidates_recomputed_from_raw_counts": 7889,
+  "displayed_contacts_match": [
+    {
+      "event": "E1",
+      "ligand": "CXCL12",
+      "receptor": "CXCR4",
+      "distance_um": 7.111808010557947
+    },
+    {
+      "event": "E2",
+      "ligand": "CD274",
+      "receptor": "PDCD1",
+      "distance_um": 48.9432982369439
+    }
+  ],
+  "formal_CMI_calls_claimed_for_these_contacts": false,
+  "approved_supplementary_datasets": [
+    {
+      "dataset": "GSE",
+      "roots": 4
+    },
+    {
+      "dataset": "GSE193460",
+      "roots": 2
+    },
+    {
+      "dataset": "GSE245582",
+      "roots": 3
+    },
+    {
+      "dataset": "xenium_breast",
+      "roots": 3
+    },
+    {
+      "dataset": "xenium_lung",
+      "roots": 3
+    },
+    {
+      "dataset": "xenium_melanoma",
+      "roots": 2
+    },
+    {
+      "dataset": "xenium_pancreatic",
+      "roots": 3
+    }
+  ]
+}

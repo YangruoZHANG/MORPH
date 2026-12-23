@@ -1,0 +1,9 @@
+cohort,condition,method,reference,analysis,n_common_states,n_evaluable,n_concordant,direction_concordance,across_gene_spearman,morph_effect_definition
+R0-b0,held14,MORPH,GSE110021,TGFb_minus_control_D1,2590,4,2,0.5,-0.39999999999999997,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R0-b0,held14,MORPH,GSE110021,TGFb_minus_control_D20,2590,4,2,0.5,-0.39999999999999997,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R0-b0,held14,CellRank-on-DPT,GSE110021,TGFb_minus_control_D1,2590,4,2,0.5,0.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R0-b0,held14,CellRank-on-DPT,GSE110021,TGFb_minus_control_D20,2590,4,2,0.5,0.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R0-b0,held14,PAGA+DPT,GSE110021,TGFb_minus_control_D1,2590,4,2,0.5,0.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R0-b0,held14,PAGA+DPT,GSE110021,TGFb_minus_control_D20,2590,4,2,0.5,0.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R0-b0,held14,Palantir,GSE110021,TGFb_minus_control_D1,2590,4,2,0.5,0.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R0-b0,held14,Palantir,GSE110021,TGFb_minus_control_D20,2590,4,2,0.5,0.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast

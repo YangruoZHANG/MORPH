@@ -1,0 +1,13 @@
+cohort,method_a,method_b,pseudotime_spearman,identical_rank_order
+R0-b0,CellRank-on-DPT,MORPH,0.8451197490721127,False
+R0-b0,CellRank-on-DPT,PAGA+DPT,1.0,True
+R0-b0,CellRank-on-DPT,Palantir,0.9424016453288373,False
+R0-b0,MORPH,PAGA+DPT,0.8451197490721127,False
+R0-b0,MORPH,Palantir,0.7520687973555039,False
+R0-b0,PAGA+DPT,Palantir,0.9424016453288373,False
+R2-b0,CellRank-on-DPT,MORPH,0.4347805462218474,False
+R2-b0,CellRank-on-DPT,PAGA+DPT,1.0,True
+R2-b0,CellRank-on-DPT,Palantir,0.11274424341463965,False
+R2-b0,MORPH,PAGA+DPT,0.4347805462218474,False
+R2-b0,MORPH,Palantir,0.6198637782435878,False
+R2-b0,PAGA+DPT,Palantir,0.11274424341463965,False

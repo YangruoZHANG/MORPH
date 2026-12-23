@@ -1,0 +1,127 @@
+method,stage,status,detail,view,trial
+MORPH,ranking,COMPLETE,429/439 finite; root rank 1,WholeCell,full
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,full
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,full
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,WholeCell,full
+PAGA+DPT,native_layer,COMPLETE,3 groups,WholeCell,full
+Palantir,ranking,COMPLETE,439/439 finite; root rank 4,WholeCell,full
+Palantir,native_layer,COMPLETE,2 terminal probabilities,WholeCell,full
+MORPH,ranking,COMPLETE,425/439 finite; root rank 1,WholeCell,202615801
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615801
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615801
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,WholeCell,202615801
+PAGA+DPT,native_layer,COMPLETE,3 groups,WholeCell,202615801
+Palantir,ranking,COMPLETE,439/439 finite; root rank 3,WholeCell,202615801
+Palantir,native_layer,COMPLETE,2 terminal probabilities,WholeCell,202615801
+MORPH,ranking,COMPLETE,412/439 finite; root rank 1,WholeCell,202615802
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615802
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615802
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,WholeCell,202615802
+PAGA+DPT,native_layer,COMPLETE,3 groups,WholeCell,202615802
+Palantir,ranking,COMPLETE,439/439 finite; root rank 4,WholeCell,202615802
+Palantir,native_layer,COMPLETE,2 terminal probabilities,WholeCell,202615802
+MORPH,ranking,COMPLETE,417/439 finite; root rank 1,WholeCell,202615803
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615803
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615803
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,WholeCell,202615803
+PAGA+DPT,native_layer,COMPLETE,3 groups,WholeCell,202615803
+Palantir,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615803
+Palantir,native_layer,COMPLETE,2 terminal probabilities,WholeCell,202615803
+MORPH,ranking,COMPLETE,423/439 finite; root rank 1,WholeCell,202615804
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615804
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615804
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,WholeCell,202615804
+PAGA+DPT,native_layer,COMPLETE,3 groups,WholeCell,202615804
+Palantir,ranking,COMPLETE,439/439 finite; root rank 4,WholeCell,202615804
+Palantir,native_layer,COMPLETE,2 terminal probabilities,WholeCell,202615804
+MORPH,ranking,COMPLETE,427/439 finite; root rank 1,WholeCell,202615805
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615805
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615805
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,WholeCell,202615805
+PAGA+DPT,native_layer,COMPLETE,3 groups,WholeCell,202615805
+Palantir,ranking,COMPLETE,439/439 finite; root rank 3,WholeCell,202615805
+Palantir,native_layer,COMPLETE,2 terminal probabilities,WholeCell,202615805
+MORPH,ranking,COMPLETE,427/439 finite; root rank 1,WholeCell,202615806
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615806
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615806
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,WholeCell,202615806
+PAGA+DPT,native_layer,COMPLETE,4 groups,WholeCell,202615806
+Palantir,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615806
+Palantir,native_layer,COMPLETE,2 terminal probabilities,WholeCell,202615806
+MORPH,ranking,COMPLETE,427/439 finite; root rank 1,WholeCell,202615807
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615807
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615807
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,WholeCell,202615807
+PAGA+DPT,native_layer,COMPLETE,3 groups,WholeCell,202615807
+Palantir,ranking,COMPLETE,439/439 finite; root rank 2,WholeCell,202615807
+Palantir,native_layer,COMPLETE,1 terminal probabilities,WholeCell,202615807
+MORPH,ranking,COMPLETE,423/439 finite; root rank 1,WholeCell,202615808
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615808
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,WholeCell,202615808
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,WholeCell,202615808
+PAGA+DPT,native_layer,COMPLETE,4 groups,WholeCell,202615808
+Palantir,ranking,COMPLETE,439/439 finite; root rank 2,WholeCell,202615808
+Palantir,native_layer,COMPLETE,1 terminal probabilities,WholeCell,202615808
+MORPH,ranking,COMPLETE,384/439 finite; root rank 1,Nuclear,full
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,full
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,full
+CellRank-on-DPT,native_layer,COMPLETE,2 terminal groups,Nuclear,full
+PAGA+DPT,native_layer,COMPLETE,4 groups,Nuclear,full
+Palantir,ranking,COMPLETE,439/439 finite; root rank 8,Nuclear,full
+Palantir,native_layer,COMPLETE,2 terminal probabilities,Nuclear,full
+MORPH,ranking,COMPLETE,390/439 finite; root rank 1,Nuclear,202615801
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615801
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615801
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,Nuclear,202615801
+PAGA+DPT,native_layer,COMPLETE,2 groups,Nuclear,202615801
+Palantir,ranking,COMPLETE,439/439 finite; root rank 7,Nuclear,202615801
+Palantir,native_layer,COMPLETE,2 terminal probabilities,Nuclear,202615801
+MORPH,ranking,COMPLETE,392/439 finite; root rank 1,Nuclear,202615802
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615802
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615802
+CellRank-on-DPT,native_layer,COMPLETE,2 terminal groups,Nuclear,202615802
+PAGA+DPT,native_layer,COMPLETE,4 groups,Nuclear,202615802
+Palantir,ranking,COMPLETE,439/439 finite; root rank 9,Nuclear,202615802
+Palantir,native_layer,COMPLETE,1 terminal probabilities,Nuclear,202615802
+MORPH,ranking,COMPLETE,393/439 finite; root rank 1,Nuclear,202615803
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615803
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615803
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,Nuclear,202615803
+PAGA+DPT,native_layer,COMPLETE,3 groups,Nuclear,202615803
+Palantir,ranking,COMPLETE,439/439 finite; root rank 6,Nuclear,202615803
+Palantir,native_layer,COMPLETE,1 terminal probabilities,Nuclear,202615803
+MORPH,ranking,COMPLETE,394/439 finite; root rank 1,Nuclear,202615804
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615804
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615804
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,Nuclear,202615804
+PAGA+DPT,native_layer,COMPLETE,3 groups,Nuclear,202615804
+Palantir,ranking,COMPLETE,439/439 finite; root rank 9,Nuclear,202615804
+Palantir,native_layer,COMPLETE,1 terminal probabilities,Nuclear,202615804
+MORPH,ranking,COMPLETE,399/439 finite; root rank 1,Nuclear,202615805
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615805
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615805
+CellRank-on-DPT,native_layer,COMPLETE,2 terminal groups,Nuclear,202615805
+PAGA+DPT,native_layer,COMPLETE,3 groups,Nuclear,202615805
+Palantir,ranking,COMPLETE,439/439 finite; root rank 12,Nuclear,202615805
+Palantir,native_layer,COMPLETE,1 terminal probabilities,Nuclear,202615805
+MORPH,ranking,COMPLETE,396/439 finite; root rank 1,Nuclear,202615806
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615806
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615806
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,Nuclear,202615806
+PAGA+DPT,native_layer,COMPLETE,3 groups,Nuclear,202615806
+Palantir,ranking,COMPLETE,439/439 finite; root rank 8,Nuclear,202615806
+Palantir,native_layer,COMPLETE,1 terminal probabilities,Nuclear,202615806
+MORPH,ranking,COMPLETE,401/439 finite; root rank 1,Nuclear,202615807
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615807
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615807
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,Nuclear,202615807
+PAGA+DPT,native_layer,COMPLETE,4 groups,Nuclear,202615807
+Palantir,ranking,COMPLETE,439/439 finite; root rank 5,Nuclear,202615807
+Palantir,native_layer,COMPLETE,1 terminal probabilities,Nuclear,202615807
+MORPH,ranking,COMPLETE,389/439 finite; root rank 1,Nuclear,202615808
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615808
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1,Nuclear,202615808
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups,Nuclear,202615808
+PAGA+DPT,native_layer,COMPLETE,4 groups,Nuclear,202615808
+Palantir,ranking,COMPLETE,439/439 finite; root rank 8,Nuclear,202615808
+Palantir,native_layer,COMPLETE,2 terminal probabilities,Nuclear,202615808

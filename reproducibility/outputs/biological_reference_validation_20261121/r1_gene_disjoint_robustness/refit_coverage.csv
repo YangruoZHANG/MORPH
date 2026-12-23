@@ -1,0 +1,9 @@
+view,method,covered,offered,common_n,comparison_status
+WholeCell,MORPH,429,439,429,COMPLETE
+WholeCell,CellRank-on-DPT,439,439,429,COMPLETE
+WholeCell,PAGA+DPT,439,439,429,COMPLETE
+WholeCell,Palantir,439,439,429,COMPLETE
+Nuclear,MORPH,384,439,384,COMPLETE
+Nuclear,CellRank-on-DPT,439,439,384,COMPLETE
+Nuclear,PAGA+DPT,439,439,384,COMPLETE
+Nuclear,Palantir,439,439,384,COMPLETE

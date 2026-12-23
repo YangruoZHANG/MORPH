@@ -2,6 +2,10 @@
 
 MORPH reconstructs root-conditioned trajectory forests from spatial transcriptomics. This repository contains the manuscript's method, figure sources and reproducibility materials.
 
+## Submission reproducibility materials
+
+We provide [reproduction instructions, source data indices, and analysis outputs](reproducibility/README.md) for the frozen breast trajectories, biological validation, supplied-root benchmarks, and controlled cross-tree relation simulations. The [data availability statement](reproducibility/DATA_AVAILABILITY.md) identifies full-archive inputs and verifies their checksums.
+
 ## Repository contents
 
 | Location | Contents |

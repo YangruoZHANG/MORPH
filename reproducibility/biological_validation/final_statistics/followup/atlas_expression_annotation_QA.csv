@@ -1,0 +1,2 @@
+item,n_genes,n_cells,nonzero_entries,n_kept_cells,n_CAF,n_cancer_epithelial,n_normal_epithelial_excluded,n_assay_genes_present,all_barcode_joins_verified,max_author_depth_difference,archive_sha256
+matrix_schema,29733,100064,177994136,31062,6573,24489,4355,305,True,0.0,c64894a9d50ec8af645b97e3e2685bde9389da24ef0004e9f66f9114c6474f57

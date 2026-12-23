@@ -1,0 +1,3 @@
+# Controlled CMI-E and refinement simulations
+
+We report 600 formal instances across environment adjustment (240), collision-like signature detection (180) and local topology refinement (180). The frozen detector uses primary relation support before interpreting collision signatures, and the refinement evaluation considers eligible local parent swaps. Begin with `analysis/summary_metrics.csv`, `analysis/paired_intervals.csv`, and `analysis/completeness_audit.csv`. All-case relation and topology tables include failures of detection and correction. [RUN_COMMANDS.md](RUN_COMMANDS.md) gives the separate original simulation and verification commands. Simulated relation recovery does not confer significance on descriptive ligand–receptor contacts from the observed tissue.

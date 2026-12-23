@@ -1,0 +1,9 @@
+reference_id,panel,method,n_evaluable,n_concordant,concordance_percent,effect_spearman_rho,analysis_set_id,delta_concordance_vs_MORPH_pp,delta_rho_vs_MORPH
+GSE194123_alias_corrected,Secretory,MORPH,6,6,100.0,0.48571428571428577,R1-b0-Nuclear-e4c120ebc0904088,0.0,0.0
+GSE194123_alias_corrected,Secretory,CellRank-on-DPT,6,6,100.0,0.8285714285714287,R1-b0-Nuclear-e4c120ebc0904088,0.0,0.34285714285714297
+GSE194123_alias_corrected,Secretory,PAGA+DPT,6,6,100.0,0.8285714285714287,R1-b0-Nuclear-e4c120ebc0904088,0.0,0.34285714285714297
+GSE194123_alias_corrected,Secretory,Palantir,6,6,100.0,-0.08571428571428573,R1-b0-Nuclear-e4c120ebc0904088,0.0,-0.5714285714285715
+GSE194123_alias_corrected,all_measured_intersection,MORPH,266,166,62.40601503759399,0.3794320978728275,R1-b0-Nuclear-e4c120ebc0904088,0.0,0.0
+GSE194123_alias_corrected,all_measured_intersection,CellRank-on-DPT,266,171,64.28571428571429,0.4291864566673772,R1-b0-Nuclear-e4c120ebc0904088,1.8796992481203034,0.0497543587945497
+GSE194123_alias_corrected,all_measured_intersection,PAGA+DPT,266,171,64.28571428571429,0.4291864566673772,R1-b0-Nuclear-e4c120ebc0904088,1.8796992481203034,0.0497543587945497
+GSE194123_alias_corrected,all_measured_intersection,Palantir,266,171,64.28571428571429,0.44112819131014647,R1-b0-Nuclear-e4c120ebc0904088,1.8796992481203034,0.061696093437318966

@@ -1,0 +1,45 @@
+programme,n_defined,n_present,missing_genes,status
+fixed_ECM_four,4,4,,RUN
+external_curated::T_CELL_CORE,14,14,,RUN
+external_curated::NAIVE_MEMORY_T,7,7,,RUN
+external_curated::CYTOTOXIC_EFFECTOR,10,10,,RUN
+external_curated::CHECKPOINT_EXHAUSTION,7,7,,RUN
+external_curated::TREG_LIKE,5,5,,RUN
+external_curated::B_CELL,8,8,,RUN
+external_curated::NK_LIKE,7,7,,RUN
+external_curated::MYELOID_LIKE,10,10,,RUN
+external_curated::DENDRITIC_LIKE,7,7,,RUN
+external_curated::PROLIFERATION,5,5,,RUN
+external_curated::STRESS_RESPONSE,5,5,,RUN
+Hallmark_2020::TNF-alpha Signaling via NF-kB,15,15,,RUN
+Hallmark_2020::Hypoxia,8,8,,RUN
+Hallmark_2020::Cholesterol Homeostasis,8,8,,RUN
+Hallmark_2020::Mitotic Spindle,7,7,,RUN
+Hallmark_2020::IL-6/JAK/STAT3 Signaling,8,8,,RUN
+Hallmark_2020::G2-M Checkpoint,6,6,,RUN
+Hallmark_2020::Apoptosis,12,12,,RUN
+Hallmark_2020::Adipogenesis,7,7,,RUN
+Hallmark_2020::Estrogen Response Early,13,13,,RUN
+Hallmark_2020::Estrogen Response Late,11,11,,RUN
+Hallmark_2020::Androgen Response,6,6,,RUN
+Hallmark_2020::Myogenesis,7,7,,RUN
+Hallmark_2020::Protein Secretion,3,3,,RUN
+Hallmark_2020::Interferon Gamma Response,10,10,,RUN
+Hallmark_2020::Apical Junction,13,13,,RUN
+Hallmark_2020::Complement,15,15,,RUN
+Hallmark_2020::mTORC1 Signaling,8,8,,RUN
+Hallmark_2020::E2F Targets,3,3,,RUN
+Hallmark_2020::Epithelial Mesenchymal Transition,20,20,,RUN
+Hallmark_2020::Inflammatory Response,12,12,,RUN
+Hallmark_2020::Xenobiotic Metabolism,8,8,,RUN
+Hallmark_2020::Glycolysis,6,6,,RUN
+Hallmark_2020::p53 Pathway,6,6,,RUN
+Hallmark_2020::UV Response Up,4,4,,RUN
+Hallmark_2020::UV Response Dn,6,6,,RUN
+Hallmark_2020::Angiogenesis,5,5,,RUN
+Hallmark_2020::heme Metabolism,5,5,,RUN
+Hallmark_2020::Coagulation,9,9,,RUN
+Hallmark_2020::IL-2/STAT5 Signaling,13,13,,RUN
+Hallmark_2020::Allograft Rejection,24,24,,RUN
+Hallmark_2020::KRAS Signaling Up,14,14,,RUN
+Hallmark_2020::KRAS Signaling Dn,8,8,,RUN

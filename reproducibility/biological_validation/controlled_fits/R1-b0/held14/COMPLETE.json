@@ -1,0 +1,10 @@
+{
+  "cohort": "R1-b0",
+  "condition": "held14",
+  "n_offered": 439,
+  "n_raw_members": 1637,
+  "n_features": 272,
+  "protocol_sha256": "b907945fe394e583ae6292a1b634e07f96835ad4300960007d0586268cf488ad",
+  "root_state_id": 1370,
+  "shared_pc_sha256": "9ccc9c940df9ffaa4bbfffb9772dd959ab4dfb01f8dd933d7596fae72f0527ef"
+}

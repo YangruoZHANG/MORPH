@@ -1,0 +1,6 @@
+cohort,reference_id,n_states,n_reference_profiles,n_shared_disjoint_variable_genes,stage_groups,status,reason
+R0-b0,GSE110021,2599,12,99,GSE110021::D1_TGFb;GSE110021::D1_noTGFb;GSE110021::D20_TGFb;GSE110021::D20_noTGFb,EXPLORATORY_UNCALIBRATED_SIMILARITY,Mean across sample-level disjoint-gene similarities per author stage/condition. No match calls or coverage interval.
+R2-b0,GSE66301,8298,12,292,GSE66301::DCIS;GSE66301::IDC,EXPLORATORY_UNCALIBRATED_SIMILARITY,Mean across sample-level disjoint-gene similarities per author stage/condition. No match calls or coverage interval.
+R2-b0,GSE41227,8298,22,288,GSE41227::DCIS;GSE41227::IDC,EXPLORATORY_UNCALIBRATED_SIMILARITY,Mean across sample-level disjoint-gene similarities per author stage/condition. No match calls or coverage interval.
+R2-b0,GSE59246,8298,101,286,GSE59246::DCIS;GSE59246::IDC,EXPLORATORY_UNCALIBRATED_SIMILARITY,Mean across sample-level disjoint-gene similarities per author stage/condition. No match calls or coverage interval.
+R2-b0,GSE3893_GPL570,8298,14,287,GSE3893_GPL570::DCIS;GSE3893_GPL570::IDC,EXPLORATORY_UNCALIBRATED_SIMILARITY,Mean across sample-level disjoint-gene similarities per author stage/condition. No match calls or coverage interval.

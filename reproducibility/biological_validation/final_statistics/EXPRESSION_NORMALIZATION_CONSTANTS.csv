@@ -1,0 +1,3 @@
+view,n_raw_cells,n_genes,n_retained_core_cells,n_states,n_positive_depth,median_positive_depth,depth_universe,normalization
+WholeCell,167780,313,99224,16985,166363,166.0,"all167780 original cells, before retained-core filtering",median-depth scaling; NOT CPM
+Nuclear,167780,313,99224,16985,165494,60.0,"all167780 original cells, before retained-core filtering",median-depth scaling; NOT CPM

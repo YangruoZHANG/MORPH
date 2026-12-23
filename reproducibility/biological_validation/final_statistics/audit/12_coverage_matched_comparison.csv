@@ -1,0 +1,4 @@
+cohort,status,full_trajectory_preserved,reason,n_full_states
+R0-b0,NOT_RUN,True,No validated independent state correspondence or coverage interval; interval optimisation prohibited,2599
+R1-b0,NOT_RUN,True,No validated independent state correspondence or coverage interval; interval optimisation prohibited,439
+R2-b0,NOT_RUN,True,No validated independent state correspondence or coverage interval; interval optimisation prohibited,8298

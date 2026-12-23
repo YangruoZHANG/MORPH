@@ -1,0 +1,87 @@
+cohort,programme,n_branches,positive_endpoint_branches,negative_endpoint_branches,intermediate_activation_branches,endpoint_min,endpoint_max,scope
+R0-b0,Hallmark_2020::Adipogenesis,24,14,10,6,-0.3372675672795673,1.244288324727391,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Allograft Rejection,24,10,14,9,-0.1252866388659043,0.1011151450997119,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Androgen Response,24,9,15,5,-0.3720739794588514,0.3520925047605046,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Angiogenesis,24,13,11,9,-0.4641416717122398,0.449326675100877,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Apical Junction,24,18,6,5,-0.2383646311487904,0.2447005669370403,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Apoptosis,24,10,14,11,-0.2095035693958516,0.1081742852345485,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Cholesterol Homeostasis,24,13,11,5,-0.4970429065927706,0.4865497069988204,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Coagulation,24,14,10,11,-0.1541185965428925,0.6543186403266803,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Complement,24,6,18,7,-0.1450754900916633,0.0928293953859933,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::E2F Targets,24,8,16,7,-0.6364053854491741,0.1567768902033791,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Epithelial Mesenchymal Transition,24,20,4,10,-0.2217604395269846,0.5516859820228996,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Estrogen Response Early,24,13,11,7,-0.1286599924203268,0.1889391161781976,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Estrogen Response Late,24,21,3,7,-0.2020491219804862,0.3630836034919439,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::G2-M Checkpoint,24,6,18,7,-0.4698570438664224,0.1061664127039025,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Glycolysis,24,15,9,8,-0.4120191587874582,0.3913752114605945,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Hypoxia,24,14,10,5,-0.2012034614117152,0.3303250040398106,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::IL-2/STAT5 Signaling,24,9,15,10,-0.1174056537688111,0.1337965348488647,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::IL-6/JAK/STAT3 Signaling,24,10,14,12,-0.1731736180987201,0.0797426712045495,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Inflammatory Response,24,9,15,12,-0.084950054407729,0.1706426619834276,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Interferon Gamma Response,24,9,15,9,-0.1781883117160141,0.1100895084920896,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::KRAS Signaling Dn,24,12,12,13,-0.1611511480167316,0.0451340108327622,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::KRAS Signaling Up,24,8,16,6,-0.1537884846970517,0.2389089868136006,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Mitotic Spindle,24,12,12,11,-0.3604995711389522,0.3060247093510656,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Myogenesis,24,16,8,12,-0.225368792454223,0.3416536764614012,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Protein Secretion,24,19,5,6,-0.4511523495262768,0.9140400532210128,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::TNF-alpha Signaling via NF-kB,24,12,12,9,-0.1158433382276481,0.2356971255813142,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::UV Response Dn,24,9,15,9,-0.5493473080978986,0.1552803793870424,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::UV Response Up,24,7,17,14,-0.1892542848584951,0.0928028922033488,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::Xenobiotic Metabolism,24,22,2,4,-0.389463397578622,0.9743446523266588,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::heme Metabolism,24,15,9,11,-0.101044226384045,0.3806057744245812,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::mTORC1 Signaling,24,7,17,11,-0.2130739648842794,0.1991838352446092,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,Hallmark_2020::p53 Pathway,24,11,13,8,-0.2706973247501979,0.2774086995812029,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::B_CELL,24,10,14,10,-0.1438914250751644,0.0538624650020827,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::CHECKPOINT_EXHAUSTION,24,15,9,8,-0.2433820275021259,0.2752878530111591,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::CYTOTOXIC_EFFECTOR,24,10,14,11,-0.0867470445863257,0.0972910484392274,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::DENDRITIC_LIKE,24,11,13,9,-0.3025734998556255,0.1804712629531839,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::MYELOID_LIKE,24,14,10,9,-0.1726886092607157,0.1107857808639708,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::NAIVE_MEMORY_T,24,8,16,8,-0.1437812073236221,0.0691319481303492,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::NK_LIKE,24,11,13,12,-0.1328328812218747,0.0890608524469992,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::PROLIFERATION,24,8,16,10,-0.484803154123344,0.1177367073929052,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::STRESS_RESPONSE,24,5,19,9,-0.5455705011329346,0.2023088459830956,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::TREG_LIKE,24,10,14,7,-0.1628935882009458,0.2197218539531366,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R0-b0,external_curated::T_CELL_CORE,24,11,13,9,-0.1443128113234201,0.0799244576131599,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Adipogenesis,72,33,39,34,-0.1269893468656252,0.2166535015149208,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Allograft Rejection,72,29,43,27,-0.0575423274220664,0.0425948995759044,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Androgen Response,72,54,18,21,-0.327374064086974,0.4677466372302947,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Angiogenesis,72,30,42,27,-0.1426050152535636,0.2343444844128847,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Apical Junction,72,31,41,29,-0.1657728162832241,0.1939158203771769,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Apoptosis,72,45,27,23,-0.1472229936578659,0.2027806198832077,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Cholesterol Homeostasis,72,58,14,16,-0.181753212085553,0.4342255485170112,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Coagulation,72,31,41,36,-0.1491778495538908,0.2640715368797274,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Complement,72,29,43,36,-0.0954418154916365,0.1274980054670519,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::E2F Targets,72,45,27,26,-0.8387066354354247,1.4477788920964356,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Epithelial Mesenchymal Transition,72,27,45,26,-0.2129169616018892,0.129953664383483,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Estrogen Response Early,72,36,36,34,-0.1971207937678942,0.4654691008135374,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Estrogen Response Late,72,47,25,29,-0.1688967192113142,0.3760715378470605,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::G2-M Checkpoint,72,47,25,26,-0.4359426818093702,1.1162556900732952,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Glycolysis,72,20,52,31,-0.2395773509971143,0.4062635502733532,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Hypoxia,72,39,33,26,-0.1356237029733485,0.3196942266295995,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::IL-2/STAT5 Signaling,72,41,31,29,-0.1031781630401619,0.0912487356851032,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::IL-6/JAK/STAT3 Signaling,72,39,33,26,-0.0753811665003009,0.1990272247857343,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Inflammatory Response,72,29,43,26,-0.1072322939067534,0.1375441717837376,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Interferon Gamma Response,72,36,36,29,-0.0596870806748637,0.0845938653386502,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::KRAS Signaling Dn,72,37,35,18,-0.2518529308443739,0.3185740506648356,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::KRAS Signaling Up,72,36,36,35,-0.1454791699158918,0.1044480760891015,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Mitotic Spindle,72,46,26,25,-0.3518183313700253,0.7654058708346316,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Myogenesis,72,46,26,21,-0.2645163110935506,0.3567768801329884,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Protein Secretion,72,41,31,21,-0.6894330142882916,0.2782537462731385,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::TNF-alpha Signaling via NF-kB,72,38,34,29,-0.1453499612678705,0.1684103566547589,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::UV Response Dn,72,27,45,24,-0.1789881674753366,0.1016789199184447,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::UV Response Up,72,32,40,29,-0.286248297914016,0.9054093307623866,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::Xenobiotic Metabolism,72,40,32,31,-0.2515148474009153,0.271088544324728,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::heme Metabolism,72,50,22,22,-0.2746063131321305,0.5087910814599697,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::mTORC1 Signaling,72,58,14,17,-0.2252701774234916,0.4601369329876099,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,Hallmark_2020::p53 Pathway,72,39,33,31,-0.2481159222457561,0.2548793166766643,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::B_CELL,72,25,47,30,-0.0632082052779104,0.0806084474198679,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::CHECKPOINT_EXHAUSTION,72,36,36,27,-0.1246039129577715,0.0892620251189667,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::CYTOTOXIC_EFFECTOR,72,25,47,30,-0.1528103404457685,0.0844324242829275,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::DENDRITIC_LIKE,72,26,46,33,-0.1107904846180463,0.1280727667040632,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::MYELOID_LIKE,72,26,46,30,-0.0689765135035563,0.0634002254972905,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::NAIVE_MEMORY_T,72,32,40,28,-0.0622814277928388,0.0395732375313006,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::NK_LIKE,72,28,44,32,-0.2134213676649986,0.1795191818670225,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::PROLIFERATION,72,44,28,30,-0.9927684279761548,1.414500747377623,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::STRESS_RESPONSE,72,37,35,38,-0.2481742589214176,0.4101614662625837,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::TREG_LIKE,72,34,38,32,-0.0803839813808891,0.0833249586487181,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages
+R2-b0,external_curated::T_CELL_CORE,72,37,35,31,-0.0826785322327753,0.0956096622818276,unadjusted descriptive directions across structural branches; NOT significant opposing biological lineages

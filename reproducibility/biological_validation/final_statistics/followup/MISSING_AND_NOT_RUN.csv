@@ -1,0 +1,9 @@
+task,status,missing_or_blocker
+GSE195861 author barcode malignancy,NOT_RUN,No original malignant barcode annotation; third-party CSV lacks barcode/row names; 5.1GB indexed RDS not acquired
+Independent intermediate metabolic time labels,NOT_FOUND,Cross-sectional CAF/cancer states and two-stage pathology do not supply real intermediate lineage/time truth
+R0/R2 refit topology ensemble,NOT_RUN,No matching independent perturbation ensemble used; extraction-threshold sensitivity is not refit stability
+Full same-input four-method refit,NOT_RUN,Optional new full-cohort fits not undertaken; available archived fitting rosters differ
+Cross-method biological branch accuracy,NOT_RUN,No shared validated branch semantics or independent ground truth
+Source-tumour PAM50,NOT_FOUND,Clinical ER/HER2/PR only; no confirmed intrinsic subtype in reviewed sources
+Cords patient-level CAF matrix,NOT_RUN,2.17GB scRNA object ZIP not acquired; only actual DE/clinical tables audited
+CAP RDS evaluation,NOT_RUN,"205MB RDS not parsed; no installed R/RDS loader, CAP not automatically CAF"

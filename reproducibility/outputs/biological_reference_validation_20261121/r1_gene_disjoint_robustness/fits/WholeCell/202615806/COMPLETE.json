@@ -1,0 +1,12 @@
+{
+  "view": "WholeCell",
+  "trial": 202615806,
+  "view_stream": 0,
+  "raw_training_cells": 1637,
+  "training_genes": 280,
+  "original_total": 113155,
+  "retained_total": 90630,
+  "matrix_sha256": "8d57ec5611ad1fdd865717e743f2096b17917b0cb6af8ac4a0d9fb78a898cda9",
+  "fixed_algorithm_seed": 202610440,
+  "protocol_sha256": "03b8f3d6b42c5b5031b3ae6c83061e1ca7b54bcb4da2b1d64bee2e64078fbf3a"
+}

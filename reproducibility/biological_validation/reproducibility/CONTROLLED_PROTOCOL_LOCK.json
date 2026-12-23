@@ -1,0 +1,50 @@
+{
+  "protocol_sha256": "b907945fe394e583ae6292a1b634e07f96835ad4300960007d0586268cf488ad",
+  "seed": 202610440,
+  "pca_seed": 42,
+  "panels": {
+    "R0-b0": [
+      "PCOLCE",
+      "FBLN1",
+      "MMP2",
+      "MMP1"
+    ],
+    "R1-b0": [
+      "MZB1",
+      "PRDM1",
+      "TNFRSF17",
+      "DERL3",
+      "SLAMF7",
+      "TENT5C"
+    ],
+    "R2-b0": [
+      "FASN",
+      "SCD",
+      "SQLE",
+      "SEC24A"
+    ]
+  },
+  "all14_held_out": [
+    "DERL3",
+    "FASN",
+    "FBLN1",
+    "MMP1",
+    "MMP2",
+    "MZB1",
+    "PCOLCE",
+    "PRDM1",
+    "SCD",
+    "SEC24A",
+    "SLAMF7",
+    "SQLE",
+    "TENT5C",
+    "TNFRSF17"
+  ],
+  "source_module_files": {
+    "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\algorithm\\validation\\rebuild_regional_source_ensembles_v63_20261025.py": "a9e5d8a0aafe3fa3ce2e8a705c9ae2ca7fa6ca03d254e66f2f65e0cbb5c8afe8",
+    "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\algorithm\\experimental\\regional_source_ensemble_units_v63_20261025.py": "0a983a04db390b4ecd7f8bf90f4b6cdd4607f5265efbda38a626999ab03af583",
+    "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\algorithm\\experimental\\count_spatial_agreement_kernel_v70_20261025.py": "6303669236525c4e5353d6aa8749629f6b95ff3425298640156078585472cade",
+    "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\algorithm\\experimental\\cell_resolved_multipath_v14_20261023.py": "5e6514ff087483c6d7117fee2a28269290f20cc84eb30699313a693584174ecd",
+    "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\algorithm\\experimental\\improve_trajectory_continuity_v20_20261024.py": "a40cece4a11b5f1690a5dc0d43585f568e2b36d10282526b211261f3ecbbe441"
+  }
+}

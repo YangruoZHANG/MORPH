@@ -1,0 +1,5 @@
+cohort,method,n_states,programme,programme_spearman,programme_raw_endpoint,programme_fourmean_standardized_endpoint,dynamics,gene_disjoint,analysis
+R1-b0,CellRank-on-DPT,439,fixed_six_gene_secretory,0.6365899935349292,1.4782378575774064,2.39811622045801,monotonically_increasing,False,"descriptive existing full-feature order, common 439 states; not independent refit"
+R1-b0,MORPH,439,fixed_six_gene_secretory,0.4525346767578269,1.218610455525206,2.527632939427428,monotonically_increasing,False,"descriptive existing full-feature order, common 439 states; not independent refit"
+R1-b0,PAGA+DPT,439,fixed_six_gene_secretory,0.6365899935349292,1.4782378575774064,2.39811622045801,monotonically_increasing,False,"descriptive existing full-feature order, common 439 states; not independent refit"
+R1-b0,Palantir,439,fixed_six_gene_secretory,0.6035583242648942,1.4039604670697055,2.4594464820454034,monotonically_increasing,False,"descriptive existing full-feature order, common 439 states; not independent refit"

@@ -1,0 +1,13 @@
+method,root,edge_rows,unique_directed_edges,n_paths,root_state,local_cells,status,all_edge_rows_preserved
+MORPH,R0,101,101,3,193,43593,archived representative paths,True
+MORPH,R1,65,64,3,1370,61053,archived representative paths,True
+MORPH,R2,121,118,3,1874,39398,archived representative paths,True
+CellRank_DPT,R0,12,12,3,193,30064,completed,True
+CellRank_DPT,R1,4,4,1,1370,9932,completed,True
+CellRank_DPT,R2,8,8,2,1874,16640,completed,True
+PAGA_DPT,R0,14,14,1,193,42909,completed,True
+PAGA_DPT,R1,5,5,1,1370,24788,completed,True
+PAGA_DPT,R2,15,12,2,1874,48455,completed,True
+Palantir,R0,11,11,3,193,44966,completed,True
+Palantir,R1,0,0,0,1370,0,no terminal called,True
+Palantir,R2,4,4,1,1874,9961,completed,True

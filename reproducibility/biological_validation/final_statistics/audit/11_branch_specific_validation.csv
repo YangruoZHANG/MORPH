@@ -1,0 +1,4 @@
+cohort,status,reason,minimum_states,minimum_endpoint_states
+R0-b0,NOT_RUN,"Frozen nodes have no native branch IDs; b0 is cohort, not branch. Topological split nodes and terminals in inventory do not establish biological branches.",50,10
+R1-b0,NOT_RUN,"Frozen nodes have no native branch IDs; b0 is cohort, not branch. Topological split nodes and terminals in inventory do not establish biological branches.",50,10
+R2-b0,NOT_RUN,"Frozen nodes have no native branch IDs; b0 is cohort, not branch. Topological split nodes and terminals in inventory do not establish biological branches.",50,10

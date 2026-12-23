@@ -1,0 +1,5 @@
+cohort,condition,method,offered,covered,common_n,all_rankings_available
+R1-b0,full_features,MORPH,439,430,430,True
+R1-b0,full_features,CellRank-on-DPT,439,439,430,True
+R1-b0,full_features,PAGA+DPT,439,439,430,True
+R1-b0,full_features,Palantir,439,439,430,True

@@ -1,0 +1,7 @@
+cohort,condition,method,stage,status,details,seconds,preprocessing_seconds_shared
+R0-b0,full_features,MORPH,ranking,COMPLETE,2596,0.07185359999130014,0.6255153999954928
+R0-b0,full_features,CellRank-on-DPT,shared_DPT_ranking,COMPLETE,2599,1.246766900003422,0.6255153999954928
+R0-b0,full_features,PAGA+DPT,shared_DPT_ranking,COMPLETE,2599,1.2643555000104243,0.6255153999954928
+R0-b0,full_features,PAGA+DPT,native_layer,COMPLETE,native Leiden/PAGA,0.9744433000014396,0.6255153999954928
+R0-b0,full_features,CellRank-on-DPT,native_layer,COMPLETE,,43.088241699995706,0.6255153999954928
+R0-b0,full_features,Palantir,ranking,COMPLETE,2599,2.3578719000070123,0.6255153999954928

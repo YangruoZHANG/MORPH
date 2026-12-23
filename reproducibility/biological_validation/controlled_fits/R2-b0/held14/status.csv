@@ -1,0 +1,19 @@
+cohort,condition,method,stage,status,details,seconds,preprocessing_seconds_shared
+R2-b0,held14,MORPH,ranking,COMPLETE,8258,0.47452329999941867,2.345654000004288
+R2-b0,held14,CellRank-on-DPT,shared_DPT_ranking,COMPLETE,8298,4.508051899989368,2.345654000004288
+R2-b0,held14,PAGA+DPT,shared_DPT_ranking,COMPLETE,8298,4.5739965999964625,2.345654000004288
+R2-b0,held14,PAGA+DPT,native_layer,COMPLETE,native Leiden/PAGA,2.869308000008459,2.345654000004288
+R2-b0,held14,CellRank-on-DPT,native_layer,FAILED,"Traceback (most recent call last):
+  File ""D:\桌面\NicheForest\outputs\biological_validation_finalization_20261126\scripts\controlled_fit.py"", line 63, in job
+    proc=subprocess.run([sys.executable,__file__,'--cellrank',str(dest)],capture_output=True,text=True,timeout=180);(dest/'CellRank_native_stdout.txt').write_text(proc.stdout,encoding='utf-8');(dest/'CellRank_native_stderr.txt').write_text(proc.stderr,encoding='utf-8');log('CellRank-on-DPT','native_layer',proc.returncode==0,proc.stderr[-4000:],time.monotonic()-t)
+  File ""D:\anaconda3\Lib\subprocess.py"", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""D:\anaconda3\Lib\subprocess.py"", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""D:\anaconda3\Lib\subprocess.py"", line 1646, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['D:\\anaconda3\\python.exe', 'D:\\桌面\\NicheForest\\outputs\\biological_validation_finalization_20261126\\scripts\\controlled_fit.py', '--cellrank', 'D:\\桌面\\NicheForest\\outputs\\biological_validation_finalization_20261126\\controlled_fits\\R2-b0\\held14']' timed out after 180 seconds
+",180.42762760000187,2.345654000004288
+R2-b0,held14,Palantir,ranking,COMPLETE,8298,87.18846759998996,2.345654000004288

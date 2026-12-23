@@ -1,0 +1,132 @@
+item,passed
+"R0-b0/Nuclear/FBLN1/S0 mean, median, SD, n",True
+"R0-b0/Nuclear/FBLN1/S1 mean, median, SD, n",True
+"R0-b0/Nuclear/FBLN1/S2 mean, median, SD, n",True
+"R0-b0/Nuclear/FBLN1/S3 mean, median, SD, n",True
+"R0-b0/Nuclear/MMP1/S0 mean, median, SD, n",True
+"R0-b0/Nuclear/MMP1/S1 mean, median, SD, n",True
+"R0-b0/Nuclear/MMP1/S2 mean, median, SD, n",True
+"R0-b0/Nuclear/MMP1/S3 mean, median, SD, n",True
+"R0-b0/Nuclear/MMP2/S0 mean, median, SD, n",True
+"R0-b0/Nuclear/MMP2/S1 mean, median, SD, n",True
+"R0-b0/Nuclear/MMP2/S2 mean, median, SD, n",True
+"R0-b0/Nuclear/MMP2/S3 mean, median, SD, n",True
+"R0-b0/Nuclear/PCOLCE/S0 mean, median, SD, n",True
+"R0-b0/Nuclear/PCOLCE/S1 mean, median, SD, n",True
+"R0-b0/Nuclear/PCOLCE/S2 mean, median, SD, n",True
+"R0-b0/Nuclear/PCOLCE/S3 mean, median, SD, n",True
+"R0-b0/WholeCell/FBLN1/S0 mean, median, SD, n",True
+"R0-b0/WholeCell/FBLN1/S1 mean, median, SD, n",True
+"R0-b0/WholeCell/FBLN1/S2 mean, median, SD, n",True
+"R0-b0/WholeCell/FBLN1/S3 mean, median, SD, n",True
+"R0-b0/WholeCell/MMP1/S0 mean, median, SD, n",True
+"R0-b0/WholeCell/MMP1/S1 mean, median, SD, n",True
+"R0-b0/WholeCell/MMP1/S2 mean, median, SD, n",True
+"R0-b0/WholeCell/MMP1/S3 mean, median, SD, n",True
+"R0-b0/WholeCell/MMP2/S0 mean, median, SD, n",True
+"R0-b0/WholeCell/MMP2/S1 mean, median, SD, n",True
+"R0-b0/WholeCell/MMP2/S2 mean, median, SD, n",True
+"R0-b0/WholeCell/MMP2/S3 mean, median, SD, n",True
+"R0-b0/WholeCell/PCOLCE/S0 mean, median, SD, n",True
+"R0-b0/WholeCell/PCOLCE/S1 mean, median, SD, n",True
+"R0-b0/WholeCell/PCOLCE/S2 mean, median, SD, n",True
+"R0-b0/WholeCell/PCOLCE/S3 mean, median, SD, n",True
+"R1-b0/Nuclear/DERL3/S0 mean, median, SD, n",True
+"R1-b0/Nuclear/DERL3/S1 mean, median, SD, n",True
+"R1-b0/Nuclear/DERL3/S2 mean, median, SD, n",True
+"R1-b0/Nuclear/DERL3/S3 mean, median, SD, n",True
+"R1-b0/Nuclear/MZB1/S0 mean, median, SD, n",True
+"R1-b0/Nuclear/MZB1/S1 mean, median, SD, n",True
+"R1-b0/Nuclear/MZB1/S2 mean, median, SD, n",True
+"R1-b0/Nuclear/MZB1/S3 mean, median, SD, n",True
+"R1-b0/Nuclear/PRDM1/S0 mean, median, SD, n",True
+"R1-b0/Nuclear/PRDM1/S1 mean, median, SD, n",True
+"R1-b0/Nuclear/PRDM1/S2 mean, median, SD, n",True
+"R1-b0/Nuclear/PRDM1/S3 mean, median, SD, n",True
+"R1-b0/Nuclear/SLAMF7/S0 mean, median, SD, n",True
+"R1-b0/Nuclear/SLAMF7/S1 mean, median, SD, n",True
+"R1-b0/Nuclear/SLAMF7/S2 mean, median, SD, n",True
+"R1-b0/Nuclear/SLAMF7/S3 mean, median, SD, n",True
+"R1-b0/Nuclear/TENT5C/S0 mean, median, SD, n",True
+"R1-b0/Nuclear/TENT5C/S1 mean, median, SD, n",True
+"R1-b0/Nuclear/TENT5C/S2 mean, median, SD, n",True
+"R1-b0/Nuclear/TENT5C/S3 mean, median, SD, n",True
+"R1-b0/Nuclear/TNFRSF17/S0 mean, median, SD, n",True
+"R1-b0/Nuclear/TNFRSF17/S1 mean, median, SD, n",True
+"R1-b0/Nuclear/TNFRSF17/S2 mean, median, SD, n",True
+"R1-b0/Nuclear/TNFRSF17/S3 mean, median, SD, n",True
+"R1-b0/WholeCell/DERL3/S0 mean, median, SD, n",True
+"R1-b0/WholeCell/DERL3/S1 mean, median, SD, n",True
+"R1-b0/WholeCell/DERL3/S2 mean, median, SD, n",True
+"R1-b0/WholeCell/DERL3/S3 mean, median, SD, n",True
+"R1-b0/WholeCell/MZB1/S0 mean, median, SD, n",True
+"R1-b0/WholeCell/MZB1/S1 mean, median, SD, n",True
+"R1-b0/WholeCell/MZB1/S2 mean, median, SD, n",True
+"R1-b0/WholeCell/MZB1/S3 mean, median, SD, n",True
+"R1-b0/WholeCell/PRDM1/S0 mean, median, SD, n",True
+"R1-b0/WholeCell/PRDM1/S1 mean, median, SD, n",True
+"R1-b0/WholeCell/PRDM1/S2 mean, median, SD, n",True
+"R1-b0/WholeCell/PRDM1/S3 mean, median, SD, n",True
+"R1-b0/WholeCell/SLAMF7/S0 mean, median, SD, n",True
+"R1-b0/WholeCell/SLAMF7/S1 mean, median, SD, n",True
+"R1-b0/WholeCell/SLAMF7/S2 mean, median, SD, n",True
+"R1-b0/WholeCell/SLAMF7/S3 mean, median, SD, n",True
+"R1-b0/WholeCell/TENT5C/S0 mean, median, SD, n",True
+"R1-b0/WholeCell/TENT5C/S1 mean, median, SD, n",True
+"R1-b0/WholeCell/TENT5C/S2 mean, median, SD, n",True
+"R1-b0/WholeCell/TENT5C/S3 mean, median, SD, n",True
+"R1-b0/WholeCell/TNFRSF17/S0 mean, median, SD, n",True
+"R1-b0/WholeCell/TNFRSF17/S1 mean, median, SD, n",True
+"R1-b0/WholeCell/TNFRSF17/S2 mean, median, SD, n",True
+"R1-b0/WholeCell/TNFRSF17/S3 mean, median, SD, n",True
+"R2-b0/Nuclear/FASN/S0 mean, median, SD, n",True
+"R2-b0/Nuclear/FASN/S1 mean, median, SD, n",True
+"R2-b0/Nuclear/FASN/S2 mean, median, SD, n",True
+"R2-b0/Nuclear/FASN/S3 mean, median, SD, n",True
+"R2-b0/Nuclear/SCD/S0 mean, median, SD, n",True
+"R2-b0/Nuclear/SCD/S1 mean, median, SD, n",True
+"R2-b0/Nuclear/SCD/S2 mean, median, SD, n",True
+"R2-b0/Nuclear/SCD/S3 mean, median, SD, n",True
+"R2-b0/Nuclear/SEC24A/S0 mean, median, SD, n",True
+"R2-b0/Nuclear/SEC24A/S1 mean, median, SD, n",True
+"R2-b0/Nuclear/SEC24A/S2 mean, median, SD, n",True
+"R2-b0/Nuclear/SEC24A/S3 mean, median, SD, n",True
+"R2-b0/Nuclear/SQLE/S0 mean, median, SD, n",True
+"R2-b0/Nuclear/SQLE/S1 mean, median, SD, n",True
+"R2-b0/Nuclear/SQLE/S2 mean, median, SD, n",True
+"R2-b0/Nuclear/SQLE/S3 mean, median, SD, n",True
+"R2-b0/WholeCell/FASN/S0 mean, median, SD, n",True
+"R2-b0/WholeCell/FASN/S1 mean, median, SD, n",True
+"R2-b0/WholeCell/FASN/S2 mean, median, SD, n",True
+"R2-b0/WholeCell/FASN/S3 mean, median, SD, n",True
+"R2-b0/WholeCell/SCD/S0 mean, median, SD, n",True
+"R2-b0/WholeCell/SCD/S1 mean, median, SD, n",True
+"R2-b0/WholeCell/SCD/S2 mean, median, SD, n",True
+"R2-b0/WholeCell/SCD/S3 mean, median, SD, n",True
+"R2-b0/WholeCell/SEC24A/S0 mean, median, SD, n",True
+"R2-b0/WholeCell/SEC24A/S1 mean, median, SD, n",True
+"R2-b0/WholeCell/SEC24A/S2 mean, median, SD, n",True
+"R2-b0/WholeCell/SEC24A/S3 mean, median, SD, n",True
+"R2-b0/WholeCell/SQLE/S0 mean, median, SD, n",True
+"R2-b0/WholeCell/SQLE/S1 mean, median, SD, n",True
+"R2-b0/WholeCell/SQLE/S2 mean, median, SD, n",True
+"R2-b0/WholeCell/SQLE/S3 mean, median, SD, n",True
+GSE219011 alias corrected=False marker counts,True
+GSE194123 alias corrected=False marker counts,True
+GSE194123 alias corrected=True marker counts,True
+Existing gene-excluded WholeCell/GSE219011/MORPH,True
+Existing gene-excluded WholeCell/GSE219011/CellRank-on-DPT,True
+Existing gene-excluded WholeCell/GSE219011/PAGA+DPT,True
+Existing gene-excluded WholeCell/GSE219011/Palantir,True
+Existing gene-excluded WholeCell/GSE194123/MORPH,True
+Existing gene-excluded WholeCell/GSE194123/CellRank-on-DPT,True
+Existing gene-excluded WholeCell/GSE194123/PAGA+DPT,True
+Existing gene-excluded WholeCell/GSE194123/Palantir,True
+Existing gene-excluded Nuclear/GSE219011/MORPH,True
+Existing gene-excluded Nuclear/GSE219011/CellRank-on-DPT,True
+Existing gene-excluded Nuclear/GSE219011/PAGA+DPT,True
+Existing gene-excluded Nuclear/GSE219011/Palantir,True
+Existing gene-excluded Nuclear/GSE194123/MORPH,True
+Existing gene-excluded Nuclear/GSE194123/CellRank-on-DPT,True
+Existing gene-excluded Nuclear/GSE194123/PAGA+DPT,True
+Existing gene-excluded Nuclear/GSE194123/Palantir,True

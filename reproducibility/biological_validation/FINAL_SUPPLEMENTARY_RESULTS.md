@@ -1,0 +1,9 @@
+## Supplementary completeness and retained null findings
+
+The master table and complete indexed CSVs retain the original alias-incomplete GSE194123 result and its exact correction; old broad intersections and later shared denominators are distinct. All GSE110021 stimulation groups, all four pathology references and all GSE59246 subtypes remain available. No negative dataset was excluded to improve agreement. Theoretical symmetric sign reversal is explicitly not an empirical negative control.
+
+The eight author-stage pseudobulk scores, all 48 marker-by-stage count rows, twelve leave-one-marker-out profiles, all six pairwise stages per profile and all 10,000 matched-background attempts are supplied. The 58 accepted sets and plus-one fraction are exploratory; the two library profiles are not established independent donors. GSE219011 and GSE242330 share the integrative plasma-cell publication.
+
+All 313 assay genes have readable four-quartile heatmaps (ten pages per cohort), and all 43 programme statistics and dynamic classes are retained. Three block scales, complete gene effects, paired differences and state coverage are supplied for all six new fits. DPT outputs are identical across two baseline labels, and the CellRank R2 GPCCA failures are explicit. The present controlled result does not establish a consistent MORPH advantage.
+
+The GSE176078 CAF score has only modest recognition (macro-AUROC 0.560311), direction concordance 2/4 and rho=-0.4. Cancer epithelial expression patterns are unordered; several patient-mean pair correlations have intervals crossing zero. GSE195861 has counts but lacks linkable original malignant annotations. The specimen lacks verified PAM50. Matched R0/R2 topology perturbation refits and independent intermediate-state ground truth were unavailable. Consequently no malignant-state AUROC, biological-lineage branch accuracy or general causal claim is supplied.

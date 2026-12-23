@@ -1,0 +1,3 @@
+cohort,view,scale_um,contrast,family,term,sign,n_measured_genes,n_background,n_paired_blocks,competitive_effect,p,status,measured_genes,analysis,q_global,significant
+R2-b0,Nuclear,500,intermediate_minus_endpoints,Primary_43,Hallmark_2020::Adipogenesis,activation,7,313,97,0.0481958675388641,0.0007320483362345,RUN,ADIPOQ;CAVIN2;LEP;LPL;MYLK;PPARG;SLC5A6,new intermediate/adjacent competitive tests; not historical enrichment,0.0321780896680087,True
+R2-b0,Nuclear,500,intermediate_minus_endpoints,Primary_43,Hallmark_2020::p53 Pathway,activation,6,313,97,0.0796859853734719,0.0002310720170471,RUN,CLCA2;LDHB;LIF;MDM2;S100A4;TRAF4,new intermediate/adjacent competitive tests; not historical enrichment,0.0160809818828598,True

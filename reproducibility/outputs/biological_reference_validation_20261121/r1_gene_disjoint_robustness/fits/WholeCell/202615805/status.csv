@@ -1,0 +1,8 @@
+method,stage,status,detail
+MORPH,ranking,COMPLETE,427/439 finite; root rank 1
+CellRank-on-DPT,ranking,COMPLETE,439/439 finite; root rank 1
+PAGA+DPT,ranking,COMPLETE,439/439 finite; root rank 1
+CellRank-on-DPT,native_layer,COMPLETE,1 terminal groups
+PAGA+DPT,native_layer,COMPLETE,3 groups
+Palantir,ranking,COMPLETE,439/439 finite; root rank 3
+Palantir,native_layer,COMPLETE,2 terminal probabilities

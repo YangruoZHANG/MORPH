@@ -1,0 +1,16 @@
+{
+  "root_id": "R1",
+  "identity": "B_cell",
+  "deterministic_sample_seed": 202610440,
+  "n_state_units": 439,
+  "n_original_cells_represented": 1637,
+  "actual_source_state_IDs": [
+    1370
+  ],
+  "same_observed_units_counts_common_PCA_and_source_for_all_methods": true,
+  "unit_coordinates": "Exact observed member representatives; counts are exact member sums, features are mean normalized raw-cell PCs. No artificial intermediate.",
+  "native_geometry": "Expression-only published adapters and previously fixed parameters, not forced spatial routes.",
+  "root_finding": "Supplied source identical across methods, not autonomous initial-state discovery.",
+  "clinical_prior": "DCIS/invasive stage prior used only by the declared NicheForest stage-admissibility adapter; do not claim its forced direction is an independently recovered advantage.",
+  "comparative_claim": "Qualitative original-space projection. Full-data Figure1C and1201-unit native samples are not a matched accuracy benchmark; identical-input NicheForest control saved for review."
+}

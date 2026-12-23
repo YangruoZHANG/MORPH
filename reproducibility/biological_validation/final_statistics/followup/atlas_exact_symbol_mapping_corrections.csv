@@ -1,0 +1,9 @@
+raw_symbol,canonical_symbol,source_feature_row_1based,mapping,source_url
+C15orf48,C15ORF48,15262,case normalization,
+C2orf42,C2ORF42,2560,case normalization,
+C5orf46,C5ORF46,6187,case normalization,
+C6orf132,C6ORF132,6937,case normalization,
+SDPR,CAVIN2,3224,verified previous symbol,https://www.ncbi.nlm.nih.gov/gene/8436
+PROL1,OPRPN,4974,verified previous symbol,https://www.ncbi.nlm.nih.gov/gene/58503
+KIAA0101,PCLAF,15392,verified previous symbol,https://search.clinicalgenome.org/kb/genes/HGNC%3A28961/groups
+C8orf4,TCIM,9472,verified previous symbol,https://www.ncbi.nlm.nih.gov/gene/56892

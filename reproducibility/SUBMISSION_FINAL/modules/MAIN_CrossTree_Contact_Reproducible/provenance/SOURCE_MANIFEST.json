@@ -1,0 +1,112 @@
+[
+  {
+    "source": "SUBMISSION_FINAL\\algorithm\\visualization\\render_checked_state_suite_20261025.py",
+    "target": "main_contact_kernel.py",
+    "extracted_function": "contacts",
+    "source_first_line": 210,
+    "source_last_line": 219,
+    "unchanged_function_sha256": "aefe7bb6257e5a2c22530180acd471408060c29887461a42e0e9e12b687e1ca9"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\outputs\\NicheForest_current_research_freeze_20261024\\data\\BREAST_ORIGINAL_COUNTS.h5ad",
+    "target": "inputs/raw_counts.h5ad",
+    "bytes": 25815791,
+    "sha256": "8f215d29dd1051bd43f34c67df2ce61f627fb306695294fdf111dc9f4e530f3b"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\outputs\\NicheForest_current_research_freeze_20261024\\data\\PUBLISHED_CELL_METADATA.csv",
+    "target": "inputs/cells.csv",
+    "bytes": 13110206,
+    "sha256": "4ed65959963f7fc12cd33cc8e615af010a4c2575060066da788e6cb9c379e07f"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\Count_spatial_agreement_states_v70_20261025\\ensemble\\EVERY_OBSERVED_CELL_STATE_MEMBERSHIP.csv",
+    "target": "inputs/cell_to_state.csv",
+    "bytes": 3784405,
+    "sha256": "6cedc90f5065f9934211f148c685d9dec564d106d4a43734b2bbaafb6a71e7c9"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\Count_spatial_agreement_states_v70_20261025\\ensemble\\WholeCell\\R0_Stromal\\FULL_STATE_NODES.csv",
+    "target": "inputs/cohorts/R0_Stromal.csv",
+    "bytes": 340038,
+    "sha256": "61079653a59129e7bf727228e301f98d7c7bf64f7379d70e44bdab94a231fb74"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\Count_spatial_agreement_states_v70_20261025\\ensemble\\WholeCell\\R1_B_cell\\FULL_STATE_NODES.csv",
+    "target": "inputs/cohorts/R1_B_cell.csv",
+    "bytes": 57409,
+    "sha256": "c7e858d6f0a045b816460349e87082c99f7b5e1b431679b213e8818295a77bc3"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\Count_spatial_agreement_states_v70_20261025\\ensemble\\WholeCell\\R2_Malignant_epithelial\\FULL_STATE_NODES.csv",
+    "target": "inputs/cohorts/R2_Malignant_epithelial.csv",
+    "bytes": 1214138,
+    "sha256": "215decf40e581f0d9239f1638ed1e4dfc9d1b6f2d546b7b732e466da30d488fb"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\Count_spatial_agreement_states_v70_20261025\\ensemble\\WholeCell\\R1_CD8_T\\FULL_STATE_NODES.csv",
+    "target": "inputs/cohorts/R1_CD8_T.csv",
+    "bytes": 91656,
+    "sha256": "c123a28e5e67b377ab4376eb5d4d1cc476022a8555f73b7c1a41a703bec115b2"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\Figures_124_unified_trajectories_20261025\\figure2\\source_data\\ALL_FROZEN_CONTACT_RECORDS.csv",
+    "target": "reference/all_contact_candidates.csv",
+    "bytes": 959503,
+    "sha256": "8958d7f9cda9bd2016f50c236ff4705ce5f4b1b946e891c80671372f64683b61"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\Figures_124_unified_trajectories_20261025\\figure2\\source_data\\D_DISPLAYED_CONTACTS.csv",
+    "target": "reference/displayed_contacts.csv",
+    "bytes": 421,
+    "sha256": "98037f595246e38f9c5bda8441845a3587f1511a563931432f9432d10a3e1298"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\Figures_124_unified_trajectories_20261025\\figure2\\source_data\\SHARED_FIG1_FIG2_PRINCIPAL_EDGES.csv",
+    "target": "reference/fixed_principal_edges.csv",
+    "bytes": 8009,
+    "sha256": "8184f9f93a5ac9ed12f0018031c335b322b5c814f5f1d614081d39f0cb01ee52"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\Figures_124_unified_trajectories_20261025\\figure2\\source_data\\D_SEPARATE_AUXILIARY_EDGES.csv",
+    "target": "reference/fixed_contact_location_auxiliary_edges.csv",
+    "bytes": 634,
+    "sha256": "3d6afd88f490f370e68b7af6f51259b9d48d837c6a42f32e3ee3793fff2d7e6f"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\deliverables\\source_data\\COMPLETE_FAMILY_STATE_ASSOCIATIONS.csv",
+    "target": "evidence/COMPLETE_FAMILY_STATE_ASSOCIATIONS.csv",
+    "bytes": 457778,
+    "sha256": "510d73eec8924cbf9ef517030bf2b929502b2a78faa4566c9321e35ad28d986a"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\deliverables\\source_data\\EVERY_FOREST_THREE_TECHNICAL_REPEATS.csv",
+    "target": "evidence/EVERY_FOREST_THREE_TECHNICAL_REPEATS.csv",
+    "bytes": 12380,
+    "sha256": "9a7c77326c2df1f3286b819bbcda986871195fb6db8dc1c937dd3dddc82fca20"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\outputs\\NicheForest_state_forests_v70_FROZEN_20261025\\deliverables\\source_data\\ALL_MATCHED_UNIT_SCORES.csv",
+    "target": "evidence/ALL_MATCHED_UNIT_SCORES.csv",
+    "bytes": 12495,
+    "sha256": "56fc02b721cbe2ef433e9af5d19e5da13f54721bec9599f369c12153c5660ccc"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\validation_runs\\v70_reproduction\\READINESS.json",
+    "target": "evidence/READINESS.json",
+    "bytes": 1441,
+    "sha256": "36f992b6449a837d2a811b791c3ceedf08df8d72715213251f2b4176346ebfbb"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\validation_runs\\v70_reproduction\\FRESH_RAW_INPUT_REPRODUCTION.csv",
+    "target": "evidence/FRESH_RAW_INPUT_REPRODUCTION.csv",
+    "bytes": 2663,
+    "sha256": "89f97b6b6e207c06e876c6c787a4f79e3d7656c7ad0a71455c64ef51aca73e4a"
+  },
+  {
+    "source": "SUBMISSION_FINAL\\validation_runs\\submission_contracts\\RESULT.json",
+    "target": "evidence/MAIN_SOURCE_REPRODUCTION.json",
+    "bytes": 1811,
+    "sha256": "aab731998b26947affcd3c7f74865f62a9c65166f4fdd070a03415d5b1c4f427"
+  }
+]

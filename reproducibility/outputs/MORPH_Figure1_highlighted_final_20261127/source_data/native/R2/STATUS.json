@@ -1,0 +1,29 @@
+[
+  {
+    "method": "CellRank_DPT",
+    "status": "completed",
+    "n_paths": 2,
+    "seed_cell": "S01874",
+    "n_terminals": 2,
+    "observations_are_state_units_not_single_cells": true,
+    "n_state_units": 1201
+  },
+  {
+    "method": "PAGA_DPT",
+    "status": "completed",
+    "n_paths": 2,
+    "seed_cell": "S01874",
+    "n_groups": 5,
+    "observations_are_state_units_not_single_cells": true,
+    "n_state_units": 1201
+  },
+  {
+    "method": "Palantir",
+    "status": "completed",
+    "n_paths": 1,
+    "seed_cell": "S01874",
+    "n_terminals": 1,
+    "observations_are_state_units_not_single_cells": true,
+    "n_state_units": 1201
+  }
+]

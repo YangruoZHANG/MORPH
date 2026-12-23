@@ -1,0 +1,28 @@
+INFO     Computing transition matrix based on pseudotime                       
+INFO         Finish (0.49s)                                                    
+INFO     Computing transition matrix based on adata.obsp['connectivities']     
+INFO         Finish (0.01s)                                                    
+WARNING  Unable to import `petsc4py` or `slepc4py`. Using `method='brandts'`   
+WARNING  For `method='brandts'`, dense matrix is required. Densifying          
+INFO     Computing Schur decomposition                                         
+INFO     Adding `adata.uns['eigendecomposition_fwd']`                          
+                `.schur_vectors`                                               
+                `.schur_matrix`                                                
+                `.eigendecomposition`                                          
+             Finish (9.43s)                                                    
+INFO     Computing 3 macrostates                                               
+INFO     Adding `.macrostates`                                                 
+                `.macrostates_memberships`                                     
+                `.coarse_T`                                                    
+                `.coarse_initial_distribution                                  
+                `.coarse_stationary_distribution`                              
+                `.schur_vectors`                                               
+                `.schur_matrix`                                                
+                `.eigendecomposition`                                          
+             Finish (0.66s)                                                    
+INFO     Adding `adata.obs['term_states_fwd']`                                 
+                `adata.obs['term_states_fwd_probs']`                           
+                `.terminal_states`                                             
+                `.terminal_states_probabilities`                               
+                `.terminal_states_memberships                                  
+             Finish`                                                           

@@ -1,0 +1,10 @@
+{
+  "completed": 600,
+  "planned": 600,
+  "failures": 0,
+  "native_source_hashes_passed": true,
+  "frozen_protocol_passed": true,
+  "seed_independence_passed": true,
+  "paired_arm_command_check_passed": true,
+  "scope": "Controlled new Phase B/C/D experiments; no signed-LR pooling"
+}

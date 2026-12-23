@@ -1,0 +1,17 @@
+cohort,condition,method,reference,analysis,n_common_states,n_evaluable,n_concordant,direction_concordance,across_gene_spearman,morph_effect_definition
+R2-b0,held14,MORPH,GSE3893,overall::Lipid_4,8258,4,0,0.0,0.19999999999999998,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,MORPH,GSE41227,overall::Lipid_4,8258,4,0,0.0,0.39999999999999997,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,MORPH,GSE59246,overall::Lipid_4,8258,4,1,0.25,0.39999999999999997,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,MORPH,GSE66301,overall::Lipid_4,8258,4,1,0.25,0.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,CellRank-on-DPT,GSE3893,overall::Lipid_4,8258,4,2,0.5,-0.7999999999999999,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,CellRank-on-DPT,GSE41227,overall::Lipid_4,8258,4,2,0.5,1.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,CellRank-on-DPT,GSE59246,overall::Lipid_4,8258,4,3,0.75,1.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,CellRank-on-DPT,GSE66301,overall::Lipid_4,8258,4,3,0.75,-0.19999999999999998,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,PAGA+DPT,GSE3893,overall::Lipid_4,8258,4,2,0.5,-0.7999999999999999,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,PAGA+DPT,GSE41227,overall::Lipid_4,8258,4,2,0.5,1.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,PAGA+DPT,GSE59246,overall::Lipid_4,8258,4,3,0.75,1.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,PAGA+DPT,GSE66301,overall::Lipid_4,8258,4,3,0.75,-0.19999999999999998,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,Palantir,GSE3893,overall::Lipid_4,8258,4,1,0.25,0.39999999999999997,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,Palantir,GSE41227,overall::Lipid_4,8258,4,1,0.25,0.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,Palantir,GSE59246,overall::Lipid_4,8258,4,2,0.5,0.0,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast
+R2-b0,held14,Palantir,GSE66301,overall::Lipid_4,8258,4,0,0.0,-0.39999999999999997,method-specific frozen-direction rank quartile S3-S0 / SD_four_means; not clinical-label group contrast

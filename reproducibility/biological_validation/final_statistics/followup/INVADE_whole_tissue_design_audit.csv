@@ -1,0 +1,17 @@
+Type,Histomolecular class (IHC surrogate),n_samples
+DCIS,HER2+,1
+DCIS,TN,2
+DCIS,lum A,11
+DCIS,lum B,3
+DCIS,lum B / HER2+,1
+IBC,HER2+,3
+IBC,TN,2
+IBC,lum A,10
+IBC,lum B,4
+IBC,lum B / HER2+,1
+MI-DCIS,HER2+,7
+MI-DCIS,TN,1
+MI-DCIS,lum A,5
+MI-DCIS,lum B,2
+MI-DCIS,lum B / HER2+,1
+MI-DCIS (PIK),lum A,1

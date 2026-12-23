@@ -1,0 +1,37 @@
+{
+  "scope": "Single Xenium breast tissue section; R1 B cells; conditional within-tissue programme association and technical molecule-thinning robustness.",
+  "registered_before": "new four-method fitting and any comparative scoring",
+  "cohort": "Exactly the archived 439 common state IDs and frozen raw-cell memberships, supplied start S01370 (node 1370). No root nomination, time reversal, rank rebasing or state substitution using held-out expression.",
+  "held_out_genes": ["DERL3", "MZB1", "PRDM1", "SLAMF7", "TENT5C", "TNFRSF17"],
+  "fit_exclusions": "Exclude all six targets and all 27 frozen identity-prior genes before computing the count depth, Pearson residuals, PCA or candidates. Common raw-cell Pearson residuals (theta=100), PCA15 seed 42, average member PCs. Train on the fixed 439-state member cells only. Both whole-cell and nuclear counts are inference views; outcome is ALWAYS nuclear.",
+  "methods": {
+    "MORPH": "Frozen v70 reciprocal 30-NN costs and spatial agreement kernel, alpha=.97 and original predecessor rule. Fixed single supplied source and root-reachable component within fixed roster. This is a matched R1 adapter of the v70 constructor, not a full-tissue rebuild of regional support.",
+    "CellRank-on-DPT": "Refit archived Scanpy Gaussian 30-neighbour graph, DiffMap15 and DPT10 with fixed root. Refit .8 soft pseudotime kernel (nu .5) plus .2 connectivity kernel and attempt native GPCCA (Schur12, stability .96). Score DPT; record any failure to call terminals separately.",
+    "PAGA+DPT": "Refit Leiden .7 and PAGA on the same freshly computed common DPT graph used by CellRank-on-DPT. Score native DPT; export PAGA abstraction independently. The methods necessarily share one pseudotime estimate.",
+    "Palantir": "Native diffusion maps (10 components, k=30), multiscale space and Palantir (up to 500 waypoints, k=30). Fixed early cell used directly. No replacement terminal labels or substitute ranking."
+  },
+  "algorithm_seed": 202610440,
+  "coverage": "All 439 are offered to every method. Only actual root-connected and finite states count as covered. Native computations that require a connected graph use the root component, without synthetic bridges. Compare rank effects on common covered states per view, using the same rows for all four methods. If any ranking fails, mark the full four-method comparison incomplete; report other successful fits individually without a four-method comparison. Minimum 20 evaluable states.",
+  "outcome": "Archive-compatible outcome, independent of inference view: log1p(nuclear target count / max(1,nuclear non-target depth) × median depth across the frozen raw core); standardize each target across frozen B-cell core before pooling by exact state membership. Score is mean of the six pooled z-scores. Same fixed nuclear outcome and covariates for all methods and both count views.",
+  "covariates": ["member mean log1p non-target nuclear depth (all six excluded)", "member mean log1p measured nuclear area", "log1p raw member count", "representative measured x in micrometres", "representative measured y in micrometres"],
+  "inference": {
+    "primary": "Partial Spearman from midrank residuals against intercept plus the five ranked covariates. Test all estimable effects without a magnitude screen.",
+    "blocks_um": [250, 500, 750],
+    "block_origin_um": [0, 0],
+    "minimum_blocks": 12,
+    "permutation": "9999 identical two-sided block sign flips of sums of paired residual cross-products, within view and scale, across methods and responses. RNG 202615200 + scale.",
+    "bootstrap": "1999 equal-block resamples with replacement; rerank and refit on sampled states with block multiplicities. Identical resamples across methods and responses within view and scale, seed 202625200 + scale. Report percentile 95% intervals for absolute rho and paired differences; descriptive within tissue.",
+    "multiplicity": "Benjamini–Yekutieli at q=.05 across the 24 planned full-program tests (all views × methods × scales); separate jointly corrected exploratory family for all six single-gene and six leave-one-gene-out endpoints. Missing p values contribute 1 to family size and retain missing q in outputs.",
+    "leave_one_gene_out": "Keep all six excluded from every model; drop one from the response mean only. All six removals and six individual gene correlations reported, with signs and descriptive intervals at each scale.",
+    "paired_method_comparison": "Report MORPH minus each comparator on identical common rows and paired block confidence intervals; compare all scales. Treat as within-section association, no generalization to new tissue. No independent evidence credited twice to shared DPT."
+  },
+  "thinning": {
+    "retention": 0.8,
+    "seeds": [202615801, 202615802, 202615803, 202615804, 202615805, 202615806, 202615807, 202615808],
+    "procedure": "For each view draw Binomial(count, .8) for each nonzero raw cell by gene count, retaining the same realized view matrix across all methods. Only retained inference genes input to PCA. Independently drawn count views are interpreted separately. Refit PCA, graphs, rankings, and native layers using the same algorithm seed. Reference is each method's new unthinned gene-disjoint fit.",
+    "metrics": ["signed Spearman of full and thinned ranks on own intersection and matched four-method intersection", "partial Spearman between full and thinned ranks adjusting the same unthinned covariates", "covered/439 and coverage-set Jaccard", "native candidate edge counts, gained, lost and undirected support Jaccard on fixed node IDs"],
+    "edges": "MORPH pre-parent reciprocal candidates, Scanpy connectivity support pre-kernel/abstraction for both DPT methods, and Palantir diffusion-kernel support. Compare each graph to its own full graph; densities and semantics differ. Native terminal status and PAGA graph separate.",
+    "intervals": "Paired technical-seed resampling, 1999 draws at seed 202635200; summarize all valid seeds with explicit failures, include raw ranges. No binomial interpretation of states or edges."
+  },
+  "failure": "Export every attempted job and stage, retain failed and disconnected states, no after-score parameter or seed changes. Exact replay of archived MORPH is separate from the matched study."
+}

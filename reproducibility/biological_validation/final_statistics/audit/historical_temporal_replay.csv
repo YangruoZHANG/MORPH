@@ -1,0 +1,13 @@
+reference,panel,metric,historical,recomputed,absolute_difference,pass_check
+GSE219011,Secretory,n_evaluable,6.0,6.0,0.0,True
+GSE219011,Secretory,n_concordant,6.0,6.0,0.0,True
+GSE219011,Secretory,effect_spearman_rho,0.3142857142857143,0.3142857142857143,0.0,True
+GSE219011,all_measured_intersection,n_evaluable,227.0,227.0,0.0,True
+GSE219011,all_measured_intersection,n_concordant,152.0,152.0,0.0,True
+GSE219011,all_measured_intersection,effect_spearman_rho,0.4415494214855685,0.4415494214855685,0.0,True
+GSE194123,Secretory,n_evaluable,5.0,5.0,0.0,True
+GSE194123,Secretory,n_concordant,5.0,5.0,0.0,True
+GSE194123,Secretory,effect_spearman_rho,0.7999999999999999,0.7999999999999999,0.0,True
+GSE194123,all_measured_intersection,n_evaluable,260.0,260.0,0.0,True
+GSE194123,all_measured_intersection,n_concordant,165.0,165.0,0.0,True
+GSE194123,all_measured_intersection,effect_spearman_rho,0.3733949592512632,0.37339495925126326,5.551115123125783e-17,True

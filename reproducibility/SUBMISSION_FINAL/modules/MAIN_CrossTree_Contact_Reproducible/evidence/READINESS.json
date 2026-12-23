@@ -1,0 +1,36 @@
+{
+  "fresh_raw_count_reproduction_passed": true,
+  "n_forests_reproduced": 36,
+  "same_units_sources_counts_candidates_and_every_parent": true,
+  "clinical_prior_diagnostic": [
+    {
+      "view": "WholeCell",
+      "root_id": "R2",
+      "identity": "Malignant_epithelial",
+      "n_same_states": 8298,
+      "n_same_sources": 1,
+      "order_SR_stage_vs_no_stage": 0.9936205417211678,
+      "same_parent_fraction": 0.9454019525129564,
+      "no_stage_reverse_clinical_edges": 80,
+      "no_stage_total_edges": 8297,
+      "no_stage_median_edge_um": 170.89247303651587,
+      "scope": "Clinical-prior dependence diagnostic only, not independent developmental ground truth."
+    },
+    {
+      "view": "Nuclear",
+      "root_id": "R2",
+      "identity": "Malignant_epithelial",
+      "n_same_states": 8266,
+      "n_same_sources": 1,
+      "order_SR_stage_vs_no_stage": 0.9708657834659072,
+      "same_parent_fraction": 0.895946763460375,
+      "no_stage_reverse_clinical_edges": 103,
+      "no_stage_total_edges": 8265,
+      "no_stage_median_edge_um": 205.36350719433753,
+      "scope": "Clinical-prior dependence diagnostic only, not independent developmental ground truth."
+    }
+  ],
+  "freeze_scope": "Reproducible within-identity cellular-state organization; not experimentally validated single-cell ancestry.",
+  "publication_accepted": false,
+  "no_parameters_selected_on_attractive_shape": true
+}
