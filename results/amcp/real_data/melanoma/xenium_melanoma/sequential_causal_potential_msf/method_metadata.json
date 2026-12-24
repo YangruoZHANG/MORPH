@@ -1,0 +1,16 @@
+{
+  "method_name": "adaptive_sequential_causal_potential_msf",
+  "algorithm_name": "AMCP-Root + MSF",
+  "algorithm_version": "2.1-multiscale-basin-coarse-coverage",
+  "root_source": "method_native",
+  "root_source_confirmed": true,
+  "tree_source": "evaluator_constructed_msf",
+  "output_level": "cluster",
+  "source_h5ad": "/workspace/spatial_cell_annotator/output_melanoma_merge/annotated_data.h5ad",
+  "n_clusters_requested": 64,
+  "clustering_method": "metacell_file",
+  "roots": [
+    "C15",
+    "C03"
+  ]
+}

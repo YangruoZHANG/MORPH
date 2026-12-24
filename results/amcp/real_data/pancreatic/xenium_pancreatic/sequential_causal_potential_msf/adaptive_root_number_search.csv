@@ -1,0 +1,4 @@
+﻿K,roots,Q_root,Q_cvTME,objective_scope,K_penalty,potential_residual_penalty,spatial_bias,pairwise_spread,coverage_penalty,objective_J,tree_quality_score,cvTME_edge,cvTME_direction,cvTME_absorption,cvTME_convergence,cvTME_topology
+2,C22|C40,0.865007,0.680758,internal_root_tree_only,0.009428,0.013746,0.551328,0.386660,0.215164,0.523028,0.757251,1.000000,0.636988,0.244281,0.655477,0.996527
+3,C22|C40|C04,0.856578,0.704965,internal_root_tree_only,0.014142,0.013746,0.150951,0.386660,0.115070,0.628338,0.762805,1.000000,0.653298,0.189002,0.875328,0.998065
+4,C22|C40|C04|C12,0.800013,0.722577,internal_root_tree_only,0.018856,0.013746,0.040422,0.602723,0.130650,0.593203,0.772020,1.000000,0.681330,0.224460,0.887962,0.996540
