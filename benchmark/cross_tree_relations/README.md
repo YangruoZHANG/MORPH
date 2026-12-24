@@ -1,15 +1,15 @@
-# Controlled cross-tree relation simulations
+# Controlled cross-tree relation and refinement simulations
 
-We provide the 600 formal case results and the generators, frozen method sources, seeds, scoring code and statistical summaries. Run the following commands in a working copy after installing `requirements.txt`.
+These are the 600 cases used for the manuscript A/B/C analyses. The deposited code and configuration preserve the locked generator, frozen detector and refinement sources. We provide the seed roster, case-level metrics, summaries and intervals for each experiment.
 
 ```sh
-python -m pip install pytest
-python -m pytest -q test_scoring.py
-python run_experiments.py pilot --experiment A --workers 1 --limit 1
-python run_experiments.py pilot --experiment B --workers 1 --limit 1
-python run_C_compatible.py pilot --workers 6
+cd benchmark/cross_tree_relations
+python -m pip install -r CMI_E_reproducible/requirements.txt -r abc_experiments/requirements-extra.txt
+python abc_experiments/generate_cases.py --experiment A --split formal
+python abc_experiments/run_experiments.py --experiment A --split formal --workers 4
+python abc_experiments/summarize.py --experiment A --split formal
 ```
 
-Use fresh output directories for formal runs. Repeat the A and B commands with `formal` and without `--limit`. Use `python run_C_compatible.py formal --workers 6` for C. Run `python verify_portable.py`, `python score_results.py`, `python additional_tables.py` and `python make_figures.py` once all formal case directories exist. Public per-relation and per-instance tables are under `analysis/`. Full formal execution creates the corresponding native case files needed by the verifier.
+Use the recorded Python 3.12.1 environment and repeat with B and C in a working copy. Outputs from new runs are written below `abc_experiments/`. The deposited reference results are under `results/`. The cross-tree significance gate passes `--q-cutoff 0.15` at both scales.
 
-The simulation results retain missed relations, wrong signs, collision failures and abstentions. These cases are separate from the observed breast contact display.
+In B, end-to-end collision recall is 7/30 and 5/30. Recall conditional on a correctly detected primary relation is 7/25 and 5/30. In C, guarded refinement corrects 18/30 recoverable and 16/30 ambiguous errors. All 34 accepted swaps were correct within these scenarios. The 42-case five-arm ablation is a separately reported A/B subset.

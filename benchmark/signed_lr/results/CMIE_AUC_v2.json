@@ -1,0 +1,13 @@
+{
+  "analysis": "post_hoc_descriptive_any_relation_vs_none",
+  "score": "continuous_score from frozen runner; nonnegative unsigned functional association score",
+  "n_cases": 750,
+  "n_pairs": 2300,
+  "n_positive": 520,
+  "n_none": 1780,
+  "positive_prevalence": 0.22608695652173913,
+  "roc_auc": 0.9993798617113224,
+  "average_precision_pr_auc": 0.9979688448720393,
+  "pr_auc_convention": "average precision; group score ties before each precision-recall step",
+  "interpretation": "Ranking either relation against none; does not assess promotion/inhibition sign"
+}

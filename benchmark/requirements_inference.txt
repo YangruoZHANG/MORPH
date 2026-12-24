@@ -1,4 +1,0 @@
--r requirements_plot_and_score.txt
-scanpy>=1.10
-openpyxl
-xlrd

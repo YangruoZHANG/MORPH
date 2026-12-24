@@ -1,0 +1,14 @@
+metric,numerator,denominator,value,analysis
+promotion_precision,254,279,0.9103942652,primary_750_cases
+promotion_recall,254,260,0.9769230769,primary_750_cases
+promotion_f1,508,539,0.9424860853,primary_750_cases
+inhibition_precision,258,258,1.0000000000,primary_750_cases
+inhibition_recall,258,260,0.9923076923,primary_750_cases
+inhibition_f1,516,518,0.9961389961,primary_750_cases
+any_relation_precision,512,537,0.9534450652,primary_750_cases
+any_relation_recall,512,520,0.9846153846,primary_750_cases
+any_relation_f1,1024,1057,0.9687795648,primary_750_cases
+none_pair_fpr,25,1780,0.0140449438,primary_750_cases
+none_specificity,1755,1780,0.9859550562,primary_750_cases
+three_class_accuracy,2267,2300,0.9856521739,primary_750_cases
+three_class_macro_f1,,,0.9764369803,primary_750_cases

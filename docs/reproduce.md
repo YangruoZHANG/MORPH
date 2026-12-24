@@ -30,7 +30,7 @@ The measured-panel enrichment and competitive spatial-block tables are recalcula
 
 ## Simulated benchmarks
 
-- [Controlled cross-tree relation simulations](../benchmark/cross_tree_relations/README.md) contains independent generators and locked case rosters for the 240 environment adjustment, 180 collision and 180 refinement cases. Retain all failure and zero-call cases.
-- For the supplied-root benchmark, run `python benchmark/reproduce.py summary` to regenerate the main summary. Use `generate` to regenerate the seeded input roster and `rerun` to fit generated inputs. `generate --limit 1` compares to the archived exact fixture. The original metrics and historical bootstrap intervals preserve their own provenance.
+- [Controlled cross-tree relation simulations](../benchmark/cross_tree_relations/README.md) contains the frozen manuscript generator and locked case rosters for the 240 environment adjustment, 180 collision and 180 refinement cases. Retain all failure and zero-call cases.
+- Run `python docs/verify_manuscript_results.py` to verify the [240 supplied-root datasets](../benchmark/matched_reconstruction/) and the designated CMI-E result tables. The [42-case direct ablation](../benchmark/cmie_ablation/) and [shared-state benchmarks](../benchmark/shared_state/) are reported separately.
 
 Original upstream files and remaining limits are listed in [Data availability](../DATA_AVAILABILITY.md). The complete supplementary raw-to-figure lineage, historical exact root-discovery implementation and unavailable malignant barcode truth are outside the replayable commands above.

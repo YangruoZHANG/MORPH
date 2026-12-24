@@ -20,16 +20,6 @@
     ]
   },
   {
-    "path": "figures/main/Figure_05_simulation_benchmark.png",
-    "bytes": 3447021,
-    "sha256": "ec243836f310937da6c2df6c465121c105c88c6b11a5c8225d98bc1f4aeedf1c",
-    "parts": [
-      "archive/figures/main/Figure_05_simulation_benchmark.png/001.part",
-      "archive/figures/main/Figure_05_simulation_benchmark.png/002.part",
-      "archive/figures/main/Figure_05_simulation_benchmark.png/003.part"
-    ]
-  },
-  {
     "path": "figures/main/Figure_06_breast_biological_programmes.png",
     "bytes": 3390120,
     "sha256": "58e3473e7c2514de7d14d8d649112ead51f28153ebc87ab4f69358f2a83a8e49",

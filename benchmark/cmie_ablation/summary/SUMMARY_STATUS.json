@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "arms": [
+    "full_cmi_e",
+    "no_environment_adjustment",
+    "no_local_microenvironment",
+    "no_spatially_restricted_null",
+    "no_cmi_e"
+  ],
+  "n_A_cases": 24,
+  "n_B_cases": 18,
+  "truth_used_by_detector": false
+}

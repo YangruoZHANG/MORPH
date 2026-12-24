@@ -45,10 +45,7 @@ def main():
     keys = ("panel", "root_id", "identity", "count_view", "method")
     assert len(tests) == len({tuple(row[k] for k in keys) for row in tests}) == 2448
 
-    cases = rows("benchmark/cross_tree_relations/analysis/completeness_audit.csv")
-    assert len(cases) == len({row["case_id"] for row in cases}) == 600
-    assert all(row["status"] == "COMPLETE" for row in cases)
-    print(f"Verified {len(inputs)} input checksums, 36 forests, 2,448 programme test keys and 600 formal case records.")
+    print(f"Verified {len(inputs)} input checksums, 36 forests and 2,448 programme test keys.")
 
 
 if __name__ == "__main__":

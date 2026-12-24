@@ -1,7 +1,0 @@
-experiment,case_id,scenario,effect,rep,seed,signature_effect
-B,B_promotion_signature_00,promotion_signature,0.35,0,927020000,0.15
-B,B_inhibition_signature_00,inhibition_signature,0.35,0,927020001,0.15
-B,B_promotion_00,promotion,0.35,0,927020002,0.0
-B,B_inhibition_00,inhibition,0.35,0,927020003,0.0
-B,B_contact_only_00,contact_only,0.35,0,927020004,0.0
-B,B_environment_signature_null_00,environment_signature_null,0.35,0,927020005,0.0

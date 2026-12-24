@@ -1,0 +1,10 @@
+{
+  "version": "v2-formal-summary",
+  "n_cases": 1170,
+  "n_cmie_pair_rows": 3260,
+  "n_baseline_pair_rows": 6520,
+  "main_table_sha256": "084c707feeb037d05214be6856bc10e0e1fd6f290f7d29f17fed947b08c2d774",
+  "condition_table_sha256": "3ba9f8ebd265206be54aabf8477a7303f91bd237657159e0418396d268a65db2",
+  "cmie_combined_sha256": "796d73d090ba8638fec84eb7fa1a7e69d66dbdfb166de9e503c640b5198e5ca6",
+  "baseline_combined_sha256": "b531a23cd67aec313e826bb00ec3895fbbe7a40fb58a5f347605e83676eab897"
+}

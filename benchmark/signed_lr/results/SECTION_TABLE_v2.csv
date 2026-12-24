@@ -1,0 +1,13 @@
+method,promotion_correct,promotion_total,promotion_recall,promotion_recall_ci_low,promotion_recall_ci_high,inhibition_correct,inhibition_total,inhibition_recall,inhibition_recall_ci_low,inhibition_recall_ci_high,none_fp,none_total,none_pair_fpr,none_pair_fpr_ci_low,none_pair_fpr_ci_high,case_any_fp,case_with_none,case_any_fp_rate,case_any_fp_rate_ci_low,case_any_fp_rate_ci_high,cohort,condition,scenario,effect_size,k_origins,sections,n_cases,primary_analysis
+CMI-E v2 final typed,2,30,0.06666666666666667,0.018477023791270378,0.2132345836261692,0,0,,,,0,30,0.0,0.0,0.11351339317396876,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssp2,promotion,1.5,2,2,30,False
+CMI-E v2 final typed,0,0,,,,7,30,0.23333333333333334,0.11792388144489496,0.40928326158122164,0,30,0.0,0.0,0.11351339317396876,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssi2,inhibition,1.5,2,2,30,False
+CMI-E v2 final typed,0,0,,,,0,0,,,,0,60,0.0,0.0,0.06017185214208986,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssn2,,0.0,2,2,30,False
+CMI-E v2 final typed,11,30,0.36666666666666664,0.21873920806100708,0.5448643634520511,0,0,,,,0,30,0.0,0.0,0.11351339317396876,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssp3,promotion,1.5,2,3,30,False
+CMI-E v2 final typed,0,0,,,,9,30,0.3,0.16664748268243793,0.47875787458714947,0,30,0.0,0.0,0.11351339317396876,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssi3,inhibition,1.5,2,3,30,False
+CMI-E v2 final typed,0,0,,,,0,0,,,,0,60,0.0,0.0,0.06017185214208986,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssn3,,0.0,2,3,30,False
+CMI-E v2 final typed,29,30,0.9666666666666667,0.8332960900859082,0.9940914096183874,0,0,,,,0,30,0.0,0.0,0.11351339317396876,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssp5,promotion,1.5,2,5,30,False
+CMI-E v2 final typed,0,0,,,,26,30,0.8666666666666667,0.703186733179637,0.9469034451594526,0,30,0.0,0.0,0.11351339317396876,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssi5,inhibition,1.5,2,5,30,False
+CMI-E v2 final typed,0,0,,,,0,0,,,,0,60,0.0,0.0,0.06017185214208986,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssn5,,0.0,2,5,30,False
+CMI-E v2 final typed,30,30,1.0,0.8864866068260312,0.9999999999999999,0,0,,,,0,30,0.0,0.0,0.11351339317396876,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssp10,promotion,1.5,2,10,30,False
+CMI-E v2 final typed,0,0,,,,30,30,1.0,0.8864866068260312,0.9999999999999999,0,30,0.0,0.0,0.11351339317396876,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssi10,inhibition,1.5,2,10,30,False
+CMI-E v2 final typed,0,0,,,,0,0,,,,0,60,0.0,0.0,0.06017185214208986,0,30,0.0,0.0,0.11351339317396876,section_sensitivity,ssn10,,0.0,2,10,30,False

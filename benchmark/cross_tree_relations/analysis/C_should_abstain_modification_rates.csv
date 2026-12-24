@@ -1,5 +1,0 @@
-method,n_cases,n_modified,false_modification_rate
-Baseline Tree,120,0,0.0
-Full Refinement,120,0,0.0
-Local-cost-only,120,33,0.275
-Oracle-relation Refinement,120,0,0.0

@@ -1,7 +1,0 @@
-experiment,case_id,scenario,effect,rep,seed,signature_effect
-C,C_recoverable_00,recoverable,0.65,0,927030000,0.0
-C,C_ambiguous_00,ambiguous,0.15,0,927030001,0.0
-C,C_correct_00,correct,0.65,0,927030002,0.0
-C,C_null_error_00,null_error,0.65,0,927030003,0.0
-C,C_ineligible_00,ineligible,0.65,0,927030004,0.0
-C,C_unavailable_parent_00,unavailable_parent,0.65,0,927030005,0.0

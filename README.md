@@ -12,7 +12,7 @@ MORPH reconstructs root-conditioned state forests from spatial transcriptomics. 
 | [figures/](figures/) | Main and supporting figures, final figure sources and redraw commands |
 | [analyses/](analyses/) | Biological reference comparisons, R1 holdout and thinning, and conditional-rank calibration |
 | [modules/candidate_contacts/](modules/candidate_contacts/) | Reproduction of the descriptive breast ligand–receptor contacts |
-| [benchmark/](benchmark/) | Supplied-root simulation benchmark, trajectory evaluation and controlled cross-tree relation simulations |
+| [benchmark/](benchmark/) | Supplied-root simulation benchmark, trajectory evaluation, the 240-case matched comparison, the 42-case CMI-E ablation and the manuscript cross-tree simulations |
 
 ## Start here
 
@@ -21,6 +21,7 @@ Use Python 3.13.9. Create an isolated environment and install the requirements f
 ```sh
 python -m pip install -r requirements.txt
 python docs/verify_release.py
+python docs/verify_manuscript_results.py
 python modules/candidate_contacts/run_main.py --output outputs/contact_reproduction
 ```
 

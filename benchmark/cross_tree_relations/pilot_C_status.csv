@@ -1,7 +1,0 @@
-experiment,case_id,scenario,effect,rep,seed,signature_effect,status,error,elapsed_seconds
-C,C_correct_00,correct,0.65,0,927030002,0.0,FAILED,'affected_branch',45.37026524543762
-C,C_recoverable_00,recoverable,0.65,0,927030000,0.0,FAILED,'affected_branch',45.48950457572937
-C,C_ambiguous_00,ambiguous,0.15,0,927030001,0.0,COMPLETE,,46.431795835494995
-C,C_null_error_00,null_error,0.65,0,927030003,0.0,COMPLETE,,44.52963972091675
-C,C_ineligible_00,ineligible,0.65,0,927030004,0.0,COMPLETE,,44.48946666717529
-C,C_unavailable_parent_00,unavailable_parent,0.65,0,927030005,0.0,FAILED,'affected_branch',44.0013792514801
