@@ -1,0 +1,481 @@
+experiment,case,regime,seed,K,method,status,n_states,true_shared,predicted_shared,true_positive_shared,precision,recall,f1,membership_micro_f1,membership_macro_f1,false_sharing_rate,reason
+B,B_share_two_00,share_two,810231000,2,MORPH,COMPLETE,92.0,16.0,42.0,16.0,0.38095238095238093,1.0,0.5517241379310345,0.8925619834710744,0.8926229508196721,0.34210526315789475,
+B,B_share_two_00,share_two,810231000,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_00,share_two,810231000,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_00,share_two,810231000,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_00,share_two,810231000,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_00,share_two,810231000,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_01,share_two,810231001,2,MORPH,COMPLETE,92.0,16.0,51.0,16.0,0.3137254901960784,1.0,0.47761194029850745,0.8605577689243028,0.8616656071201526,0.4605263157894737,
+B,B_share_two_01,share_two,810231001,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_01,share_two,810231001,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_01,share_two,810231001,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_01,share_two,810231001,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_01,share_two,810231001,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_02,share_two,810231002,2,MORPH,COMPLETE,92.0,16.0,38.0,16.0,0.42105263157894735,1.0,0.5925925925925926,0.907563025210084,0.9078194532739987,0.2894736842105263,
+B,B_share_two_02,share_two,810231002,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_02,share_two,810231002,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_02,share_two,810231002,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_02,share_two,810231002,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_02,share_two,810231002,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_03,share_two,810231003,2,MORPH,COMPLETE,92.0,16.0,52.0,16.0,0.3076923076923077,1.0,0.47058823529411764,0.8571428571428571,0.8571968503937009,0.47368421052631576,
+B,B_share_two_03,share_two,810231003,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_03,share_two,810231003,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_03,share_two,810231003,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_03,share_two,810231003,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_03,share_two,810231003,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_04,share_two,810231004,2,MORPH,COMPLETE,92.0,16.0,76.0,16.0,0.21052631578947367,1.0,0.34782608695652173,0.782608695652174,0.7832667647677107,0.7894736842105263,
+B,B_share_two_04,share_two,810231004,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_04,share_two,810231004,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_04,share_two,810231004,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_04,share_two,810231004,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_04,share_two,810231004,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_05,share_two,810231005,2,MORPH,COMPLETE,92.0,16.0,59.0,16.0,0.2711864406779661,1.0,0.4266666666666667,0.833976833976834,0.8340887404580153,0.5657894736842105,
+B,B_share_two_05,share_two,810231005,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_05,share_two,810231005,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_05,share_two,810231005,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_05,share_two,810231005,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_05,share_two,810231005,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_06,share_two,810231006,2,MORPH,COMPLETE,92.0,16.0,41.0,16.0,0.3902439024390244,1.0,0.5614035087719298,0.8962655601659751,0.8962809917355372,0.32894736842105265,
+B,B_share_two_06,share_two,810231006,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_06,share_two,810231006,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_06,share_two,810231006,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_06,share_two,810231006,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_06,share_two,810231006,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_07,share_two,810231007,2,MORPH,COMPLETE,92.0,16.0,44.0,16.0,0.36363636363636365,1.0,0.5333333333333333,0.8852459016393442,0.885483870967742,0.3684210526315789,
+B,B_share_two_07,share_two,810231007,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_07,share_two,810231007,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_07,share_two,810231007,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_07,share_two,810231007,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_07,share_two,810231007,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_08,share_two,810231008,2,MORPH,COMPLETE,92.0,16.0,50.0,16.0,0.32,1.0,0.48484848484848486,0.864,0.8640552995391705,0.4473684210526316,
+B,B_share_two_08,share_two,810231008,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_08,share_two,810231008,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_08,share_two,810231008,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_08,share_two,810231008,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_08,share_two,810231008,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_09,share_two,810231009,2,MORPH,COMPLETE,92.0,16.0,56.0,16.0,0.2857142857142857,1.0,0.4444444444444444,0.84375,0.8438015015564915,0.5263157894736842,
+B,B_share_two_09,share_two,810231009,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_09,share_two,810231009,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_09,share_two,810231009,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_09,share_two,810231009,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_09,share_two,810231009,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_10,share_two,810231010,2,MORPH,COMPLETE,92.0,16.0,54.0,16.0,0.2962962962962963,1.0,0.45714285714285713,0.8503937007874016,0.8503937007874016,0.5,
+B,B_share_two_10,share_two,810231010,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_10,share_two,810231010,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_10,share_two,810231010,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_10,share_two,810231010,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_10,share_two,810231010,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_11,share_two,810231011,2,MORPH,COMPLETE,92.0,16.0,46.0,15.0,0.32608695652173914,0.9375,0.4838709677419355,0.8653061224489796,0.8660130718954249,0.40789473684210525,
+B,B_share_two_11,share_two,810231011,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_11,share_two,810231011,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_11,share_two,810231011,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_11,share_two,810231011,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_11,share_two,810231011,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_12,share_two,810231012,2,MORPH,COMPLETE,92.0,16.0,69.0,15.0,0.21739130434782608,0.9375,0.35294117647058826,0.7910447761194029,0.7917502787068005,0.7105263157894737,
+B,B_share_two_12,share_two,810231012,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_12,share_two,810231012,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_12,share_two,810231012,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_12,share_two,810231012,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_12,share_two,810231012,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_13,share_two,810231013,2,MORPH,COMPLETE,92.0,16.0,45.0,16.0,0.35555555555555557,1.0,0.5245901639344263,0.8816326530612245,0.8817648627032791,0.3815789473684211,
+B,B_share_two_13,share_two,810231013,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_13,share_two,810231013,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_13,share_two,810231013,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_13,share_two,810231013,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_13,share_two,810231013,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_14,share_two,810231014,2,MORPH,COMPLETE,92.0,16.0,55.0,16.0,0.2909090909090909,1.0,0.4507042253521127,0.8470588235294118,0.8481152993348116,0.5131578947368421,
+B,B_share_two_14,share_two,810231014,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_14,share_two,810231014,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_14,share_two,810231014,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_14,share_two,810231014,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_14,share_two,810231014,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_15,share_two,810231015,2,MORPH,COMPLETE,92.0,16.0,49.0,16.0,0.32653061224489793,1.0,0.49230769230769234,0.8674698795180723,0.8678198012133729,0.4342105263157895,
+B,B_share_two_15,share_two,810231015,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_15,share_two,810231015,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_15,share_two,810231015,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_15,share_two,810231015,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_15,share_two,810231015,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_16,share_two,810231016,2,MORPH,COMPLETE,92.0,16.0,54.0,16.0,0.2962962962962963,1.0,0.45714285714285713,0.8503937007874016,0.8506046511627907,0.5,
+B,B_share_two_16,share_two,810231016,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_16,share_two,810231016,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_16,share_two,810231016,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_16,share_two,810231016,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_16,share_two,810231016,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_17,share_two,810231017,2,MORPH,COMPLETE,92.0,16.0,69.0,16.0,0.2318840579710145,1.0,0.3764705882352941,0.8029739776951673,0.8035180882841022,0.6973684210526315,
+B,B_share_two_17,share_two,810231017,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_17,share_two,810231017,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_17,share_two,810231017,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_17,share_two,810231017,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_17,share_two,810231017,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_18,share_two,810231018,2,MORPH,COMPLETE,92.0,16.0,52.0,16.0,0.3076923076923077,1.0,0.47058823529411764,0.8571428571428571,0.857358870967742,0.47368421052631576,
+B,B_share_two_18,share_two,810231018,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_18,share_two,810231018,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_18,share_two,810231018,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_18,share_two,810231018,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_18,share_two,810231018,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_19,share_two,810231019,2,MORPH,COMPLETE,92.0,16.0,51.0,16.0,0.3137254901960784,1.0,0.47761194029850745,0.8605577689243028,0.8608993902439024,0.4605263157894737,
+B,B_share_two_19,share_two,810231019,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_two_19,share_two,810231019,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_19,share_two,810231019,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_19,share_two,810231019,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_two_19,share_two,810231019,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_00,share_three,810231020,3,MORPH,COMPLETE,138.0,24.0,101.0,24.0,0.2376237623762376,1.0,0.384,0.7432150313152401,0.7433187751375625,0.6754385964912281,
+B,B_share_three_00,share_three,810231020,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_00,share_three,810231020,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_00,share_three,810231020,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_00,share_three,810231020,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_00,share_three,810231020,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_01,share_three,810231021,3,MORPH,COMPLETE,138.0,24.0,76.0,24.0,0.3157894736842105,1.0,0.48,0.794392523364486,0.7974206087413634,0.45614035087719296,
+B,B_share_three_01,share_three,810231021,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_01,share_three,810231021,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_01,share_three,810231021,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_01,share_three,810231021,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_01,share_three,810231021,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_02,share_three,810231022,3,MORPH,COMPLETE,138.0,24.0,101.0,24.0,0.2376237623762376,1.0,0.384,0.7312775330396476,0.7387572920127908,0.6754385964912281,
+B,B_share_three_02,share_three,810231022,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_02,share_three,810231022,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_02,share_three,810231022,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_02,share_three,810231022,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_02,share_three,810231022,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_03,share_three,810231023,3,MORPH,COMPLETE,138.0,24.0,83.0,24.0,0.2891566265060241,1.0,0.4485981308411215,0.776255707762557,0.7772812579837289,0.5175438596491229,
+B,B_share_three_03,share_three,810231023,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_03,share_three,810231023,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_03,share_three,810231023,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_03,share_three,810231023,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_03,share_three,810231023,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_04,share_three,810231024,3,MORPH,COMPLETE,138.0,24.0,60.0,24.0,0.4,1.0,0.5714285714285714,0.8413461538461539,0.8423074548332251,0.3157894736842105,
+B,B_share_three_04,share_three,810231024,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_04,share_three,810231024,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_04,share_three,810231024,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_04,share_three,810231024,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_04,share_three,810231024,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_05,share_three,810231025,3,MORPH,COMPLETE,138.0,24.0,71.0,24.0,0.3380281690140845,1.0,0.5052631578947369,0.8165137614678899,0.8172239108409322,0.41228070175438597,
+B,B_share_three_05,share_three,810231025,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_05,share_three,810231025,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_05,share_three,810231025,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_05,share_three,810231025,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_05,share_three,810231025,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_06,share_three,810231026,3,MORPH,COMPLETE,138.0,24.0,67.0,24.0,0.3582089552238806,1.0,0.5274725274725275,0.8257756563245824,0.8260585393577721,0.37719298245614036,
+B,B_share_three_06,share_three,810231026,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_06,share_three,810231026,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_06,share_three,810231026,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_06,share_three,810231026,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_06,share_three,810231026,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_07,share_three,810231027,3,MORPH,COMPLETE,138.0,24.0,63.0,24.0,0.38095238095238093,1.0,0.5517241379310345,0.8301886792452831,0.8308446576072476,0.34210526315789475,
+B,B_share_three_07,share_three,810231027,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_07,share_three,810231027,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_07,share_three,810231027,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_07,share_three,810231027,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_07,share_three,810231027,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_08,share_three,810231028,3,MORPH,COMPLETE,138.0,24.0,71.0,24.0,0.3380281690140845,1.0,0.5052631578947369,0.8027210884353742,0.8020073310856938,0.41228070175438597,
+B,B_share_three_08,share_three,810231028,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_08,share_three,810231028,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_08,share_three,810231028,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_08,share_three,810231028,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_08,share_three,810231028,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_09,share_three,810231029,3,MORPH,COMPLETE,138.0,24.0,85.0,24.0,0.2823529411764706,1.0,0.44036697247706424,0.7901785714285714,0.7928900378388235,0.5350877192982456,
+B,B_share_three_09,share_three,810231029,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_09,share_three,810231029,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_09,share_three,810231029,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_09,share_three,810231029,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_09,share_three,810231029,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_10,share_three,810231030,3,MORPH,COMPLETE,138.0,24.0,91.0,24.0,0.26373626373626374,1.0,0.41739130434782606,0.7876106194690266,0.7927659520266973,0.5877192982456141,
+B,B_share_three_10,share_three,810231030,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_10,share_three,810231030,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_10,share_three,810231030,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_10,share_three,810231030,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_10,share_three,810231030,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_11,share_three,810231031,3,MORPH,COMPLETE,138.0,24.0,85.0,24.0,0.2823529411764706,1.0,0.44036697247706424,0.7665198237885462,0.768186403516498,0.5350877192982456,
+B,B_share_three_11,share_three,810231031,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_11,share_three,810231031,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_11,share_three,810231031,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_11,share_three,810231031,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_11,share_three,810231031,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_12,share_three,810231032,3,MORPH,COMPLETE,138.0,24.0,62.0,24.0,0.3870967741935484,1.0,0.5581395348837209,0.8337349397590361,0.8361875511314038,0.3333333333333333,
+B,B_share_three_12,share_three,810231032,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_12,share_three,810231032,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_12,share_three,810231032,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_12,share_three,810231032,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_12,share_three,810231032,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_13,share_three,810231033,3,MORPH,COMPLETE,138.0,24.0,61.0,24.0,0.39344262295081966,1.0,0.5647058823529412,0.8337236533957846,0.8337760219037841,0.32456140350877194,
+B,B_share_three_13,share_three,810231033,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_13,share_three,810231033,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_13,share_three,810231033,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_13,share_three,810231033,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_13,share_three,810231033,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_14,share_three,810231034,3,MORPH,COMPLETE,138.0,24.0,71.0,24.0,0.3380281690140845,1.0,0.5052631578947369,0.8240740740740741,0.8256987773878128,0.41228070175438597,
+B,B_share_three_14,share_three,810231034,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_14,share_three,810231034,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_14,share_three,810231034,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_14,share_three,810231034,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_14,share_three,810231034,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_15,share_three,810231035,3,MORPH,COMPLETE,138.0,24.0,55.0,24.0,0.43636363636363634,1.0,0.6075949367088608,0.8599033816425121,0.8590589950052436,0.2719298245614035,
+B,B_share_three_15,share_three,810231035,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_15,share_three,810231035,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_15,share_three,810231035,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_15,share_three,810231035,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_15,share_three,810231035,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_16,share_three,810231036,3,MORPH,COMPLETE,138.0,24.0,81.0,24.0,0.2962962962962963,1.0,0.45714285714285713,0.7906976744186046,0.7922194468957059,0.5,
+B,B_share_three_16,share_three,810231036,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_16,share_three,810231036,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_16,share_three,810231036,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_16,share_three,810231036,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_16,share_three,810231036,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_17,share_three,810231037,3,MORPH,COMPLETE,138.0,24.0,58.0,24.0,0.41379310344827586,1.0,0.5853658536585366,0.8456057007125891,0.8447939998888511,0.2982456140350877,
+B,B_share_three_17,share_three,810231037,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_17,share_three,810231037,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_17,share_three,810231037,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_17,share_three,810231037,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_17,share_three,810231037,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_18,share_three,810231038,3,MORPH,COMPLETE,138.0,24.0,97.0,23.0,0.23711340206185566,0.9583333333333334,0.38016528925619836,0.7454545454545455,0.7523710853651856,0.6491228070175439,
+B,B_share_three_18,share_three,810231038,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_18,share_three,810231038,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_18,share_three,810231038,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_18,share_three,810231038,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_18,share_three,810231038,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_19,share_three,810231039,3,MORPH,COMPLETE,138.0,24.0,71.0,24.0,0.3380281690140845,1.0,0.5052631578947369,0.8259860788863109,0.8269105088881142,0.41228070175438597,
+B,B_share_three_19,share_three,810231039,3,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_share_three_19,share_three,810231039,3,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_19,share_three,810231039,3,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_19,share_three,810231039,3,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_share_three_19,share_three,810231039,3,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_00,spatial_overlap_only,810231040,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_00,spatial_overlap_only,810231040,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_00,spatial_overlap_only,810231040,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_00,spatial_overlap_only,810231040,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_00,spatial_overlap_only,810231040,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_00,spatial_overlap_only,810231040,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_01,spatial_overlap_only,810231041,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_01,spatial_overlap_only,810231041,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_01,spatial_overlap_only,810231041,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_01,spatial_overlap_only,810231041,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_01,spatial_overlap_only,810231041,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_01,spatial_overlap_only,810231041,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_02,spatial_overlap_only,810231042,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_02,spatial_overlap_only,810231042,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_02,spatial_overlap_only,810231042,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_02,spatial_overlap_only,810231042,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_02,spatial_overlap_only,810231042,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_02,spatial_overlap_only,810231042,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_03,spatial_overlap_only,810231043,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_03,spatial_overlap_only,810231043,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_03,spatial_overlap_only,810231043,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_03,spatial_overlap_only,810231043,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_03,spatial_overlap_only,810231043,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_03,spatial_overlap_only,810231043,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_04,spatial_overlap_only,810231044,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_04,spatial_overlap_only,810231044,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_04,spatial_overlap_only,810231044,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_04,spatial_overlap_only,810231044,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_04,spatial_overlap_only,810231044,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_04,spatial_overlap_only,810231044,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_05,spatial_overlap_only,810231045,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_05,spatial_overlap_only,810231045,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_05,spatial_overlap_only,810231045,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_05,spatial_overlap_only,810231045,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_05,spatial_overlap_only,810231045,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_05,spatial_overlap_only,810231045,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_06,spatial_overlap_only,810231046,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_06,spatial_overlap_only,810231046,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_06,spatial_overlap_only,810231046,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_06,spatial_overlap_only,810231046,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_06,spatial_overlap_only,810231046,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_06,spatial_overlap_only,810231046,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_07,spatial_overlap_only,810231047,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_07,spatial_overlap_only,810231047,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_07,spatial_overlap_only,810231047,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_07,spatial_overlap_only,810231047,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_07,spatial_overlap_only,810231047,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_07,spatial_overlap_only,810231047,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_08,spatial_overlap_only,810231048,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_08,spatial_overlap_only,810231048,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_08,spatial_overlap_only,810231048,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_08,spatial_overlap_only,810231048,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_08,spatial_overlap_only,810231048,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_08,spatial_overlap_only,810231048,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_09,spatial_overlap_only,810231049,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,0.6782608695652174,0.5256410256410257,0.0,
+B,B_spatial_overlap_only_09,spatial_overlap_only,810231049,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_09,spatial_overlap_only,810231049,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_09,spatial_overlap_only,810231049,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_09,spatial_overlap_only,810231049,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_09,spatial_overlap_only,810231049,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_10,spatial_overlap_only,810231050,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,0.9933774834437086,0.9933333333333334,0.0,
+B,B_spatial_overlap_only_10,spatial_overlap_only,810231050,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_10,spatial_overlap_only,810231050,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_10,spatial_overlap_only,810231050,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_10,spatial_overlap_only,810231050,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_10,spatial_overlap_only,810231050,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_11,spatial_overlap_only,810231051,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_11,spatial_overlap_only,810231051,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_11,spatial_overlap_only,810231051,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_11,spatial_overlap_only,810231051,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_11,spatial_overlap_only,810231051,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_11,spatial_overlap_only,810231051,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_12,spatial_overlap_only,810231052,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_12,spatial_overlap_only,810231052,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_12,spatial_overlap_only,810231052,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_12,spatial_overlap_only,810231052,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_12,spatial_overlap_only,810231052,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_12,spatial_overlap_only,810231052,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_13,spatial_overlap_only,810231053,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_13,spatial_overlap_only,810231053,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_13,spatial_overlap_only,810231053,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_13,spatial_overlap_only,810231053,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_13,spatial_overlap_only,810231053,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_13,spatial_overlap_only,810231053,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_14,spatial_overlap_only,810231054,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,0.9933774834437086,0.9933333333333334,0.0,
+B,B_spatial_overlap_only_14,spatial_overlap_only,810231054,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_14,spatial_overlap_only,810231054,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_14,spatial_overlap_only,810231054,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_14,spatial_overlap_only,810231054,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_14,spatial_overlap_only,810231054,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_15,spatial_overlap_only,810231055,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,0.9933774834437086,0.9933333333333334,0.0,
+B,B_spatial_overlap_only_15,spatial_overlap_only,810231055,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_15,spatial_overlap_only,810231055,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_15,spatial_overlap_only,810231055,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_15,spatial_overlap_only,810231055,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_15,spatial_overlap_only,810231055,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_16,spatial_overlap_only,810231056,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_16,spatial_overlap_only,810231056,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_16,spatial_overlap_only,810231056,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_16,spatial_overlap_only,810231056,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_16,spatial_overlap_only,810231056,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_16,spatial_overlap_only,810231056,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_17,spatial_overlap_only,810231057,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_17,spatial_overlap_only,810231057,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_17,spatial_overlap_only,810231057,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_17,spatial_overlap_only,810231057,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_17,spatial_overlap_only,810231057,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_17,spatial_overlap_only,810231057,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_18,spatial_overlap_only,810231058,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_18,spatial_overlap_only,810231058,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_18,spatial_overlap_only,810231058,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_18,spatial_overlap_only,810231058,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_18,spatial_overlap_only,810231058,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_18,spatial_overlap_only,810231058,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_19,spatial_overlap_only,810231059,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,1.0,1.0,0.0,
+B,B_spatial_overlap_only_19,spatial_overlap_only,810231059,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_spatial_overlap_only_19,spatial_overlap_only,810231059,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_19,spatial_overlap_only,810231059,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_19,spatial_overlap_only,810231059,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_spatial_overlap_only_19,spatial_overlap_only,810231059,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_00,expression_similarity_only,810231060,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_00,expression_similarity_only,810231060,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_00,expression_similarity_only,810231060,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_00,expression_similarity_only,810231060,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_00,expression_similarity_only,810231060,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_00,expression_similarity_only,810231060,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_01,expression_similarity_only,810231061,2,MORPH,COMPLETE,76.0,0.0,74.0,0.0,0.0,,,0.6607142857142857,0.6607142857142858,0.9736842105263158,
+B,B_expression_similarity_only_01,expression_similarity_only,810231061,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_01,expression_similarity_only,810231061,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_01,expression_similarity_only,810231061,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_01,expression_similarity_only,810231061,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_01,expression_similarity_only,810231061,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_02,expression_similarity_only,810231062,2,MORPH,COMPLETE,76.0,0.0,75.0,0.0,0.0,,,0.6637168141592921,0.6637168141592921,0.9868421052631579,
+B,B_expression_similarity_only_02,expression_similarity_only,810231062,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_02,expression_similarity_only,810231062,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_02,expression_similarity_only,810231062,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_02,expression_similarity_only,810231062,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_02,expression_similarity_only,810231062,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_03,expression_similarity_only,810231063,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,0.49333333333333335,0.34996534996535,0.0,
+B,B_expression_similarity_only_03,expression_similarity_only,810231063,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_03,expression_similarity_only,810231063,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_03,expression_similarity_only,810231063,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_03,expression_similarity_only,810231063,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_03,expression_similarity_only,810231063,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_04,expression_similarity_only,810231064,2,MORPH,COMPLETE,76.0,0.0,73.0,0.0,0.0,,,0.6576576576576577,0.6576576576576576,0.9605263157894737,
+B,B_expression_similarity_only_04,expression_similarity_only,810231064,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_04,expression_similarity_only,810231064,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_04,expression_similarity_only,810231064,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_04,expression_similarity_only,810231064,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_04,expression_similarity_only,810231064,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_05,expression_similarity_only,810231065,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,0.05128205128205128,0.05128205128205128,0.0,
+B,B_expression_similarity_only_05,expression_similarity_only,810231065,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_05,expression_similarity_only,810231065,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_05,expression_similarity_only,810231065,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_05,expression_similarity_only,810231065,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_05,expression_similarity_only,810231065,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_06,expression_similarity_only,810231066,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_06,expression_similarity_only,810231066,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_06,expression_similarity_only,810231066,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_06,expression_similarity_only,810231066,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_06,expression_similarity_only,810231066,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_06,expression_similarity_only,810231066,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_07,expression_similarity_only,810231067,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_07,expression_similarity_only,810231067,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_07,expression_similarity_only,810231067,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_07,expression_similarity_only,810231067,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_07,expression_similarity_only,810231067,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_07,expression_similarity_only,810231067,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_08,expression_similarity_only,810231068,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_08,expression_similarity_only,810231068,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_08,expression_similarity_only,810231068,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_08,expression_similarity_only,810231068,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_08,expression_similarity_only,810231068,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_08,expression_similarity_only,810231068,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_09,expression_similarity_only,810231069,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,0.5165562913907285,0.36492673992673996,0.0,
+B,B_expression_similarity_only_09,expression_similarity_only,810231069,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_09,expression_similarity_only,810231069,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_09,expression_similarity_only,810231069,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_09,expression_similarity_only,810231069,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_09,expression_similarity_only,810231069,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_10,expression_similarity_only,810231070,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_10,expression_similarity_only,810231070,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_10,expression_similarity_only,810231070,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_10,expression_similarity_only,810231070,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_10,expression_similarity_only,810231070,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_10,expression_similarity_only,810231070,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_11,expression_similarity_only,810231071,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_11,expression_similarity_only,810231071,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_11,expression_similarity_only,810231071,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_11,expression_similarity_only,810231071,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_11,expression_similarity_only,810231071,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_11,expression_similarity_only,810231071,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_12,expression_similarity_only,810231072,2,MORPH,COMPLETE,76.0,0.0,0.0,0.0,,,,0.5,0.35591625499882384,0.0,
+B,B_expression_similarity_only_12,expression_similarity_only,810231072,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_12,expression_similarity_only,810231072,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_12,expression_similarity_only,810231072,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_12,expression_similarity_only,810231072,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_12,expression_similarity_only,810231072,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_13,expression_similarity_only,810231073,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_13,expression_similarity_only,810231073,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_13,expression_similarity_only,810231073,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_13,expression_similarity_only,810231073,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_13,expression_similarity_only,810231073,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_13,expression_similarity_only,810231073,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_14,expression_similarity_only,810231074,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_14,expression_similarity_only,810231074,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_14,expression_similarity_only,810231074,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_14,expression_similarity_only,810231074,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_14,expression_similarity_only,810231074,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_14,expression_similarity_only,810231074,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_15,expression_similarity_only,810231075,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_15,expression_similarity_only,810231075,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_15,expression_similarity_only,810231075,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_15,expression_similarity_only,810231075,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_15,expression_similarity_only,810231075,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_15,expression_similarity_only,810231075,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_16,expression_similarity_only,810231076,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_16,expression_similarity_only,810231076,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_16,expression_similarity_only,810231076,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_16,expression_similarity_only,810231076,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_16,expression_similarity_only,810231076,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_16,expression_similarity_only,810231076,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_17,expression_similarity_only,810231077,2,MORPH,COMPLETE,76.0,0.0,75.0,0.0,0.0,,,0.6637168141592921,0.6637168141592921,0.9868421052631579,
+B,B_expression_similarity_only_17,expression_similarity_only,810231077,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_17,expression_similarity_only,810231077,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_17,expression_similarity_only,810231077,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_17,expression_similarity_only,810231077,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_17,expression_similarity_only,810231077,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_18,expression_similarity_only,810231078,2,MORPH,COMPLETE,76.0,0.0,76.0,0.0,0.0,,,0.6666666666666666,0.6666666666666666,1.0,
+B,B_expression_similarity_only_18,expression_similarity_only,810231078,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_18,expression_similarity_only,810231078,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_18,expression_similarity_only,810231078,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_18,expression_similarity_only,810231078,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_18,expression_similarity_only,810231078,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_19,expression_similarity_only,810231079,2,MORPH,COMPLETE,76.0,0.0,74.0,0.0,0.0,,,0.6607142857142857,0.6607142857142857,0.9736842105263158,
+B,B_expression_similarity_only_19,expression_similarity_only,810231079,2,Root-MSF,NOT_APPLICABLE,,,,,,,,,,,"Support supplied by MORPH, no independent estimate"
+B,B_expression_similarity_only_19,expression_similarity_only,810231079,2,CellRank-on-DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_19,expression_similarity_only,810231079,2,PAGA+DPT,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_19,expression_similarity_only,810231079,2,Palantir,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
+B,B_expression_similarity_only_19,expression_similarity_only,810231079,2,stLearn,NOT_APPLICABLE,,,,,,,,,,,No native root-membership prediction for this task
