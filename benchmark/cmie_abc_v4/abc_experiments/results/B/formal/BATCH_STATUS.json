@@ -1,0 +1,8 @@
+{
+  "experiment": "B",
+  "split": "formal",
+  "permutations": 399,
+  "n_cases": 180,
+  "n_failures": 0,
+  "complete": true
+}

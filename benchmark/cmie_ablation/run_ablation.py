@@ -20,7 +20,7 @@ import pandas as pd
 
 
 HERE = Path(__file__).resolve().parent
-ABC = HERE.parent / "cross_tree_relations"
+ABC = HERE.parent / "cmie_abc_v4"
 DATA = ABC / "abc_experiments" / "data"
 CODE = HERE / "code"
 RESULTS = HERE / "results"

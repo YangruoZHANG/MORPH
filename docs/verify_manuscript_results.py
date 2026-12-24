@@ -7,7 +7,7 @@ from pathlib import Path
 from statistics import mean
 
 ROOT = Path(__file__).resolve().parents[1]
-ABC = ROOT / "benchmark/cross_tree_relations"
+ABC = ROOT / "benchmark/cmie_abc_v4"
 
 
 def rows(path):
@@ -23,8 +23,8 @@ def main():
     results = {}
     manifests = {}
     for letter, n in (("A", 240), ("B", 180), ("C", 180)):
-        results[letter] = rows(ABC / f"results/{letter}/per_case_metrics.csv")
-        manifests[letter] = {(r["case_id"], r["seed"]) for r in rows(ABC / f"seeds/{letter}.csv")}
+        results[letter] = rows(ABC / f"abc_experiments/results/{letter}/formal/summary/per_case_metrics.csv")
+        manifests[letter] = {(r["case_id"], r["seed"]) for r in rows(ABC / f"abc_experiments/data/{letter}/formal/seed_manifest.csv")}
         assert len(manifests[letter]) == n
         assert {(r["case_id"], r["seed"]) for r in results[letter]} == manifests[letter]
     for scenario, corrected in (("recoverable_error", 18), ("ambiguous_error", 16)):
