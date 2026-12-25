@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "D:\Desktop\大学\论文\26.9\10.15-虚拟数据方法对比\重新设计_v6_20261101\code\run_python.py", line 68, in main
+    else:c,e,info=legacy.fit(method,a,row)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Desktop\大学\论文\26.9\10.15-虚拟数据方法对比\重新设计_v6_20261101\code\legacy_adapters.py", line 62, in fit
+    ms=pd.DataFrame(b.obsm['DM_EigenVectors_multiscaled'],index=b.obs_names);f=palantir.core.run_palantir(ms,early_cell=b.uns['root_cell'],use_early_cell_as_start=True,num_waypoints=min(100,len(b)),knn=min(10,max(3,len(b)//4)),n_jobs=1,seed=42)
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Desktop\大学\论文\26.9\10.15-虚拟数据方法对比\10.22测试\.venv_baselines\Lib\site-packages\palantir\core.py", line 221, in run_palantir
+    ent, branch_probs = _differentiation_entropy(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Desktop\大学\论文\26.9\10.15-虚拟数据方法对比\10.22测试\.venv_baselines\Lib\site-packages\palantir\core.py", line 694, in _differentiation_entropy
+    terminal_states = _terminal_states_from_markov_chain(T, wp_data, pseudotime)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Desktop\大学\论文\26.9\10.15-虚拟数据方法对比\10.22测试\.venv_baselines\Lib\site-packages\palantir\core.py", line 602, in _terminal_states_from_markov_chain
+    vals, vecs = eigs(T.T, 1, maxiter=n * 50)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Desktop\大学\论文\26.9\10.15-虚拟数据方法对比\10.22测试\.venv_baselines\Lib\site-packages\scipy\sparse\linalg\_eigen\arpack\arpack.py", line 1357, in eigs
+    params.iterate()
+  File "D:\Desktop\大学\论文\26.9\10.15-虚拟数据方法对比\10.22测试\.venv_baselines\Lib\site-packages\scipy\sparse\linalg\_eigen\arpack\arpack.py", line 767, in iterate
+    self._raise_no_convergence()
+  File "D:\Desktop\大学\论文\26.9\10.15-虚拟数据方法对比\10.22测试\.venv_baselines\Lib\site-packages\scipy\sparse\linalg\_eigen\arpack\arpack.py", line 386, in _raise_no_convergence
+    raise ArpackNoConvergence(msg % (num_iter, k_ok, self.k), ev, vec)
+scipy.sparse.linalg._eigen.arpack.arpack.ArpackNoConvergence: ARPACK error -1: No convergence (4051 iterations, 0/1 eigenvectors converged) [ARPACK error -14: DNAUPD  did not find any eigenvalues to sufficient accuracy.]

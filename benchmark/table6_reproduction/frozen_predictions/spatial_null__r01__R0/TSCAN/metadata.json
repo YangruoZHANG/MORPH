@@ -1,0 +1,5 @@
+{
+  "graph_type": "TSCAN_cluster_MST",
+  "distance_unit": "common PC centroid length along native MST",
+  "supplied_root_cluster": "2"
+}

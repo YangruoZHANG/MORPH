@@ -1,0 +1,14 @@
+{
+  "part": "deep_tree__r02__R0",
+  "case": "deep_tree__r02",
+  "condition": "deep_tree",
+  "replicate": 2,
+  "method": "Slingshot",
+  "n_input_units": 450,
+  "protocol": "native_full_input_supplied_roots",
+  "input": "data\\deep_tree__r02\\R0\\input.h5ad",
+  "status": "OK",
+  "n_predicted_units": 450,
+  "error": "",
+  "seconds": 1.22
+}

@@ -1,0 +1,14 @@
+{
+  "part": "spatial_null__r02__R0",
+  "case": "spatial_null__r02",
+  "condition": "spatial_null",
+  "replicate": 2,
+  "method": "TSCAN",
+  "n_input_units": 270,
+  "protocol": "native_full_input_supplied_roots",
+  "input": "data\\spatial_null__r02\\R0\\input.h5ad",
+  "status": "OK",
+  "n_predicted_units": 270,
+  "error": "",
+  "seconds": 0.17
+}

@@ -1,0 +1,49 @@
+{
+  "graph_type": "PSTS_no_valid_paths",
+  "eps": 12.851216494521513,
+  "pseudotime_source": "native stLearn DPT (not a new independent estimator)",
+  "PSTS_model": "mixed, unsupervised optimization step .1",
+  "paths_requested": [
+    [
+      "2",
+      "7",
+      "5",
+      "6",
+      "1",
+      "0"
+    ],
+    [
+      "2",
+      "7",
+      "5",
+      "6",
+      "4",
+      "3"
+    ]
+  ],
+  "path_errors": [
+    {
+      "path": [
+        "2",
+        "7",
+        "5",
+        "6",
+        "1",
+        "0"
+      ],
+      "error": "No minimum spanning arborescence in G."
+    },
+    {
+      "path": [
+        "2",
+        "7",
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "error": "No minimum spanning arborescence in G."
+    }
+  ],
+  "morphology": "not supplied; use_sme=False"
+}

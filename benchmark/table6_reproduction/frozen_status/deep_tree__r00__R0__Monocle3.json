@@ -1,0 +1,14 @@
+{
+  "part": "deep_tree__r00__R0",
+  "case": "deep_tree__r00",
+  "condition": "deep_tree",
+  "replicate": 0,
+  "method": "Monocle3",
+  "n_input_units": 450,
+  "protocol": "native_full_input_supplied_roots",
+  "input": "data\\deep_tree__r00\\R0\\input.h5ad",
+  "status": "OK",
+  "n_predicted_units": 450,
+  "error": "",
+  "seconds": 14.54
+}
