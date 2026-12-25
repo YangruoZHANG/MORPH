@@ -1,0 +1,9 @@
+{
+  "graph_type": "native_observed_state_tree",
+  "affiliation": "native soft >=0.2",
+  "source_mass": 1,
+  "pool_maximum": 9,
+  "n_units": 33,
+  "n_support_units": 1,
+  "truth_used": false
+}

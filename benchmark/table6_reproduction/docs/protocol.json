@@ -1,0 +1,67 @@
+{
+  "version": "v6",
+  "seed_base": 2026110100,
+  "pilot_seed_base": 919100,
+  "conditions": [
+    [
+      "bifurcation",
+      2,
+      false,
+      4000,
+      false,
+      1
+    ],
+    [
+      "trifurcation",
+      3,
+      false,
+      4000,
+      false,
+      1
+    ],
+    [
+      "deep_tree",
+      2,
+      true,
+      4000,
+      false,
+      1
+    ],
+    [
+      "low_counts",
+      2,
+      false,
+      800,
+      false,
+      1
+    ],
+    [
+      "spatial_null",
+      2,
+      false,
+      4000,
+      true,
+      1
+    ],
+    [
+      "multi_origin",
+      2,
+      false,
+      4000,
+      false,
+      3
+    ]
+  ],
+  "replicates": 5,
+  "cells_per_edge": 90,
+  "genes": 600,
+  "count_model": "negative binomial, dispersion 30; lognormal library sizes",
+  "geometry": "child begins exactly at parent endpoint in expression and space; signed independent gene loadings",
+  "input": "raw counts + spatial coordinates; no oracle branch/state/terminal labels",
+  "roots": "same exact early observed cells supplied; root discovery not evaluated",
+  "single_origin": "native method on entire dataset, no partition",
+  "multi_origin": "NF native soft supports; single-root methods repeated on full dataset for each supplied root; root-conditioned evaluation separate from single-origin",
+  "evaluation": "maximal nonbranching segments not arbitrary degree-two edge IDs; unsupported output metrics NA; signed Spearman; coverage plus fixed-denominator ordering; state-edge projection diagnostic only",
+  "test_seed_policy": "all five fixed new seeds retained; no performance tuning",
+  "code_sha256": "80827f49d4a2e7f6eee4d9c78d3b578a8a8535f335ff354410a269428ee6ae1d"
+}

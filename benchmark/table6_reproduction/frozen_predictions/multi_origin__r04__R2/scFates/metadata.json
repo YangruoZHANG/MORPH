@@ -1,0 +1,6 @@
+{
+  "graph_type": "scFates_principal_tree",
+  "distance_unit": "native PC principal node length",
+  "postprojection_plot_milestone_error": "cannot convert float NaN to integer",
+  "projection_values_unmodified": true
+}

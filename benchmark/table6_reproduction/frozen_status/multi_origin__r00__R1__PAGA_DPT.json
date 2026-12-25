@@ -1,0 +1,14 @@
+{
+  "part": "multi_origin__r00__R1",
+  "case": "multi_origin__r00",
+  "condition": "multi_origin",
+  "replicate": 0,
+  "method": "PAGA_DPT",
+  "n_input_cells": 810,
+  "protocol": "native_full_input_supplied_roots",
+  "input": "data\\multi_origin__r00\\R1\\input.h5ad",
+  "status": "OK",
+  "n_predicted_cells": 270,
+  "error": "",
+  "seconds": 0.1617720000213012
+}

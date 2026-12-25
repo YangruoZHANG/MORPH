@@ -1,0 +1,14 @@
+{
+  "part": "multi_origin__r04__R2",
+  "case": "multi_origin__r04",
+  "condition": "multi_origin",
+  "replicate": 4,
+  "method": "TSCAN",
+  "n_input_units": 810,
+  "protocol": "native_full_input_supplied_roots",
+  "input": "data\\multi_origin__r04\\R2\\input.h5ad",
+  "status": "OK",
+  "n_predicted_units": 810,
+  "error": "",
+  "seconds": 1.36
+}

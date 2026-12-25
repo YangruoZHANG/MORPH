@@ -1,0 +1,14 @@
+{
+  "part": "multi_origin__r02__R2",
+  "case": "multi_origin__r02",
+  "condition": "multi_origin",
+  "replicate": 2,
+  "method": "stLearn",
+  "n_input_cells": 810,
+  "protocol": "native_full_input_supplied_roots",
+  "input": "data\\multi_origin__r02\\R2\\input.h5ad",
+  "status": "OK",
+  "n_predicted_cells": 270,
+  "error": "",
+  "seconds": 0.985450999927707
+}

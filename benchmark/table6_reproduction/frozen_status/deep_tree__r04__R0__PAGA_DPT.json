@@ -1,0 +1,14 @@
+{
+  "part": "deep_tree__r04__R0",
+  "case": "deep_tree__r04",
+  "condition": "deep_tree",
+  "replicate": 4,
+  "method": "PAGA_DPT",
+  "n_input_cells": 450,
+  "protocol": "native_full_input_supplied_roots",
+  "input": "data\\deep_tree__r04\\R0\\input.h5ad",
+  "status": "OK",
+  "n_predicted_cells": 450,
+  "error": "",
+  "seconds": 0.6856833000201732
+}

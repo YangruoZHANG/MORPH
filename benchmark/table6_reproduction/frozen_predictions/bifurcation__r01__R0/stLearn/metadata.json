@@ -1,0 +1,37 @@
+{
+  "graph_type": "native_PSTS_path_union",
+  "eps": 12.747625981038551,
+  "pseudotime_source": "native stLearn DPT (not a new independent estimator)",
+  "PSTS_model": "mixed, unsupervised optimization step .1",
+  "paths_requested": [
+    [
+      "3",
+      "6",
+      "1",
+      "7",
+      "2"
+    ],
+    [
+      "3",
+      "6",
+      "1",
+      "5",
+      "0",
+      "4"
+    ]
+  ],
+  "path_errors": [
+    {
+      "path": [
+        "3",
+        "6",
+        "1",
+        "5",
+        "0",
+        "4"
+      ],
+      "error": "The chosen clusters are not available to construct the spatial trajectory! Please choose other path."
+    }
+  ],
+  "morphology": "not supplied; use_sme=False"
+}

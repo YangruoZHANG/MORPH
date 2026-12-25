@@ -1,0 +1,14 @@
+{
+  "part": "trifurcation__r04__R0",
+  "case": "trifurcation__r04",
+  "condition": "trifurcation",
+  "replicate": 4,
+  "method": "NF_v70",
+  "n_input_cells": 360,
+  "protocol": "native_full_input_supplied_roots",
+  "input": "data\\trifurcation__r04\\R0\\input.h5ad",
+  "status": "OK",
+  "n_predicted_cells": 360,
+  "error": "",
+  "seconds": 0.645837499992922
+}

@@ -1,0 +1,4 @@
+{
+  "graph_type": "transition_matrix_not_tree",
+  "pseudotime_source": "DPT input shared with PAGA_DPT"
+}

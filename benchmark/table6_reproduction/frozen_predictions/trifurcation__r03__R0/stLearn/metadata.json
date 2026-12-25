@@ -1,0 +1,30 @@
+{
+  "graph_type": "native_PSTS_path_union",
+  "eps": 13.909087826965184,
+  "pseudotime_source": "native stLearn DPT (not a new independent estimator)",
+  "PSTS_model": "mixed, unsupervised optimization step .1",
+  "paths_requested": [
+    [
+      "0",
+      "4",
+      "1",
+      "7",
+      "2"
+    ],
+    [
+      "0",
+      "4",
+      "1",
+      "3"
+    ],
+    [
+      "0",
+      "4",
+      "1",
+      "6",
+      "5"
+    ]
+  ],
+  "path_errors": [],
+  "morphology": "not supplied; use_sme=False"
+}
