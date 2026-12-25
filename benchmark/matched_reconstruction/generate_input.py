@@ -21,16 +21,13 @@ def main():
     if args.output.exists():
         parser.error("Choose an empty output path that does not exist yet.")
 
-    names = {"make_multiorigin_spatial.py": "registered_simulator.py"}
-    hashes = json.loads((SOURCES / "PROTOCOL_LOCK.json").read_text())
-    for old_path, expected in hashes.items():
-        name = Path(old_path).name
-        source = SOURCES / names.get(name, name)
+    hashes = json.loads((SOURCES / "PROTOCOL_LOCK.json").read_text(encoding="utf-8-sig"))
+    for name, expected in hashes.items():
+        source = SOURCES / name
         assert hashlib.sha256(source.read_bytes()).hexdigest() == expected, source
     simulations.LEGACY = SOURCES / "registered_simulator.py"
     seed_roster = pd.read_csv(SOURCES / "02_SIMULATION_MANIFEST.csv")
-    pd.testing.assert_frame_equal(seed_roster, simulations.locked_roster(), check_dtype=False)
-    case = seed_roster.loc[seed_roster.case.eq(args.case)]
+    pd.testing.assert_frame_equal(seed_roster, simulations.locked_roster(), check_dtype=False)    case = seed_roster.loc[seed_roster.case.eq(args.case)]
     if len(case) != 1:
         parser.error(f"Unknown case ID {args.case!r}.")
     regenerated = simulations.write_case(next(case.itertuples(index=False)), args.output)

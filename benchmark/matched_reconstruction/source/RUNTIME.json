@@ -16,5 +16,6 @@
     "igraph": "1.0.0",
     "leidenalg": "0.12.0",
     "matplotlib": "3.10.6"
-  }
+  },
+  "workflow_note": "MORPH/Root-MSF core replay uses frozen_v70; optional native and AMCP stages may need additional packages."
 }

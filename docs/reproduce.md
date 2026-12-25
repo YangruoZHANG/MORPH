@@ -2,16 +2,6 @@
 
 We distinguish result verification, numerical replay and model refitting. Use the locked environments and an isolated copy of the repository for commands that write result files.
 
-## AMCP root selection
-
-The [AMCP implementation](../algorithm/amcp/) has a command-line entry point and seven saved real-data output sets under [`results/amcp/real_data/`](../results/amcp/real_data/). Install `algorithm/amcp/requirements.txt` for the graph-constrained option. A processed H5AD matching the saved run and its original cell IDs are required for an independent rerun; those exact inputs are not deposited here. The MetaCell mappings used by the saved runs are in `algorithm/amcp/cluster_mappings/`.
-
-```sh
-python algorithm/amcp/run_root_finder.py --h5ad /path/to/annotated_data.h5ad --dataset-name xenium_breast --n-clusters 64 --clustering-method metacell_file --metacell-dir algorithm/amcp --output-dir /path/to/new_amcp_output
-```
-
-The saved outputs support audit of root count, selected IDs, candidate scores and basins. They are not a claim of a completed raw-input replay or independent real-data significance test.
-
 ## Breast state forests and programme tests
 
 The exact supplied roots, count matrices, original cell identifiers and state contracts needed by the constructor are in `data/breast/`. The fitted 36 forests and original inputs can be checked with `python docs/verify_release.py`.
@@ -40,7 +30,9 @@ The measured-panel enrichment and competitive spatial-block tables are recalcula
 
 ## Simulated benchmarks
 
-- [Controlled cross-tree relation simulations](../benchmark/cross_tree_relations/README.md) contains the frozen manuscript generator and locked case rosters for the 240 environment adjustment, 180 collision and 180 refinement cases. Retain all failure and zero-call cases.
-- Run `python docs/verify_manuscript_results.py` to verify the [240 supplied-root datasets](../benchmark/matched_reconstruction/) and the designated CMI-E result tables. The [42-case direct ablation](../benchmark/cmie_ablation/) and [shared-state benchmarks](../benchmark/shared_state/) are reported separately; the latter now includes the 80 per-case results.
+- [Controlled cross-tree relation simulations](../benchmark/cross_tree_relations/README.md) contains the frozen manuscript generator and locked rosters for the 240 environment-adjustment, 180 collision, and 180 refinement cases. Retain failure and zero-call cases.
+- [Matched reconstruction](../benchmark/matched_reconstruction/README.md) contains the frozen v70 adapter and scorer for 240 supplied-root datasets. The separate 80-case shared-state cohort and its per-case results are documented under [shared-state benchmarks](../benchmark/shared_state/).
+- Run `python benchmark/matched_reconstruction/verify_frozen_package.py` to verify the matched package source hashes, roster, and headline summary. Run `python docs/verify_manuscript_results.py` for the broader 600-case roster, CMI-E ablation, and 240-case summary checks.
+- The [42-case direct ablation](../benchmark/cmie_ablation/) and [conditional-rank calibration](../analyses/conditional_rank_calibration/) are separate analyses with separate protocols.
 
-Original upstream files and remaining limits are listed in [Data availability](../DATA_AVAILABILITY.md). The complete supplementary raw-to-figure lineage, historical original root-discovery implementation and unavailable malignant barcode truth are outside the replayable commands above.
+Original upstream files and remaining limits are listed in [Data availability](../DATA_AVAILABILITY.md). The complete supplementary raw-to-figure lineage, historical exact root-discovery implementation and unavailable malignant barcode truth are outside the replayable commands above.
