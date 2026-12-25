@@ -1,0 +1,4 @@
+﻿basin_id,representative,representative_node,recurrence,n_settings,matched_seeds,basin_size,basin_source,basin_potential_depth,basin_coherence,basin_field_mean,nodes
+0,2,C02,1.000000,12,C02|C31|C46,1.000000,0.800383,0.499558,1.000000,0.932405,C46
+1,8,C08,0.333333,4,C08,1.000000,0.601427,0.290114,1.000000,0.889359,C08
+2,3,C03,0.166667,2,C03,7.000000,0.368104,0.000000,0.436186,0.264778,C00|C03|C05|C13|C14|C29|C40
