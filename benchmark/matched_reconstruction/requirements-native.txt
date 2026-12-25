@@ -1,0 +1,6 @@
+scanpy==1.12.3
+cellrank==2.2.0
+palantir==1.4.4
+stlearn==1.4.1
+igraph==1.0.0
+leidenalg==0.12.0

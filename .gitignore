@@ -17,3 +17,10 @@ outputs/
 *.zip
 *.log
 restored_artifacts/
+
+# Generated matched-reconstruction case-level run outputs
+benchmark/matched_reconstruction/source/cases/
+
+# Generated matched-reconstruction case-level fits and summaries
+benchmark/matched_reconstruction/run_outputs/
+benchmark/matched_reconstruction/source/cases/

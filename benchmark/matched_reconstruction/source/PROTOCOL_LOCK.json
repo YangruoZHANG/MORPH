@@ -1,6 +1,23 @@
 {
-  "outputs/independent_v70_multi_root_benchmark/00_PROTOCOL_FROZEN.md": "065103a00249221ab04cbdcf4aacc80db48087d41b1b4d416da545fa4b9ec923",
-  "outputs/independent_v70_multi_root_benchmark/simulations.py": "67972f530c03ea6bbe7f8cb32a2ce260a0fb201ab63d906eb94a388984ac4f1e",
-  "SUBMISSION_FINAL/benchmark/Figure5_supplied_root_1000/simulate/make_multiorigin_spatial.py": "d121772173e9cf19495ba4e8aa83a43c0623230045391c5149a97ead48a1971a",
-  "outputs/independent_v70_multi_root_benchmark/02_SIMULATION_MANIFEST.csv": "00830d1505fc6ffff017109f649bc6d45000b88b46f9391184429584330b6db7"
+  "00_PROTOCOL_FROZEN.md": "065103a00249221ab04cbdcf4aacc80db48087d41b1b4d416da545fa4b9ec923",
+  "02_SIMULATION_MANIFEST.csv": "00830d1505fc6ffff017109f649bc6d45000b88b46f9391184429584330b6db7",
+  "amcp_reference/__init__.py": "dc4de6893309d059bc5b1bc3317d850d0cf232304e0d962a876b0e3411dd12e4",
+  "amcp_reference/amcp_api.py": "e4e6961168c6a833098b7250feb8b5c3a741339be93701d9db1913c039db984f",
+  "amcp_reference/build_msf_trees_from_roots.py": "627d46015e8c0a2713d9ec3587eeaec424bec475339dcc2ebc81d125246ce8a6",
+  "amcp_reference/cvtme_tree_score.py": "a14746d68b23b43ade8260e01b9de6033bb4f66d717251802007f357c577b87a",
+  "amcp_reference/root_discovery_benchmark.py": "6645000eec7e304e31420378b33ca9c97b1dc171a58239e2a95b164640533a04",
+  "amcp_reference/sequential_causal_potential_msf.py": "3eb98c8c2bb8341330f20090fcc4efcce6c647854421b853818148c7b8735849",
+  "analyze.py": "db2eb7dc814c934b957091d414bc9e73180df998d0f8b773a99d5130fa84f3f8",
+  "frozen_v70/experimental/cell_resolved_multipath_v14_20261023.py": "5e6514ff087483c6d7117fee2a28269290f20cc84eb30699313a693584174ecd",
+  "frozen_v70/experimental/count_spatial_agreement_kernel_v70_20261025.py": "6303669236525c4e5353d6aa8749629f6b95ff3425298640156078585472cade",
+  "frozen_v70/experimental/final_tree_method_development/branch_program_estimator_v9.py": "e2369219eacefc161dd1a90069110c1965c2aa67370ddfa095f8e9b80c48ca43",
+  "frozen_v70/experimental/final_tree_method_development/run_phase_a_case_v1.py": "594817c5fe44eb8ef50ea1f45e0943168a492e64fb57623225484292680f7f1d",
+  "frozen_v70/experimental/final_tree_method_development/run_phase_a_case_v1_1.py": "8541e0ef5fdc863843c77ce39d7900ec72e663d48987ee8aec4db465295c5ecd",
+  "frozen_v70/experimental/regional_source_ensemble_units_v63_20261025.py": "0a983a04db390b4ecd7f8bf90f4b6cdd4607f5265efbda38a626999ab03af583",
+  "frozen_v70/experimental/source_preserving_state_units_v22_20261024.py": "0503365aebf11827ef8236d5774b95180a15553ac00a25565b2a9e42f97561ab",
+  "frozen_v70/validation/run_paper_baseline_adapter_smoke.py": "d39fd84fa56f6971cfb12a3a834fb838ded5081455637e4adc3baa9052b29783",
+  "frozen_v70/validation/run_paper_p3_native_single_start_benchmark.py": "15f999683e032dbe1d771644c66092a95f5ae85037c465fba982e6d1ebf25346",
+  "registered_simulator.py": "d121772173e9cf19495ba4e8aa83a43c0623230045391c5149a97ead48a1971a",
+  "run_all.py": "b0514e632a97140962cc2c31d0351b11cf1354a463c77318bdd69fd16aff4375",
+  "simulations.py": "4daa0aaa9e8fbc57f777f9be967741432d5be23a5574e09d75c79b3d6c000c44"
 }

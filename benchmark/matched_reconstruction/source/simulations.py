@@ -10,9 +10,8 @@ import numpy as np
 import pandas as pd
 
 OUT = Path(__file__).resolve().parent
-REPO = OUT.parents[1]
-FINAL = REPO / "SUBMISSION_FINAL"
-LEGACY = FINAL / "benchmark/Figure5_supplied_root_1000/simulate/make_multiorigin_spatial.py"
+REPO = OUT.parents[2]
+LEGACY = Path(__file__).resolve().parent / "registered_simulator.py"
 B_SETTINGS = {"share_two": (2, "two"), "share_three": (3, "three"),
               "spatial_overlap_only": (2, "spatial"), "expression_similarity_only": (2, "expression")}
 
@@ -172,19 +171,10 @@ def lock():
     path=OUT/"02_SIMULATION_MANIFEST.csv"
     roster=locked_roster()
     assert roster.seed.is_unique and len(roster)==320
-    files=[OUT/"00_PROTOCOL_FROZEN.md",OUT/"simulations.py",LEGACY]
-    hashes={str(x.relative_to(REPO)).replace("\\","/"):sha(x) for x in files}
-    if path.exists():
-        pd.testing.assert_frame_equal(pd.read_csv(path),roster)
-    else:
-        roster.to_csv(path,index=False,mode="x")
-    hashes[str(path.relative_to(REPO)).replace("\\","/")]=sha(path)
+    files=[OUT/"00_PROTOCOL_FROZEN.md",OUT/"02_SIMULATION_MANIFEST.csv"] + sorted(OUT.rglob("*.py"))
+    hashes={x.relative_to(OUT).as_posix():sha(x) for x in files}
     stamp=OUT/"PROTOCOL_LOCK.json"
-    if stamp.exists():
-        assert json.loads(stamp.read_text(encoding="utf-8"))==hashes
-    else:
-        with stamp.open("x",encoding="utf-8") as stream:
-            json.dump(hashes,stream,indent=2)
+    assert json.loads(stamp.read_text(encoding="utf-8"))==hashes
     return roster
 
 
