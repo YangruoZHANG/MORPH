@@ -40,7 +40,9 @@ The measured-panel enrichment and competitive spatial-block tables are recalcula
 
 ## Simulated benchmarks
 
-- [Controlled cross-tree relation simulations](../benchmark/cross_tree_relations/README.md) contains the frozen manuscript generator and locked case rosters for the 240 environment adjustment, 180 collision and 180 refinement cases. Retain all failure and zero-call cases.
+- [Controlled cross-tree relation simulations](../benchmark/cross_tree_relations/README.md) contains the frozen manuscript generator and locked case rosters for the 240 environment adjustment, 180 collision and 180 refinement cases. Retain all failure and zero-call cases; the earlier cohort must not be interchanged with the V4 A/B/C result sets, and the 480-case conditional-rank calibration uses a different statistic.
+- [Event-local CMI-E V4 A/B/C cohort](../benchmark/cmie_abc_v4/) contains a separate 240/180/180-case protocol, generator, frozen inference source, manifests, and saved metrics. The 42-case direct ablation uses this V4 cohort.
 - Run `python docs/verify_manuscript_results.py` to verify the [240 supplied-root datasets](../benchmark/matched_reconstruction/) and the designated CMI-E result tables. The [42-case direct ablation](../benchmark/cmie_ablation/) and [shared-state benchmarks](../benchmark/shared_state/) are reported separately; the latter now includes the 80 per-case results.
+
 
 Original upstream files and remaining limits are listed in [Data availability](../DATA_AVAILABILITY.md). The complete supplementary raw-to-figure lineage, historical original root-discovery implementation and unavailable malignant barcode truth are outside the replayable commands above.

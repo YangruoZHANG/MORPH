@@ -1,0 +1,11 @@
+abc_experiments/data/A/formal/A_*/
+abc_experiments/data/B/formal/B_*/
+abc_experiments/data/C/formal/C_*/
+abc_experiments/data/*/pilot/
+abc_experiments/results/A/formal/A_*/
+abc_experiments/results/B/formal/B_*/
+abc_experiments/results/C/formal/C_*/
+abc_experiments/results/*/pilot/
+*.h5ad
+*.log
+__pycache__/

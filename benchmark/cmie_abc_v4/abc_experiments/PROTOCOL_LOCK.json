@@ -1,0 +1,69 @@
+{
+  "lock_version": "MORPH_ABC_PROTOCOL_LOCK_20261125_V1",
+  "locked_at_client_date": "2026-11-25",
+  "generator": "NEW_GENERATOR_FROM_PROTOCOL_20261125_V4",
+  "formal_sizes": {
+    "A": 240,
+    "B": 180,
+    "C": 180
+  },
+  "formal_seed_ranges": {
+    "A": [
+      926110000,
+      926110239
+    ],
+    "B": [
+      926120000,
+      926120179
+    ],
+    "C": [
+      926130000,
+      926130179
+    ]
+  },
+  "pilot_excluded": true,
+  "permutations": 399,
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 926199001,
+  "algorithm_parameters": {
+    "q_cutoff": 0.15,
+    "effect_cutoff": 0.1,
+    "raw_effect_cutoff": 0.15,
+    "minimum_oof_gain": -0.1,
+    "primary_significance": "conjunctive",
+    "collision_environment_trust_min": 0.3,
+    "competition_scope": "event-local",
+    "contact_scales": [
+      0.65,
+      0.8
+    ],
+    "phase_d_gamma": 0.35
+  },
+  "python": {
+    "executable": "D:\\Desktop\\大学\\论文\\26.9\\CMI_E\\MORPH_ABC_Teammate_Handoff\\.venv_abc\\Scripts\\python.exe",
+    "version": "3.12.1"
+  },
+  "packages": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "pandas": "2.3.3",
+    "anndata": "0.12.7",
+    "scikit-learn": "1.8.0",
+    "h5py": "3.15.1",
+    "networkx": "3.7",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  },
+  "files": {
+    "CMI_E_reproducible/code/run_phase_b_relation_detector_v5.py": "89d4252c5032909f3cb9bb09381ea309e4d685c25cf67c75264c971f1bdfec79",
+    "CMI_E_reproducible/code/run_phase_b_multichannel_detector_v6.py": "3a8819ee6b6c351e13fa99a0bddf99a0dacb795ae3fac9d52f5092b7e4e087c1",
+    "CMI_E_reproducible/code/run_phase_b_multiscale_consensus_v1.py": "3437749ca990ce1de54f5cc6bba8a2dc6d772859830e57e9c92b5542bd651468",
+    "phase_source/run_phase_c_oracle_refinement_v1.py": "759506518b7bf5a34382d40662ba8b774dd293c269e15926314f18a06c3751e3",
+    "phase_source/run_phase_c_oracle_refinement_v6.py": "b494cb1d08bdc011bdeac6bfbb160155af041e405ddfb5f381f97754bda42f22",
+    "phase_source/run_phase_d_inferred_refinement_v3.py": "be52c2fedfcb2ade7620f654ad907006839d3d3c5408e572d1f8fe0033bdabc5",
+    "abc_experiments/generate_cases.py": "9c6479f002ee3f182393a90541355c4248ba4a1694c6be69c4a426c3475b00b2",
+    "abc_experiments/run_experiments.py": "77cbca21ae7f9a42991fb681952ba5fd0627b0ed36dec09072839ea0343988ea",
+    "abc_experiments/summarize.py": "ea998f01ec75c79d48780f755307575f9f90706e1a4b70a850a48390a27613e8",
+    "abc_experiments/PROTOCOL.md": "1e6632bcef7b05209accd904478c015087d93e328ee640c394c0296d68124078"
+  }
+}

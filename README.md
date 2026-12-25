@@ -12,7 +12,7 @@ MORPH reconstructs root-conditioned state forests from spatial transcriptomics. 
 | [figures/](figures/) | Main and supporting figures, final figure sources and redraw commands |
 | [analyses/](analyses/) | Biological reference comparisons, R1 holdout and thinning, and conditional-rank calibration |
 | [modules/candidate_contacts/](modules/candidate_contacts/) | Reproduction of the descriptive breast ligand–receptor contacts |
-| [benchmark/](benchmark/) | Supplied-root simulation benchmark, trajectory evaluation, the 240-case matched comparison, the 42-case CMI-E ablation and the manuscript cross-tree simulations |
+| [benchmark/](benchmark/) | Supplied-root simulation benchmark, trajectory evaluation, the 240-case matched comparison, the V4 event-local CMI-E A/B/C cohort, the linked 42-case ablation, and the earlier cross-tree simulations |
 
 ## Start here
 

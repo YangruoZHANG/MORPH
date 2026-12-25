@@ -11,7 +11,7 @@ import pandas as pd
 
 
 HERE = Path(__file__).resolve().parent
-ABC = HERE.parents[2] / "MORPH_ABC_Teammate_Handoff"
+ABC = HERE.parent / "cmie_abc_v4"
 DATA = ABC / "abc_experiments" / "data"
 FROZEN = ABC / "abc_experiments" / "results"
 RESULTS = HERE / "results"

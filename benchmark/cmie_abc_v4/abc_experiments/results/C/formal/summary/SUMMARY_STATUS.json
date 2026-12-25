@@ -1,0 +1,8 @@
+{
+  "experiment": "C",
+  "split": "formal",
+  "n_cases": 180,
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 926199001,
+  "complete": true
+}
