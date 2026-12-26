@@ -1,0 +1,9 @@
+anndata
+openpyxl
+matplotlib
+seaborn
+scipy
+numpy
+pandas
+scikit-learn
+rapidfuzz
